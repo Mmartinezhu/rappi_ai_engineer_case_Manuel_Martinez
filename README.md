@@ -129,7 +129,7 @@ El volumen mensual se calcula con `python -m balance_mty.costo_tokens` sobre las
 | `entregables` | Respuestas a las preguntas de cada módulo |
 | `docs` | Límites de la cola de entregas |
 | `tests` | Pruebas automáticas, incluidas las de fallos de red, respuestas parciales y caducadas, reinicios y reintentos |
-| `scripts` | Guía de la presentación, ensayo cronometrado y prueba de lectura en diez segundos |
+| `scripts` | Prueba de lectura en diez segundos del mensaje |
 
 ## Limitaciones
 

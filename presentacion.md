@@ -11,12 +11,12 @@ Sigue la estructura sugerida por el caso, en siete bloques. Los tiempos del caso
 | 3 | Contexto y enfoque | Cómo se interpretó el problema: el ratio, sus franjas y las cifras de apertura. Qué se priorizó: el diagnóstico primero, porque los umbrales y montos del motor salen de él | entregables/modulo1_resumen.md |
 | 8 | Módulo 1 | P1 horas y zonas críticas, P2 lluvia y su mecanismo, P3 sensibilidad por zona, P4 las cuatro fechas con pago ineficiente, P5 pago y saturación con el patrón de los siete episodios | resultados/pagina.html, resultados/pagina_v2.html |
 | 5 | Módulo 2 | Por qué Open-Meteo, el umbral de 0,5 mm/h, la anticipación, el pago objetivo, la evaluación, la reproducción del 28 de marzo y el motor corriendo en vivo con `python -m balance_mty.vivo_v2` | entregables/modulo2_justificacion.md |
-| 5 | Módulo 3 | El mensaje y el validador, y la demostración en vivo con `scripts/demo_telegram.py`, que envía al menos un mensaje real | entregables/modulo3_agente_y_preguntas.md |
+| 5 | Módulo 3 | El mensaje y el validador, y la demostración en vivo con `balance_mty.entrega`, que envía al menos un mensaje real | entregables/modulo3_agente_y_preguntas.md |
 | 4 | Decisiones técnicas | El motor decide y el modelo solo redacta, el modelo local y su alternativa de pago, la memoria, la entrega de al menos una vez y el presupuesto de pago | decisiones.md |
 | 2 | Limitaciones | Qué falta medir y qué se haría con más tiempo o datos | entregables/modulo3_agente_y_preguntas.md |
 | 10 | Preguntas | Respuestas de la sección siguiente | Esta página |
 
-La demostración del módulo 3 es en vivo y envía mensajes reales a Telegram con las credenciales de la persona que presenta, definidas en su terminal. El tiempo de habla de cada bloque se mide con `scripts/ensayo_30min.py`.
+La demostración del módulo 3 es en vivo y envía mensajes reales a Telegram con las credenciales de la persona que presenta, definidas en su terminal.
 
 ## Mensaje de ejemplo
 
