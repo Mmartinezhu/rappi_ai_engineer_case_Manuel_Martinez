@@ -1,0 +1,8 @@
+openpyxl>=3.1
+numpy
+matplotlib
+shapely>=2
+certifi
+
+[dev]
+pytest

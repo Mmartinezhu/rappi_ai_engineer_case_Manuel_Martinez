@@ -195,3 +195,13 @@ Decisión: B, en `reglas_v2.py`. El pago objetivo se envía sujeto a revisión h
 ## D19. Texto del nivel y orden del mensaje
 
 El nivel se escribe baja, media, alta o crítica, en concordancia con "alerta" y con los nombres que pide el caso. El orden del mensaje es alerta, pago con hora límite, zonas a vigilar y antecedente al final, porque el operador necesita primero qué hacer y para cuándo; el antecedente sirve para comparar después.
+
+## D20. Respaldo del pronóstico
+
+| Opción | Pros | Contras |
+| --- | --- | --- |
+| A. Segundo proveedor sin clave (MET Norway) | La regla de lluvia sigue activa si cae Open-Meteo | Otro formato que validar; pide un User-Agent identificable |
+| B. Solo alertas por horario si cae Open-Meteo | Simple; el bot no queda sin avisos | Sin lluvia mientras dure la caída |
+| C. Segundo proveedor con clave (WeatherAPI) | Pronóstico horario de 3 días | Registro y otra credencial |
+
+Decisión: A y B. Open-Meteo es el principal; si falla en una zona se consulta MET Norway, convertido a la misma convención (lluvia de la hora anterior, hora de Monterrey); si ambos fallan, la zona recibe la alerta por horario. Si ningún proveedor responde, el reloj de los plazos se verifica con Telegram.

@@ -7,7 +7,7 @@ La cola de `memoria.py` guarda cada alerta registrada y la entrega a Telegram co
 | Garantía | Cómo se cumple |
 | --- | --- |
 | Una instrucción no se envía después de su hora de acción | El plazo efectivo es el más temprano entre el explícito y la hora de acción; se comprueba en cada intento, justo antes de la red |
-| Los plazos usan una hora verificada | El reloj se corrige con el desfase medido contra la cabecera Date de Open-Meteo; sin esa medición no se registra ni se envía nada |
+| Los plazos usan una hora verificada | El reloj se corrige con la cabecera Date del proveedor de clima que respondió (Open-Meteo o MET Norway) y, si ninguno respondió, con la de Telegram; con un desfase mayor de 2 minutos o sin medición no se registra ni se envía nada |
 | Una reserva que vence antes de llamar a la red no gasta un intento | El intento se cuenta al iniciar el envío y se devuelve si no llegó a transmitirse |
 | Un resultado de otra reserva no cierra ni cuenta una entrega | El registro del resultado exige la reserva del intento en curso |
 | Un éxito tardío con identificador real se registra | Aunque otro consumidor haya tomado la entrega, no se reenvía |

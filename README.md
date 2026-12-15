@@ -33,6 +33,7 @@ Dependencias: openpyxl, numpy, matplotlib y shapely; pytest solo para las prueba
 | TELEGRAM_BOT_TOKEN | Token del bot | Solo para enviar a Telegram |
 | TELEGRAM_CHAT_ID | Chat o canal de destino | Solo para enviar a Telegram |
 | ANTHROPIC_API_KEY | Clave de la API de Anthropic | Solo con `--proveedor anthropic` |
+| METNO_USER_AGENT | Identificación de la aplicación ante MET Norway, el proveedor de respaldo (por ejemplo, nombre y URL del proyecto) | No; hay un valor por defecto |
 
 ```powershell
 $env:BALANCE_XLSX_PATH = "C:/ruta/al/rappi_delivery_case_data.xlsx"
@@ -75,7 +76,7 @@ Acción recomendada: subir earnings de 54.10 a 67.95 MXN antes de las 10:30
 Zonas secundarias a monitorear: Apodaca Centro, Cumbres Poniente, Mitras Centro, San Nicolás
 ```
 
-Si Open-Meteo no responde, la zona afectada baja a una alerta solo por horario, sin pago objetivo y con revisión humana. Las respuestas parciales, caducadas o con otra unidad u otro huso se rechazan y quedan registradas como incidencias.
+Si Open-Meteo falla en una zona, se consulta MET Norway (api.met.no), sin clave y con la misma convención horaria; la incidencia queda registrada y la alerta indica la fuente. Si ambos fallan, la zona baja a una alerta solo por horario, sin pago objetivo y con revisión humana. Sin ningún pronóstico, el reloj se verifica con la cabecera Date de Telegram; si tampoco se puede verificar, el ciclo no registra ni envía nada. Las respuestas parciales, caducadas o con otra unidad u otro huso se rechazan y quedan registradas como incidencias.
 
 ### Módulo 3. Agente con Telegram
 
@@ -111,6 +112,7 @@ Los niveles son baja, media, alta y crítica, con cortes escalados por la sensib
 | Concepto | Volumen | Costo |
 | --- | --- | --- |
 | Open-Meteo | 14 consultas por ciclo; con un ciclo cada 10 minutos, unas 2.000 al día | Gratis para uso no comercial |
+| MET Norway, respaldo | Solo las zonas en que Open-Meteo falla | Gratis, sin clave; pide un User-Agent identificable |
 | Modelo local (Ollama, qwen2.5:3b) | Un mensaje por alerta nueva o escalada | Sin cargo por llamadas a una API |
 | Claude Haiku 5.5, alternativa | Unos 200 a 267 tokens de entrada y 46 a 65 de salida por mensaje | Unos 0,00006 USD por alerta; en el mes del libro, entre 0,02 y 0,03 USD redactando solo nuevas y escaladas, y entre 0,06 y 0,09 USD redactando todas ($0,10 y $0,50 por millón de tokens de entrada y salida) |
 | Telegram Bot API | Un mensaje por episodio nuevo o escalado, más los resúmenes | Sin costo |

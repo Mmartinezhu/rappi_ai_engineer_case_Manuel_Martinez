@@ -25,6 +25,7 @@ from . import evaluar as E
 from . import geo
 from . import memoria as MEM
 from . import motor as M
+from . import openmeteo as OM
 from . import telegram as T
 from . import vivo as V
 from . import vivo_v2 as W
@@ -139,7 +140,18 @@ def main(argv=None, enviar=None, fetcher=None, reloj=None) -> int:
     return codigo
 
 
-def ejecutar(a, enviar=None, fetcher=None, reloj=None) -> tuple[int, dict | None]:
+def reloj_por_telegram(reloj, opener=None) -> dt.timedelta | None:
+    """Corrección del reloj medida con la cabecera Date de api.telegram.org, sin token. None si no responde."""
+    try:
+        _, fecha = OM._get("https://api.telegram.org/", 10.0, 1, 1.0, opener)
+        from email.utils import parsedate_to_datetime
+        local = reloj()
+        return parsedate_to_datetime(fecha).astimezone(dt.timezone.utc) - local if fecha else None
+    except (OM.ClimaError, TypeError, ValueError):
+        return None
+
+
+def ejecutar(a, enviar=None, fetcher=None, reloj=None, medir_reloj=None) -> tuple[int, dict | None]:
     """Un ciclo de la orden de entrega con argumentos ya leídos. Devuelve el código de salida y el resultado (None si no hubo ciclo)."""
     if not a.xlsx or not Path(a.xlsx).is_file():
         print("Falta el Excel: indica --xlsx o BALANCE_XLSX_PATH.", file=sys.stderr)
@@ -160,6 +172,8 @@ def ejecutar(a, enviar=None, fetcher=None, reloj=None) -> tuple[int, dict | None
     catalogo = sorted({r.zone for r in train})
     antecedente_r2 = W.crear_antecedente_r2(train)
     reloj = reloj or (lambda: dt.datetime.now(dt.timezone.utc))
+    db = a.db or ("out/entrega/ejemplo.sqlite" if a.ejemplo else "out/entrega/memoria.sqlite")
+    Path(db).parent.mkdir(parents=True, exist_ok=True)
     desfase = dt.timedelta(0)
     incidencias = []
     if a.ejemplo:
@@ -180,9 +194,15 @@ def ejecutar(a, enviar=None, fetcher=None, reloj=None) -> tuple[int, dict | None
         alertas, incidencias = live["alertas"], live["incidencias"]
         # el reloj de la cola se corrige con el desfase que el motor midió contra el servidor de Open-Meteo; el registro usa la hora corregida actual
         desfase = correccion_del_reloj(live)
-        if desfase is None:                                  # sin una hora verificada no se decide ningún plazo: ni se registra ni se envía
-            print("No se pudo medir el reloj contra Open-Meteo (ninguna respuesta con cabecera Date); no se registra ni se envía nada.", file=sys.stderr)
-            return 3, None
+        if desfase is None:
+            # Ningún proveedor de clima respondió: todas las zonas quedaron con la alerta por horario. El reloj se verifica
+            # entonces con la cabecera Date de Telegram, el mismo servicio que entregará los mensajes.
+            desfase = (medir_reloj or reloj_por_telegram)(reloj)
+            if desfase is None or abs(desfase.total_seconds()) > 120:
+                # sin hora verificada, o con un reloj tan desfasado que la hora base del motor pudo ser otra: no se decide ningún plazo
+                print("Sin pronóstico y sin una hora verificada contra Telegram; no se registra ni se envía nada.", file=sys.stderr)
+                return 3, None
+            incidencias = [{"zona": "(todas)", "incidencia": "sin pronóstico de ningún proveedor; alertas solo por horario y reloj verificado con Telegram"}] + incidencias
         ahora_utc = reloj() + desfase
     reloj_cola = (lambda: reloj() + desfase)
 
@@ -194,8 +214,6 @@ def ejecutar(a, enviar=None, fetcher=None, reloj=None) -> tuple[int, dict | None
     def enviar_real(texto):
         return (enviar or T.enviar)(texto, activado=a.activar)
 
-    db = a.db or ("out/entrega/ejemplo.sqlite" if a.ejemplo else "out/entrega/memoria.sqlite")
-    Path(db).parent.mkdir(parents=True, exist_ok=True)
     mem = MEM.abrir(db)
     try:
         res = entregar(mem, alertas, ahora_utc, train, catalogo, antecedente_r2, generador, enviar_real, reloj_cola, prefijo=prefijo)

@@ -4,7 +4,7 @@ El motor combina dos reglas versionadas en `resultados/reglas_v2/reglas_v2.json`
 
 ## API de clima
 
-Open-Meteo: no requiere clave, devuelve precipitación horaria en mm (la unidad de PRECIPITATION_MM) en el huso de Monterrey, y ofrece pronóstico, pronóstico histórico y archivo con la misma respuesta, lo que permitió contrastar marzo de 2024. Es gratuita para uso no comercial; un ciclo hace 14 consultas. WeatherAPI y OpenWeatherMap exigen registro y clave sin aportar un dato que el caso necesite. Cada zona se consulta en un punto interior de su polígono WKT, verificado con punto en polígono, y el cliente rechaza respuestas con otra unidad u otro huso.
+Open-Meteo: no requiere clave, devuelve precipitación horaria en mm (la unidad de PRECIPITATION_MM) en el huso de Monterrey, y ofrece pronóstico, pronóstico histórico y archivo con la misma respuesta, lo que permitió contrastar marzo de 2024. Es gratuita para uso no comercial; un ciclo hace 14 consultas. WeatherAPI y OpenWeatherMap exigen registro y clave sin aportar un dato que el caso necesite. Cada zona se consulta en un punto interior de su polígono WKT, verificado con punto en polígono, y el cliente rechaza respuestas con otra unidad u otro huso. Si Open-Meteo falla en una zona, se consulta MET Norway, también sin clave y con cobertura mundial; si ambos fallan, la zona recibe la alerta por horario con revisión humana.
 
 ## Umbral de precipitación
 

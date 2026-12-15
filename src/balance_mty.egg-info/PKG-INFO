@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: balance-mty
+Version: 0.1.0
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: shapely>=2
+Requires-Dist: certifi
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Dynamic: license-file

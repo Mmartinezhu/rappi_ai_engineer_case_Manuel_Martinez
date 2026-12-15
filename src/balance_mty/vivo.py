@@ -1,7 +1,7 @@
 """Ejecución en vivo con pronóstico de Open-Meteo y reproducción local de un evento histórico.
 
-Fallos controlados: red caída, respuesta inválida, serie parcial o caducada degradan a alerta solo por horario con
-revisión humana; nunca se inventa un valor ni se reasigna una zona. Cada pronóstico se guarda con su fecha.
+Fallos controlados: si Open-Meteo falla en una zona se consulta MET Norway; si ambos fallan, o la serie llega parcial o
+caducada, la zona degrada a alerta solo por horario con revisión humana; nunca se inventa un valor ni se reasigna una zona. Cada pronóstico se guarda con su fecha.
 """
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from . import evaluar as E
+from . import metno as MN
 from . import motor as M
 from . import openmeteo as OM
 from .records import Rec
@@ -35,7 +36,7 @@ def save_forecast(con, zona: str, s: OM.Serie) -> int:
 
 
 def run_live(model: M.Model, tau: float, tau_sin_lluvia: float, points: dict, near: dict, now_local: dt.datetime,
-             lead_min: int = DEFAULT_LEAD_MIN, horizons=(1, 2, 3), fetcher=OM.fetch, store=None,
+             lead_min: int = DEFAULT_LEAD_MIN, horizons=(1, 2, 3), fetcher=None, store=None,
              max_edad_min: float = MAX_EDAD_MIN, now_utc: dt.datetime | None = None, reloj=None, extra=None) -> dict:
     """now_local: hora local de Monterrey (naive) según el reloj del equipo.
 
@@ -45,6 +46,7 @@ def run_live(model: M.Model, tau: float, tau_sin_lluvia: float, points: dict, ne
     extra: regla adicional opcional (reglas-v2). Se llama solo con un valor de pronóstico válido, como
     extra(zona, fecha, hora, mm, fuente, lead_min, zonas_cercanas, alerta_v1_o_None) y devuelve la alerta fusionada o None.
     Sin ella el comportamiento es el de la v1, sin cambios."""
+    fetcher = fetcher or MN.con_respaldo()            # Open-Meteo y, si falla en una zona, MET Norway
     utcnow = reloj or (lambda: dt.datetime.now(dt.timezone.utc))
     t_inicio = now_utc or utcnow()
     incidents, fetched = [], {}
@@ -83,15 +85,18 @@ def run_live(model: M.Model, tau: float, tau_sin_lluvia: float, points: dict, ne
             elif store is not None:
                 save_forecast(store, zone, serie)
         mm = serie.por_hora() if serie is not None and not err else {}
+        fuente_txt = "met-norway-pronostico" if serie is not None and serie.fuente == MN.FUENTE else "open-meteo-pronostico"
         if err:
             incidents.append({"zona": zone, "incidencia": err})
+        elif serie.fuente == MN.FUENTE:
+            incidents.append({"zona": zone, "incidencia": "; ".join(serie.notas)})
         elif serie.parcial:
             incidents.append({"zona": zone, "incidencia": "pronóstico parcial: " + "; ".join(serie.notas)})
         for h, t in wanted.items():
             key = t.strftime("%Y-%m-%dT%H:00")
             val = mm.get(key)
             if val is not None:
-                a = M.make_alert(model, tau, zone, t.date(), t.hour, val, "open-meteo-pronostico", lead_min, near.get(zone, []))
+                a = M.make_alert(model, tau, zone, t.date(), t.hour, val, fuente_txt, lead_min, near.get(zone, []))
             else:
                 if not err:
                     incidents.append({"zona": zone, "incidencia": f"sin dato para {key}"})
@@ -100,7 +105,7 @@ def run_live(model: M.Model, tau: float, tau_sin_lluvia: float, points: dict, ne
                                  near.get(zone, []), p_override=pw) if pw is not None else None
             d = asdict(a) if a is not None else None
             if extra is not None and val is not None:
-                d = extra(zone, t.date(), t.hour, val, "open-meteo-pronostico", lead_min, near.get(zone, []), d)
+                d = extra(zone, t.date(), t.hour, val, fuente_txt, lead_min, near.get(zone, []), d)
             if d is not None:
                 d.setdefault("lluvia_mm", round(val, 2) if val is not None else None)
                 disponibles = (t - now_local).total_seconds() / 60          # desde el instante real de decisión
