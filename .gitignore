@@ -7,3 +7,4 @@ out/
 
 # Guía de la presentación generada localmente
 presentacion/
+*.egg-info/
