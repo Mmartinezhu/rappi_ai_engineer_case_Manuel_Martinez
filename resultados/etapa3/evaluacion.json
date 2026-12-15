@@ -1,0 +1,1160 @@
+{
+ "entrenamiento": {
+  "periodo": [
+   "2024-03-01",
+   "2024-03-23"
+  ],
+  "filas": 7728
+ },
+ "evaluacion": {
+  "periodo": [
+   "2024-03-24",
+   "2024-03-30"
+  ],
+  "filas": 2352,
+  "eventos": 170,
+  "eventos_en_seco": 86,
+  "horas_ciudad_con_lluvia": 11
+ },
+ "umbrales": {
+  "motor": {
+   "tau": 0.15,
+   "f1_cv": 0.3345,
+   "dias_cv": 23,
+   "observaciones": 7728
+  },
+  "horaria_simple": {
+   "tau": 0.1,
+   "f1_cv": 0.3354,
+   "dias_cv": 23,
+   "observaciones": 7728
+  },
+  "motor_sin_lluvia": {
+   "tau": 0.125,
+   "f1_cv": 0.3499,
+   "dias_cv": 23,
+   "observaciones": 7728
+  }
+ },
+ "variantes": {
+  "regla horaria simple": {
+   "global": {
+    "alertas": 392,
+    "eventos": 170,
+    "aciertos": 118,
+    "falsas_alarmas": 274,
+    "omitidos": 52,
+    "precision": 0.3010204081632653,
+    "cobertura": 0.6941176470588235
+   },
+   "en_seco": {
+    "alertas": 336,
+    "eventos": 86,
+    "aciertos": 67,
+    "falsas_alarmas": 269,
+    "omitidos": 19,
+    "precision": 0.19940476190476192,
+    "cobertura": 0.7790697674418605
+   },
+   "con_lluvia": {
+    "alertas": 56,
+    "eventos": 84,
+    "aciertos": 51,
+    "falsas_alarmas": 5,
+    "omitidos": 33,
+    "precision": 0.9107142857142857,
+    "cobertura": 0.6071428571428571
+   },
+   "por_zona": {
+    "Apodaca Centro": {
+     "alertas": 28,
+     "eventos": 13,
+     "aciertos": 9,
+     "falsas_alarmas": 19,
+     "omitidos": 4,
+     "precision": 0.32142857142857145,
+     "cobertura": 0.6923076923076923
+    },
+    "Carretera Nacional": {
+     "alertas": 35,
+     "eventos": 16,
+     "aciertos": 10,
+     "falsas_alarmas": 25,
+     "omitidos": 6,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.625
+    },
+    "Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 9,
+     "falsas_alarmas": 12,
+     "omitidos": 4,
+     "precision": 0.42857142857142855,
+     "cobertura": 0.6923076923076923
+    },
+    "Cumbres Poniente": {
+     "alertas": 21,
+     "eventos": 8,
+     "aciertos": 5,
+     "falsas_alarmas": 16,
+     "omitidos": 3,
+     "precision": 0.23809523809523808,
+     "cobertura": 0.625
+    },
+    "Escobedo": {
+     "alertas": 28,
+     "eventos": 10,
+     "aciertos": 7,
+     "falsas_alarmas": 21,
+     "omitidos": 3,
+     "precision": 0.25,
+     "cobertura": 0.7
+    },
+    "Independencia": {
+     "alertas": 35,
+     "eventos": 12,
+     "aciertos": 11,
+     "falsas_alarmas": 24,
+     "omitidos": 1,
+     "precision": 0.3142857142857143,
+     "cobertura": 0.9166666666666666
+    },
+    "La Fe": {
+     "alertas": 28,
+     "eventos": 9,
+     "aciertos": 6,
+     "falsas_alarmas": 22,
+     "omitidos": 3,
+     "precision": 0.21428571428571427,
+     "cobertura": 0.6666666666666666
+    },
+    "MTY_Apodaca_Huinalá": {
+     "alertas": 21,
+     "eventos": 9,
+     "aciertos": 4,
+     "falsas_alarmas": 17,
+     "omitidos": 5,
+     "precision": 0.19047619047619047,
+     "cobertura": 0.4444444444444444
+    },
+    "MTY_Guadalupe": {
+     "alertas": 28,
+     "eventos": 15,
+     "aciertos": 9,
+     "falsas_alarmas": 19,
+     "omitidos": 6,
+     "precision": 0.32142857142857145,
+     "cobertura": 0.6
+    },
+    "Mitras Centro": {
+     "alertas": 28,
+     "eventos": 13,
+     "aciertos": 11,
+     "falsas_alarmas": 17,
+     "omitidos": 2,
+     "precision": 0.39285714285714285,
+     "cobertura": 0.8461538461538461
+    },
+    "San Nicolás": {
+     "alertas": 35,
+     "eventos": 16,
+     "aciertos": 13,
+     "falsas_alarmas": 22,
+     "omitidos": 3,
+     "precision": 0.37142857142857144,
+     "cobertura": 0.8125
+    },
+    "San Pedro": {
+     "alertas": 21,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 15,
+     "omitidos": 4,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.6
+    },
+    "Santa Catarina": {
+     "alertas": 35,
+     "eventos": 10,
+     "aciertos": 8,
+     "falsas_alarmas": 27,
+     "omitidos": 2,
+     "precision": 0.22857142857142856,
+     "cobertura": 0.8
+    },
+    "Santiago": {
+     "alertas": 28,
+     "eventos": 16,
+     "aciertos": 10,
+     "falsas_alarmas": 18,
+     "omitidos": 6,
+     "precision": 0.35714285714285715,
+     "cobertura": 0.625
+    }
+   },
+   "por_dia": {
+    "2024-03-24": {
+     "alertas": 56,
+     "eventos": 12,
+     "aciertos": 11,
+     "falsas_alarmas": 45,
+     "omitidos": 1,
+     "precision": 0.19642857142857142,
+     "cobertura": 0.9166666666666666
+    },
+    "2024-03-25": {
+     "alertas": 56,
+     "eventos": 44,
+     "aciertos": 38,
+     "falsas_alarmas": 18,
+     "omitidos": 6,
+     "precision": 0.6785714285714286,
+     "cobertura": 0.8636363636363636
+    },
+    "2024-03-26": {
+     "alertas": 56,
+     "eventos": 15,
+     "aciertos": 10,
+     "falsas_alarmas": 46,
+     "omitidos": 5,
+     "precision": 0.17857142857142858,
+     "cobertura": 0.6666666666666666
+    },
+    "2024-03-27": {
+     "alertas": 56,
+     "eventos": 22,
+     "aciertos": 17,
+     "falsas_alarmas": 39,
+     "omitidos": 5,
+     "precision": 0.30357142857142855,
+     "cobertura": 0.7727272727272727
+    },
+    "2024-03-28": {
+     "alertas": 56,
+     "eventos": 56,
+     "aciertos": 23,
+     "falsas_alarmas": 33,
+     "omitidos": 33,
+     "precision": 0.4107142857142857,
+     "cobertura": 0.4107142857142857
+    },
+    "2024-03-29": {
+     "alertas": 56,
+     "eventos": 9,
+     "aciertos": 8,
+     "falsas_alarmas": 48,
+     "omitidos": 1,
+     "precision": 0.14285714285714285,
+     "cobertura": 0.8888888888888888
+    },
+    "2024-03-30": {
+     "alertas": 56,
+     "eventos": 12,
+     "aciertos": 11,
+     "falsas_alarmas": 45,
+     "omitidos": 1,
+     "precision": 0.19642857142857142,
+     "cobertura": 0.9166666666666666
+    }
+   },
+   "incremental_sobre_lluvia": {
+    "cobertura_solo_lluvia": 0.49411764705882355,
+    "cobertura_union": 0.888235294117647,
+    "alertas_solo_lluvia": 154,
+    "alertas_union": 490,
+    "alertas_adicionales": 336,
+    "eventos_adicionales_cubiertos": 67
+   }
+  },
+  "motor sin lluvia": {
+   "global": {
+    "alertas": 357,
+    "eventos": 170,
+    "aciertos": 108,
+    "falsas_alarmas": 249,
+    "omitidos": 62,
+    "precision": 0.3025210084033613,
+    "cobertura": 0.6352941176470588
+   },
+   "en_seco": {
+    "alertas": 306,
+    "eventos": 86,
+    "aciertos": 62,
+    "falsas_alarmas": 244,
+    "omitidos": 24,
+    "precision": 0.20261437908496732,
+    "cobertura": 0.7209302325581395
+   },
+   "con_lluvia": {
+    "alertas": 51,
+    "eventos": 84,
+    "aciertos": 46,
+    "falsas_alarmas": 5,
+    "omitidos": 38,
+    "precision": 0.9019607843137255,
+    "cobertura": 0.5476190476190477
+   },
+   "por_zona": {
+    "Apodaca Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 8,
+     "falsas_alarmas": 13,
+     "omitidos": 5,
+     "precision": 0.38095238095238093,
+     "cobertura": 0.6153846153846154
+    },
+    "Carretera Nacional": {
+     "alertas": 21,
+     "eventos": 16,
+     "aciertos": 6,
+     "falsas_alarmas": 15,
+     "omitidos": 10,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.375
+    },
+    "Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 9,
+     "falsas_alarmas": 12,
+     "omitidos": 4,
+     "precision": 0.42857142857142855,
+     "cobertura": 0.6923076923076923
+    },
+    "Cumbres Poniente": {
+     "alertas": 21,
+     "eventos": 8,
+     "aciertos": 5,
+     "falsas_alarmas": 16,
+     "omitidos": 3,
+     "precision": 0.23809523809523808,
+     "cobertura": 0.625
+    },
+    "Escobedo": {
+     "alertas": 21,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 15,
+     "omitidos": 4,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.6
+    },
+    "Independencia": {
+     "alertas": 42,
+     "eventos": 12,
+     "aciertos": 12,
+     "falsas_alarmas": 30,
+     "omitidos": 0,
+     "precision": 0.2857142857142857,
+     "cobertura": 1.0
+    },
+    "La Fe": {
+     "alertas": 21,
+     "eventos": 9,
+     "aciertos": 4,
+     "falsas_alarmas": 17,
+     "omitidos": 5,
+     "precision": 0.19047619047619047,
+     "cobertura": 0.4444444444444444
+    },
+    "MTY_Apodaca_Huinalá": {
+     "alertas": 21,
+     "eventos": 9,
+     "aciertos": 4,
+     "falsas_alarmas": 17,
+     "omitidos": 5,
+     "precision": 0.19047619047619047,
+     "cobertura": 0.4444444444444444
+    },
+    "MTY_Guadalupe": {
+     "alertas": 21,
+     "eventos": 15,
+     "aciertos": 7,
+     "falsas_alarmas": 14,
+     "omitidos": 8,
+     "precision": 0.3333333333333333,
+     "cobertura": 0.4666666666666667
+    },
+    "Mitras Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 8,
+     "falsas_alarmas": 13,
+     "omitidos": 5,
+     "precision": 0.38095238095238093,
+     "cobertura": 0.6153846153846154
+    },
+    "San Nicolás": {
+     "alertas": 42,
+     "eventos": 16,
+     "aciertos": 16,
+     "falsas_alarmas": 26,
+     "omitidos": 0,
+     "precision": 0.38095238095238093,
+     "cobertura": 1.0
+    },
+    "San Pedro": {
+     "alertas": 21,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 15,
+     "omitidos": 4,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.6
+    },
+    "Santa Catarina": {
+     "alertas": 42,
+     "eventos": 10,
+     "aciertos": 10,
+     "falsas_alarmas": 32,
+     "omitidos": 0,
+     "precision": 0.23809523809523808,
+     "cobertura": 1.0
+    },
+    "Santiago": {
+     "alertas": 21,
+     "eventos": 16,
+     "aciertos": 7,
+     "falsas_alarmas": 14,
+     "omitidos": 9,
+     "precision": 0.3333333333333333,
+     "cobertura": 0.4375
+    }
+   },
+   "por_dia": {
+    "2024-03-24": {
+     "alertas": 51,
+     "eventos": 12,
+     "aciertos": 8,
+     "falsas_alarmas": 43,
+     "omitidos": 4,
+     "precision": 0.1568627450980392,
+     "cobertura": 0.6666666666666666
+    },
+    "2024-03-25": {
+     "alertas": 51,
+     "eventos": 44,
+     "aciertos": 38,
+     "falsas_alarmas": 13,
+     "omitidos": 6,
+     "precision": 0.7450980392156863,
+     "cobertura": 0.8636363636363636
+    },
+    "2024-03-26": {
+     "alertas": 51,
+     "eventos": 15,
+     "aciertos": 8,
+     "falsas_alarmas": 43,
+     "omitidos": 7,
+     "precision": 0.1568627450980392,
+     "cobertura": 0.5333333333333333
+    },
+    "2024-03-27": {
+     "alertas": 51,
+     "eventos": 22,
+     "aciertos": 18,
+     "falsas_alarmas": 33,
+     "omitidos": 4,
+     "precision": 0.35294117647058826,
+     "cobertura": 0.8181818181818182
+    },
+    "2024-03-28": {
+     "alertas": 51,
+     "eventos": 56,
+     "aciertos": 18,
+     "falsas_alarmas": 33,
+     "omitidos": 38,
+     "precision": 0.35294117647058826,
+     "cobertura": 0.32142857142857145
+    },
+    "2024-03-29": {
+     "alertas": 51,
+     "eventos": 9,
+     "aciertos": 8,
+     "falsas_alarmas": 43,
+     "omitidos": 1,
+     "precision": 0.1568627450980392,
+     "cobertura": 0.8888888888888888
+    },
+    "2024-03-30": {
+     "alertas": 51,
+     "eventos": 12,
+     "aciertos": 10,
+     "falsas_alarmas": 41,
+     "omitidos": 2,
+     "precision": 0.19607843137254902,
+     "cobertura": 0.8333333333333334
+    }
+   },
+   "incremental_sobre_lluvia": {
+    "cobertura_solo_lluvia": 0.49411764705882355,
+    "cobertura_union": 0.8588235294117647,
+    "alertas_solo_lluvia": 154,
+    "alertas_union": 460,
+    "alertas_adicionales": 306,
+    "eventos_adicionales_cubiertos": 62
+   }
+  },
+  "solo lluvia (cualquier precipitación)": {
+   "global": {
+    "alertas": 154,
+    "eventos": 170,
+    "aciertos": 84,
+    "falsas_alarmas": 70,
+    "omitidos": 86,
+    "precision": 0.5454545454545454,
+    "cobertura": 0.49411764705882355
+   },
+   "en_seco": {
+    "alertas": 0,
+    "eventos": 86,
+    "aciertos": 0,
+    "falsas_alarmas": 0,
+    "omitidos": 86,
+    "precision": null,
+    "cobertura": 0.0
+   },
+   "con_lluvia": {
+    "alertas": 154,
+    "eventos": 84,
+    "aciertos": 84,
+    "falsas_alarmas": 70,
+    "omitidos": 0,
+    "precision": 0.5454545454545454,
+    "cobertura": 1.0
+   },
+   "por_zona": {
+    "Apodaca Centro": {
+     "alertas": 11,
+     "eventos": 13,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 7,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.46153846153846156
+    },
+    "Carretera Nacional": {
+     "alertas": 11,
+     "eventos": 16,
+     "aciertos": 8,
+     "falsas_alarmas": 3,
+     "omitidos": 8,
+     "precision": 0.7272727272727273,
+     "cobertura": 0.5
+    },
+    "Centro": {
+     "alertas": 11,
+     "eventos": 13,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 7,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.46153846153846156
+    },
+    "Cumbres Poniente": {
+     "alertas": 11,
+     "eventos": 8,
+     "aciertos": 4,
+     "falsas_alarmas": 7,
+     "omitidos": 4,
+     "precision": 0.36363636363636365,
+     "cobertura": 0.5
+    },
+    "Escobedo": {
+     "alertas": 11,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 4,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.6
+    },
+    "Independencia": {
+     "alertas": 11,
+     "eventos": 12,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 6,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.5
+    },
+    "La Fe": {
+     "alertas": 11,
+     "eventos": 9,
+     "aciertos": 4,
+     "falsas_alarmas": 7,
+     "omitidos": 5,
+     "precision": 0.36363636363636365,
+     "cobertura": 0.4444444444444444
+    },
+    "MTY_Apodaca_Huinalá": {
+     "alertas": 11,
+     "eventos": 9,
+     "aciertos": 5,
+     "falsas_alarmas": 6,
+     "omitidos": 4,
+     "precision": 0.45454545454545453,
+     "cobertura": 0.5555555555555556
+    },
+    "MTY_Guadalupe": {
+     "alertas": 11,
+     "eventos": 15,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 9,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.4
+    },
+    "Mitras Centro": {
+     "alertas": 11,
+     "eventos": 13,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 7,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.46153846153846156
+    },
+    "San Nicolás": {
+     "alertas": 11,
+     "eventos": 16,
+     "aciertos": 5,
+     "falsas_alarmas": 6,
+     "omitidos": 11,
+     "precision": 0.45454545454545453,
+     "cobertura": 0.3125
+    },
+    "San Pedro": {
+     "alertas": 11,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 4,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.6
+    },
+    "Santa Catarina": {
+     "alertas": 11,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 5,
+     "omitidos": 4,
+     "precision": 0.5454545454545454,
+     "cobertura": 0.6
+    },
+    "Santiago": {
+     "alertas": 11,
+     "eventos": 16,
+     "aciertos": 10,
+     "falsas_alarmas": 1,
+     "omitidos": 6,
+     "precision": 0.9090909090909091,
+     "cobertura": 0.625
+    }
+   },
+   "por_dia": {
+    "2024-03-24": {
+     "alertas": 0,
+     "eventos": 12,
+     "aciertos": 0,
+     "falsas_alarmas": 0,
+     "omitidos": 12,
+     "precision": null,
+     "cobertura": 0.0
+    },
+    "2024-03-25": {
+     "alertas": 56,
+     "eventos": 44,
+     "aciertos": 37,
+     "falsas_alarmas": 19,
+     "omitidos": 7,
+     "precision": 0.6607142857142857,
+     "cobertura": 0.8409090909090909
+    },
+    "2024-03-26": {
+     "alertas": 0,
+     "eventos": 15,
+     "aciertos": 0,
+     "falsas_alarmas": 0,
+     "omitidos": 15,
+     "precision": null,
+     "cobertura": 0.0
+    },
+    "2024-03-27": {
+     "alertas": 0,
+     "eventos": 22,
+     "aciertos": 0,
+     "falsas_alarmas": 0,
+     "omitidos": 22,
+     "precision": null,
+     "cobertura": 0.0
+    },
+    "2024-03-28": {
+     "alertas": 98,
+     "eventos": 56,
+     "aciertos": 47,
+     "falsas_alarmas": 51,
+     "omitidos": 9,
+     "precision": 0.47959183673469385,
+     "cobertura": 0.8392857142857143
+    },
+    "2024-03-29": {
+     "alertas": 0,
+     "eventos": 9,
+     "aciertos": 0,
+     "falsas_alarmas": 0,
+     "omitidos": 9,
+     "precision": null,
+     "cobertura": 0.0
+    },
+    "2024-03-30": {
+     "alertas": 0,
+     "eventos": 12,
+     "aciertos": 0,
+     "falsas_alarmas": 0,
+     "omitidos": 12,
+     "precision": null,
+     "cobertura": 0.0
+    }
+   }
+  },
+  "motor con lluvia conocida (simulación)": {
+   "global": {
+    "alertas": 318,
+    "eventos": 170,
+    "aciertos": 100,
+    "falsas_alarmas": 218,
+    "omitidos": 70,
+    "precision": 0.31446540880503143,
+    "cobertura": 0.5882352941176471
+   },
+   "en_seco": {
+    "alertas": 270,
+    "eventos": 86,
+    "aciertos": 58,
+    "falsas_alarmas": 212,
+    "omitidos": 28,
+    "precision": 0.21481481481481482,
+    "cobertura": 0.6744186046511628
+   },
+   "con_lluvia": {
+    "alertas": 48,
+    "eventos": 84,
+    "aciertos": 42,
+    "falsas_alarmas": 6,
+    "omitidos": 42,
+    "precision": 0.875,
+    "cobertura": 0.5
+   },
+   "por_zona": {
+    "Apodaca Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 8,
+     "falsas_alarmas": 13,
+     "omitidos": 5,
+     "precision": 0.38095238095238093,
+     "cobertura": 0.6153846153846154
+    },
+    "Carretera Nacional": {
+     "alertas": 24,
+     "eventos": 16,
+     "aciertos": 8,
+     "falsas_alarmas": 16,
+     "omitidos": 8,
+     "precision": 0.3333333333333333,
+     "cobertura": 0.5
+    },
+    "Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 9,
+     "falsas_alarmas": 12,
+     "omitidos": 4,
+     "precision": 0.42857142857142855,
+     "cobertura": 0.6923076923076923
+    },
+    "Cumbres Poniente": {
+     "alertas": 21,
+     "eventos": 8,
+     "aciertos": 5,
+     "falsas_alarmas": 16,
+     "omitidos": 3,
+     "precision": 0.23809523809523808,
+     "cobertura": 0.625
+    },
+    "Escobedo": {
+     "alertas": 21,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 15,
+     "omitidos": 4,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.6
+    },
+    "Independencia": {
+     "alertas": 39,
+     "eventos": 12,
+     "aciertos": 9,
+     "falsas_alarmas": 30,
+     "omitidos": 3,
+     "precision": 0.23076923076923078,
+     "cobertura": 0.75
+    },
+    "La Fe": {
+     "alertas": 3,
+     "eventos": 9,
+     "aciertos": 2,
+     "falsas_alarmas": 1,
+     "omitidos": 7,
+     "precision": 0.6666666666666666,
+     "cobertura": 0.2222222222222222
+    },
+    "MTY_Apodaca_Huinalá": {
+     "alertas": 21,
+     "eventos": 9,
+     "aciertos": 4,
+     "falsas_alarmas": 17,
+     "omitidos": 5,
+     "precision": 0.19047619047619047,
+     "cobertura": 0.4444444444444444
+    },
+    "MTY_Guadalupe": {
+     "alertas": 21,
+     "eventos": 15,
+     "aciertos": 7,
+     "falsas_alarmas": 14,
+     "omitidos": 8,
+     "precision": 0.3333333333333333,
+     "cobertura": 0.4666666666666667
+    },
+    "Mitras Centro": {
+     "alertas": 21,
+     "eventos": 13,
+     "aciertos": 8,
+     "falsas_alarmas": 13,
+     "omitidos": 5,
+     "precision": 0.38095238095238093,
+     "cobertura": 0.6153846153846154
+    },
+    "San Nicolás": {
+     "alertas": 39,
+     "eventos": 16,
+     "aciertos": 13,
+     "falsas_alarmas": 26,
+     "omitidos": 3,
+     "precision": 0.3333333333333333,
+     "cobertura": 0.8125
+    },
+    "San Pedro": {
+     "alertas": 21,
+     "eventos": 10,
+     "aciertos": 6,
+     "falsas_alarmas": 15,
+     "omitidos": 4,
+     "precision": 0.2857142857142857,
+     "cobertura": 0.6
+    },
+    "Santa Catarina": {
+     "alertas": 21,
+     "eventos": 10,
+     "aciertos": 5,
+     "falsas_alarmas": 16,
+     "omitidos": 5,
+     "precision": 0.23809523809523808,
+     "cobertura": 0.5
+    },
+    "Santiago": {
+     "alertas": 24,
+     "eventos": 16,
+     "aciertos": 10,
+     "falsas_alarmas": 14,
+     "omitidos": 6,
+     "precision": 0.4166666666666667,
+     "cobertura": 0.625
+    }
+   },
+   "por_dia": {
+    "2024-03-24": {
+     "alertas": 45,
+     "eventos": 12,
+     "aciertos": 8,
+     "falsas_alarmas": 37,
+     "omitidos": 4,
+     "precision": 0.17777777777777778,
+     "cobertura": 0.6666666666666666
+    },
+    "2024-03-25": {
+     "alertas": 48,
+     "eventos": 44,
+     "aciertos": 38,
+     "falsas_alarmas": 10,
+     "omitidos": 6,
+     "precision": 0.7916666666666666,
+     "cobertura": 0.8636363636363636
+    },
+    "2024-03-26": {
+     "alertas": 45,
+     "eventos": 15,
+     "aciertos": 8,
+     "falsas_alarmas": 37,
+     "omitidos": 7,
+     "precision": 0.17777777777777778,
+     "cobertura": 0.5333333333333333
+    },
+    "2024-03-27": {
+     "alertas": 45,
+     "eventos": 22,
+     "aciertos": 16,
+     "falsas_alarmas": 29,
+     "omitidos": 6,
+     "precision": 0.35555555555555557,
+     "cobertura": 0.7272727272727273
+    },
+    "2024-03-28": {
+     "alertas": 45,
+     "eventos": 56,
+     "aciertos": 13,
+     "falsas_alarmas": 32,
+     "omitidos": 43,
+     "precision": 0.28888888888888886,
+     "cobertura": 0.23214285714285715
+    },
+    "2024-03-29": {
+     "alertas": 45,
+     "eventos": 9,
+     "aciertos": 7,
+     "falsas_alarmas": 38,
+     "omitidos": 2,
+     "precision": 0.15555555555555556,
+     "cobertura": 0.7777777777777778
+    },
+    "2024-03-30": {
+     "alertas": 45,
+     "eventos": 12,
+     "aciertos": 10,
+     "falsas_alarmas": 35,
+     "omitidos": 2,
+     "precision": 0.2222222222222222,
+     "cobertura": 0.8333333333333334
+    }
+   },
+   "incremental_sobre_lluvia": {
+    "cobertura_solo_lluvia": 0.49411764705882355,
+    "cobertura_union": 0.8352941176470589,
+    "alertas_solo_lluvia": 154,
+    "alertas_union": 424,
+    "alertas_adicionales": 270,
+    "eventos_adicionales_cubiertos": 58
+   }
+  }
+ },
+ "comparacion_de_disenos_cv": {
+  "motor_sin_respaldo_de_factor": {
+   "tau": 0.15,
+   "f1_cv": 0.2963
+  },
+  "motor_con_respaldo_de_factor": {
+   "tau": 0.15,
+   "f1_cv": 0.3345
+  },
+  "regla_horaria_simple": {
+   "tau": 0.1,
+   "f1_cv": 0.3354
+  },
+  "motor_sin_lluvia": {
+   "tau": 0.125,
+   "f1_cv": 0.3499
+  }
+ },
+ "barrido_informativo": [
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.1,
+   "alertas": 392,
+   "eventos": 170,
+   "aciertos": 118,
+   "falsas_alarmas": 274,
+   "omitidos": 52,
+   "precision": 0.3010204081632653,
+   "cobertura": 0.6941176470588235
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.1,
+   "alertas": 390,
+   "eventos": 170,
+   "aciertos": 108,
+   "falsas_alarmas": 282,
+   "omitidos": 62,
+   "precision": 0.27692307692307694,
+   "cobertura": 0.6352941176470588
+  },
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.15,
+   "alertas": 329,
+   "eventos": 170,
+   "aciertos": 100,
+   "falsas_alarmas": 229,
+   "omitidos": 70,
+   "precision": 0.303951367781155,
+   "cobertura": 0.5882352941176471
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.15,
+   "alertas": 318,
+   "eventos": 170,
+   "aciertos": 100,
+   "falsas_alarmas": 218,
+   "omitidos": 70,
+   "precision": 0.31446540880503143,
+   "cobertura": 0.5882352941176471
+  },
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.2,
+   "alertas": 252,
+   "eventos": 170,
+   "aciertos": 73,
+   "falsas_alarmas": 179,
+   "omitidos": 97,
+   "precision": 0.2896825396825397,
+   "cobertura": 0.4294117647058823
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.2,
+   "alertas": 156,
+   "eventos": 170,
+   "aciertos": 68,
+   "falsas_alarmas": 88,
+   "omitidos": 102,
+   "precision": 0.4358974358974359,
+   "cobertura": 0.4
+  },
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.25,
+   "alertas": 182,
+   "eventos": 170,
+   "aciertos": 54,
+   "falsas_alarmas": 128,
+   "omitidos": 116,
+   "precision": 0.2967032967032967,
+   "cobertura": 0.3176470588235294
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.25,
+   "alertas": 82,
+   "eventos": 170,
+   "aciertos": 49,
+   "falsas_alarmas": 33,
+   "omitidos": 121,
+   "precision": 0.5975609756097561,
+   "cobertura": 0.28823529411764703
+  },
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.3,
+   "alertas": 91,
+   "eventos": 170,
+   "aciertos": 29,
+   "falsas_alarmas": 62,
+   "omitidos": 141,
+   "precision": 0.31868131868131866,
+   "cobertura": 0.17058823529411765
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.3,
+   "alertas": 39,
+   "eventos": 170,
+   "aciertos": 34,
+   "falsas_alarmas": 5,
+   "omitidos": 136,
+   "precision": 0.8717948717948718,
+   "cobertura": 0.2
+  },
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.4,
+   "alertas": 0,
+   "eventos": 170,
+   "aciertos": 0,
+   "falsas_alarmas": 0,
+   "omitidos": 170,
+   "precision": null,
+   "cobertura": 0.0
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.4,
+   "alertas": 20,
+   "eventos": 170,
+   "aciertos": 18,
+   "falsas_alarmas": 2,
+   "omitidos": 152,
+   "precision": 0.9,
+   "cobertura": 0.10588235294117647
+  },
+  {
+   "regla": "regla horaria simple",
+   "umbral": 0.5,
+   "alertas": 0,
+   "eventos": 170,
+   "aciertos": 0,
+   "falsas_alarmas": 0,
+   "omitidos": 170,
+   "precision": null,
+   "cobertura": 0.0
+  },
+  {
+   "regla": "motor con lluvia conocida (simulación)",
+   "umbral": 0.5,
+   "alertas": 16,
+   "eventos": 170,
+   "aciertos": 14,
+   "falsas_alarmas": 2,
+   "omitidos": 156,
+   "precision": 0.875,
+   "cobertura": 0.08235294117647059
+  }
+ ],
+ "retraso_saturacion_tras_inicio_de_lluvia": {
+  "episodios": 19,
+  "duracion_horas": [
+   1,
+   1,
+   1,
+   1,
+   5,
+   1,
+   4,
+   1,
+   1,
+   4,
+   5,
+   1,
+   1,
+   1,
+   1,
+   4,
+   1,
+   3,
+   7
+  ],
+  "zonas_episodio": 266,
+  "con_saturacion_en_el_episodio": 73,
+  "primer_retraso_horas": {
+   "0": 55,
+   "1": 3,
+   "2": 2,
+   "3": 11,
+   "4": 2
+  }
+ }
+}

@@ -1,0 +1,1162 @@
+{
+ "version": "reglas-v2",
+ "hereda": "reglas-v1",
+ "periodo_entrenamiento": [
+  "2024-03-01",
+  "2024-03-23"
+ ],
+ "horas_pico": [
+  12,
+  13,
+  14,
+  19,
+  20,
+  21
+ ],
+ "parametros": {
+  "umbral_lluvia_mm": 0.5,
+  "refuerzo_vigente_minimo": 1.05,
+  "refuerzo_objetivo": 1.22,
+  "refuerzo_minimo_observado": 1.125,
+  "ratio_sin_refuerzo": 2.42,
+  "ratio_con_refuerzo": 1.36
+ },
+ "reglas": [
+  {
+   "id": "R1",
+   "nombre": "horaria por zona y hora",
+   "origen": "reglas-v1: regla horaria simple",
+   "umbral": {
+    "tau": 0.1,
+    "f1_cv": 0.3354,
+    "dias_cv": 23,
+    "observaciones": 7728
+   },
+   "cambia_respecto_de_v1": false
+  },
+  {
+   "id": "R2",
+   "nombre": "lluvia pronosticada en hora pico sin refuerzo de pago vigente",
+   "condicion": "lluvia >= 0.5 mm en una hora pico y pago vigente < 1.05 veces la referencia seca de la zona y hora",
+   "niveles": {
+    "lluvia_ligera": "alto",
+    "lluvia_moderada_fuerte": "critico"
+   },
+   "origen": "eventos de lluvia en hora pico del periodo de entrenamiento, divididos por refuerzo de pago",
+   "muestra": {
+    "eventos_sin_refuerzo": 2,
+    "eventos_con_refuerzo_efectivo": 3,
+    "pct_saturadas_sin_refuerzo": [
+     50.0,
+     100
+    ],
+    "pct_saturadas_con_refuerzo": [
+     0,
+     7.1,
+     2.4
+    ]
+   },
+   "soporte_por_nivel": {
+    "lluvia_ligera": "1 evento sin refuerzo",
+    "lluvia_moderada_fuerte": "1 evento sin refuerzo"
+   },
+   "alternativa_si_faltan_datos": "revision humana; sin alerta automatica",
+   "retiro": "si el pago vigente ya es al menos 1,05 veces la referencia seca, la alerta se retira por refuerzo ya aplicado (no verificable con este libro)"
+  }
+ ],
+ "filas_pago": [
+  {
+   "zona": "Apodaca Centro",
+   "hora": 12,
+   "referencia_seca_mxn": 67.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 82.11,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 13,
+   "referencia_seca_mxn": 67.2,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 81.98,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 14,
+   "referencia_seca_mxn": 68.15,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 83.14,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 19,
+   "referencia_seca_mxn": 68.95,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 84.12,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 20,
+   "referencia_seca_mxn": 70.6,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 86.13,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 21,
+   "referencia_seca_mxn": 58.9,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 71.86,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 12,
+   "referencia_seca_mxn": 71.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 86.99,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 13,
+   "referencia_seca_mxn": 67.6,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 82.47,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 14,
+   "referencia_seca_mxn": 70.4,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 85.89,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 19,
+   "referencia_seca_mxn": 67.75,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 82.66,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 20,
+   "referencia_seca_mxn": 71.0,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 86.62,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 21,
+   "referencia_seca_mxn": 69.0,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 84.18,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Centro",
+   "hora": 12,
+   "referencia_seca_mxn": 67.5,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 82.35,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Centro",
+   "hora": 13,
+   "referencia_seca_mxn": 69.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 84.55,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Centro",
+   "hora": 14,
+   "referencia_seca_mxn": 69.3,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 84.55,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Centro",
+   "hora": 19,
+   "referencia_seca_mxn": 70.05,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 85.46,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Centro",
+   "hora": 20,
+   "referencia_seca_mxn": 70.8,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 86.38,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Centro",
+   "hora": 21,
+   "referencia_seca_mxn": 69.2,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 84.42,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 12,
+   "referencia_seca_mxn": 67.8,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 82.72,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 13,
+   "referencia_seca_mxn": 56.1,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 68.44,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 14,
+   "referencia_seca_mxn": 67.65,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 82.53,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 19,
+   "referencia_seca_mxn": 64.15,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 78.26,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 20,
+   "referencia_seca_mxn": 56.5,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 68.93,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 21,
+   "referencia_seca_mxn": 67.3,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 82.11,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 12,
+   "referencia_seca_mxn": 56.2,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 68.56,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 13,
+   "referencia_seca_mxn": 58.6,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 71.49,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 14,
+   "referencia_seca_mxn": 58.3,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 71.13,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 19,
+   "referencia_seca_mxn": 69.6,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 84.91,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 20,
+   "referencia_seca_mxn": 68.6,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 83.69,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 21,
+   "referencia_seca_mxn": 56.7,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 69.17,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Independencia",
+   "hora": 12,
+   "referencia_seca_mxn": 59.0,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 71.98,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Independencia",
+   "hora": 13,
+   "referencia_seca_mxn": 71.5,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 87.23,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Independencia",
+   "hora": 14,
+   "referencia_seca_mxn": 69.8,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 85.16,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Independencia",
+   "hora": 19,
+   "referencia_seca_mxn": 73.9,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 90.16,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Independencia",
+   "hora": 20,
+   "referencia_seca_mxn": 70.0,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 85.4,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Independencia",
+   "hora": 21,
+   "referencia_seca_mxn": 68.1,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 83.08,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "La Fe",
+   "hora": 12,
+   "referencia_seca_mxn": 67.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 82.11,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "La Fe",
+   "hora": 13,
+   "referencia_seca_mxn": 68.6,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 83.69,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "La Fe",
+   "hora": 14,
+   "referencia_seca_mxn": 69.55,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 84.85,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "La Fe",
+   "hora": 19,
+   "referencia_seca_mxn": 69.65,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 84.97,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "La Fe",
+   "hora": 20,
+   "referencia_seca_mxn": 57.4,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 70.03,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "La Fe",
+   "hora": 21,
+   "referencia_seca_mxn": 69.2,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 84.42,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 12,
+   "referencia_seca_mxn": 71.4,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 87.11,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 13,
+   "referencia_seca_mxn": 58.2,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 71.0,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 14,
+   "referencia_seca_mxn": 70.25,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 85.7,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 19,
+   "referencia_seca_mxn": 68.1,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 83.08,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 20,
+   "referencia_seca_mxn": 57.0,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 69.54,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 21,
+   "referencia_seca_mxn": 72.6,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 88.57,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 12,
+   "referencia_seca_mxn": 57.2,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 69.78,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 13,
+   "referencia_seca_mxn": 59.0,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 71.98,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 14,
+   "referencia_seca_mxn": 68.0,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 82.96,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 19,
+   "referencia_seca_mxn": 63.85,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 77.9,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 20,
+   "referencia_seca_mxn": 71.8,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 87.6,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 21,
+   "referencia_seca_mxn": 69.5,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 84.79,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 12,
+   "referencia_seca_mxn": 70.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 85.77,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 13,
+   "referencia_seca_mxn": 54.7,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 66.73,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 14,
+   "referencia_seca_mxn": 70.9,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 86.5,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 19,
+   "referencia_seca_mxn": 69.15,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 84.36,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 20,
+   "referencia_seca_mxn": 68.5,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 83.57,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 21,
+   "referencia_seca_mxn": 69.0,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 84.18,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 12,
+   "referencia_seca_mxn": 67.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 82.11,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 13,
+   "referencia_seca_mxn": 71.4,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 87.11,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 14,
+   "referencia_seca_mxn": 61.75,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 75.33,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 19,
+   "referencia_seca_mxn": 71.1,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 86.74,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 20,
+   "referencia_seca_mxn": 58.0,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 70.76,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 21,
+   "referencia_seca_mxn": 71.1,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 86.74,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 12,
+   "referencia_seca_mxn": 58.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 71.13,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 13,
+   "referencia_seca_mxn": 72.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 88.21,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 14,
+   "referencia_seca_mxn": 57.65,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 70.33,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 19,
+   "referencia_seca_mxn": 62.8,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 76.62,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 20,
+   "referencia_seca_mxn": 57.9,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 70.64,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 21,
+   "referencia_seca_mxn": 69.6,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 84.91,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 12,
+   "referencia_seca_mxn": 69.4,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 84.67,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 13,
+   "referencia_seca_mxn": 71.3,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 86.99,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 14,
+   "referencia_seca_mxn": 68.5,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 83.57,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 19,
+   "referencia_seca_mxn": 68.2,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 83.2,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 20,
+   "referencia_seca_mxn": 70.4,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 85.89,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 21,
+   "referencia_seca_mxn": 57.7,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 70.39,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santiago",
+   "hora": 12,
+   "referencia_seca_mxn": 57.9,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 70.64,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santiago",
+   "hora": 13,
+   "referencia_seca_mxn": 58.8,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 71.74,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santiago",
+   "hora": 14,
+   "referencia_seca_mxn": 57.3,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 69.91,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santiago",
+   "hora": 19,
+   "referencia_seca_mxn": 71.55,
+   "n_referencia": 20,
+   "pago_objetivo_mxn": 87.29,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santiago",
+   "hora": 20,
+   "referencia_seca_mxn": 70.9,
+   "n_referencia": 21,
+   "pago_objetivo_mxn": 86.5,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  },
+  {
+   "zona": "Santiago",
+   "hora": 21,
+   "referencia_seca_mxn": 69.8,
+   "n_referencia": 19,
+   "pago_objetivo_mxn": 85.16,
+   "origen_pago_base": "referencia_historica",
+   "derivar_a_revision_humana": true,
+   "motivos_revision": [
+    "soporte de menos de 5 eventos con refuerzo: evidencia débil"
+   ],
+   "alternativa_si_faltan_datos": "revision humana; sin pago automatico"
+  }
+ ],
+ "huella": "2e6902606d4865e2"
+}

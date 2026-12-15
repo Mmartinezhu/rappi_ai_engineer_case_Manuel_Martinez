@@ -1,0 +1,198 @@
+{
+ "criterio": {
+  "ganancia_minima_zona": 0.1,
+  "caida_minima_vecina": 0.1,
+  "subida_minima_saturacion_vecina": 0.1
+ },
+ "eventos": [
+  {
+   "fecha": "2024-03-05",
+   "horas": "12-14",
+   "con_refuerzo": false,
+   "refuerzo_pago": 0.964,
+   "zonas_que_ganaron_conectados": 0,
+   "veredictos": {
+    "sin comparación": 14
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 0,
+    "vecina_tambien_gano": 0
+   }
+  },
+  {
+   "fecha": "2024-03-08",
+   "horas": "12-14",
+   "con_refuerzo": false,
+   "refuerzo_pago": 0.87,
+   "zonas_que_ganaron_conectados": 0,
+   "veredictos": {
+    "sin comparación": 14
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 0,
+    "vecina_tambien_gano": 0
+   }
+  },
+  {
+   "fecha": "2024-03-12",
+   "horas": "19-21",
+   "con_refuerzo": true,
+   "refuerzo_pago": 1.402,
+   "zonas_que_ganaron_conectados": 13,
+   "veredictos": {
+    "sin traslado": 13,
+    "sin comparación": 1
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 45,
+    "vecina_tambien_gano": 44
+   }
+  },
+  {
+   "fecha": "2024-03-15",
+   "horas": "12-14",
+   "con_refuerzo": true,
+   "refuerzo_pago": 1.125,
+   "zonas_que_ganaron_conectados": 2,
+   "veredictos": {
+    "sin comparación": 12,
+    "sin traslado": 2
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 10,
+    "vecina_tambien_gano": 2
+   }
+  },
+  {
+   "fecha": "2024-03-20",
+   "horas": "19-21",
+   "con_refuerzo": true,
+   "refuerzo_pago": 1.22,
+   "zonas_que_ganaron_conectados": 9,
+   "veredictos": {
+    "sin traslado": 9,
+    "sin comparación": 5
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 35,
+    "vecina_tambien_gano": 26
+   }
+  },
+  {
+   "fecha": "2024-03-25",
+   "horas": "12-14",
+   "con_refuerzo": false,
+   "refuerzo_pago": 0.873,
+   "zonas_que_ganaron_conectados": 0,
+   "veredictos": {
+    "sin comparación": 14
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 0,
+    "vecina_tambien_gano": 0
+   }
+  },
+  {
+   "fecha": "2024-03-28",
+   "horas": "19-21",
+   "con_refuerzo": false,
+   "refuerzo_pago": 0.842,
+   "zonas_que_ganaron_conectados": 0,
+   "veredictos": {
+    "sin comparación": 14
+   },
+   "vecinas_que_ganaron_tambien": {
+    "pares_comparados": 0,
+    "vecina_tambien_gano": 0
+   }
+  }
+ ],
+ "resumen": {
+  "sin comparación": 74,
+  "sin traslado": 24
+ },
+ "pares_zona_vecina_comparados": 90,
+ "pares_en_que_la_vecina_tambien_gano": 72,
+ "lectura": "En los eventos con refuerzo, la vecina también ganó conectados en 72 de 90 pares comparados, porque cada refuerzo del libro cubre a varias zonas a la vez. Con un refuerzo simultáneo no hay condiciones claras para observar un traslado entre zonas colindantes.",
+ "limites": [
+  "Los siete eventos afectan a la ciudad entera a la vez: un traslado entre zonas colindantes solo puede observarse si el refuerzo es local, y en este libro no lo es.",
+  "El criterio compara cada vecina con su referencia seca del entrenamiento; no establece causalidad.",
+  "La vigilancia está comprobada con datos simulados en las pruebas, no con un refuerzo local real."
+ ],
+ "zonas_con_vecinas": {
+  "Apodaca Centro": [
+   "Escobedo",
+   "La Fe",
+   "MTY_Apodaca_Huinalá",
+   "San Nicolás"
+  ],
+  "Carretera Nacional": [
+   "Santiago"
+  ],
+  "Centro": [
+   "Independencia",
+   "La Fe",
+   "Mitras Centro",
+   "San Nicolás",
+   "San Pedro"
+  ],
+  "Cumbres Poniente": [
+   "Escobedo",
+   "Mitras Centro"
+  ],
+  "Escobedo": [
+   "Apodaca Centro",
+   "Cumbres Poniente",
+   "Mitras Centro",
+   "San Nicolás"
+  ],
+  "Independencia": [
+   "Centro",
+   "San Pedro"
+  ],
+  "La Fe": [
+   "Apodaca Centro",
+   "Centro",
+   "MTY_Apodaca_Huinalá",
+   "MTY_Guadalupe",
+   "San Nicolás"
+  ],
+  "MTY_Apodaca_Huinalá": [
+   "Apodaca Centro",
+   "La Fe",
+   "MTY_Guadalupe"
+  ],
+  "MTY_Guadalupe": [
+   "La Fe",
+   "MTY_Apodaca_Huinalá"
+  ],
+  "Mitras Centro": [
+   "Centro",
+   "Cumbres Poniente",
+   "Escobedo",
+   "San Nicolás",
+   "San Pedro",
+   "Santa Catarina"
+  ],
+  "San Nicolás": [
+   "Apodaca Centro",
+   "Centro",
+   "Escobedo",
+   "La Fe",
+   "Mitras Centro"
+  ],
+  "San Pedro": [
+   "Centro",
+   "Independencia",
+   "Mitras Centro",
+   "Santa Catarina"
+  ],
+  "Santa Catarina": [
+   "Mitras Centro",
+   "San Pedro"
+  ],
+  "Santiago": [
+   "Carretera Nacional"
+  ]
+ }
+}

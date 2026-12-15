@@ -1,0 +1,12 @@
+[project]
+name = "balance-mty"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1", "numpy", "matplotlib", "shapely>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

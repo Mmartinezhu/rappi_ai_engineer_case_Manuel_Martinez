@@ -1,0 +1,211 @@
+{
+ "corte": "2024-03-24",
+ "horas_pico": [
+  12,
+  13,
+  14,
+  19,
+  20,
+  21
+ ],
+ "eventos_entrenamiento": [
+  {
+   "fecha": "2024-03-05",
+   "horas": "12-14",
+   "lluvia_mm_media": 0.67,
+   "refuerzo_pago": 0.964,
+   "conectados_vs_seco": 0.852,
+   "pedidos_vs_seco": 1.097,
+   "pct_saturadas": 50.0,
+   "ratio_medio": 2.06,
+   "zonas_horas": 42,
+   "con_refuerzo": false
+  },
+  {
+   "fecha": "2024-03-08",
+   "horas": "12-14",
+   "lluvia_mm_media": 5.4,
+   "refuerzo_pago": 0.87,
+   "conectados_vs_seco": 0.617,
+   "pedidos_vs_seco": 1.212,
+   "pct_saturadas": 100,
+   "ratio_medio": 2.78,
+   "zonas_horas": 42,
+   "con_refuerzo": false
+  },
+  {
+   "fecha": "2024-03-12",
+   "horas": "19-21",
+   "lluvia_mm_media": 7.03,
+   "refuerzo_pago": 1.402,
+   "conectados_vs_seco": 1.409,
+   "pedidos_vs_seco": 1.327,
+   "pct_saturadas": 0,
+   "ratio_medio": 1.18,
+   "zonas_horas": 42,
+   "con_refuerzo": true
+  },
+  {
+   "fecha": "2024-03-15",
+   "horas": "12-14",
+   "lluvia_mm_media": 4.67,
+   "refuerzo_pago": 1.125,
+   "conectados_vs_seco": 1.013,
+   "pedidos_vs_seco": 1.158,
+   "pct_saturadas": 7.1,
+   "ratio_medio": 1.59,
+   "zonas_horas": 42,
+   "con_refuerzo": true
+  },
+  {
+   "fecha": "2024-03-20",
+   "horas": "19-21",
+   "lluvia_mm_media": 7.03,
+   "refuerzo_pago": 1.22,
+   "conectados_vs_seco": 1.161,
+   "pedidos_vs_seco": 1.22,
+   "pct_saturadas": 2.4,
+   "ratio_medio": 1.32,
+   "zonas_horas": 42,
+   "con_refuerzo": true
+  }
+ ],
+ "eventos_reservados": [
+  {
+   "fecha": "2024-03-25",
+   "horas": "12-14",
+   "lluvia_mm_media": 2.53,
+   "refuerzo_pago": 0.873,
+   "conectados_vs_seco": 0.713,
+   "pedidos_vs_seco": 1.094,
+   "pct_saturadas": 88.1,
+   "ratio_medio": 2.13,
+   "zonas_horas": 42,
+   "con_refuerzo": false
+  },
+  {
+   "fecha": "2024-03-28",
+   "horas": "19-21",
+   "lluvia_mm_media": 9.03,
+   "refuerzo_pago": 0.842,
+   "conectados_vs_seco": 0.573,
+   "pedidos_vs_seco": 1.239,
+   "pct_saturadas": 97.6,
+   "ratio_medio": 2.81,
+   "zonas_horas": 42,
+   "con_refuerzo": false
+  }
+ ],
+ "resumen_entrenamiento": {
+  "sin_refuerzo": {
+   "eventos": 2,
+   "pct_saturadas_medio": 75.0
+  },
+  "con_refuerzo": {
+   "eventos": 3,
+   "pct_saturadas_medio": 3.2
+  }
+ },
+ "pago_objetivo": {
+  "refuerzo_mediano": 1.22,
+  "refuerzo_minimo_observado": 1.125,
+  "eventos_de_soporte": 3,
+  "evidencia": "débil: menos de cinco eventos",
+  "derivar_a_revision_humana": true
+ },
+ "evaluacion_reservadas": {
+  "regla_horaria": {
+   "aciertos": 100,
+   "falsas_alarmas": 229,
+   "omitidos": 70,
+   "precision": 0.304,
+   "cobertura": 0.588,
+   "f1": 0.401
+  },
+  "regla_lluvia_en_hora_pico": {
+   "aciertos": 78,
+   "falsas_alarmas": 6,
+   "omitidos": 92,
+   "precision": 0.929,
+   "cobertura": 0.459,
+   "f1": 0.614
+  },
+  "union": {
+   "aciertos": 136,
+   "falsas_alarmas": 230,
+   "omitidos": 34,
+   "precision": 0.372,
+   "cobertura": 0.8,
+   "f1": 0.507
+  }
+ },
+ "evaluacion_entrenamiento_lluvia_pico": {
+  "aciertos": 60,
+  "falsas_alarmas": 122,
+  "omitidos": 283,
+  "precision": 0.33,
+  "cobertura": 0.175,
+  "f1": 0.229
+ },
+ "pagos_altos_en_horas_bajas": [
+  {
+   "fecha": "2024-03-03",
+   "horas": [
+    8,
+    9,
+    10
+   ],
+   "horas_pico": [],
+   "horas_bajas": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "fecha": "2024-03-07",
+   "horas": [
+    15,
+    16
+   ],
+   "horas_pico": [],
+   "horas_bajas": [
+    15,
+    16
+   ]
+  },
+  {
+   "fecha": "2024-03-14",
+   "horas": [
+    9,
+    10,
+    11
+   ],
+   "horas_pico": [],
+   "horas_bajas": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "fecha": "2024-03-22",
+   "horas": [
+    15,
+    16,
+    17
+   ],
+   "horas_pico": [],
+   "horas_bajas": [
+    15,
+    16,
+    17
+   ]
+  }
+ ],
+ "limites": [
+  "La regla se formuló solo con eventos de entrenamiento, pero las fechas reservadas ya se habían consultado en etapas anteriores: es una comprobación de consistencia, no una prueba limpia.",
+  "Los dos eventos reservados son ambos sin refuerzo; la precisión de la regla depende de que no haya refuerzo, y en entrenamiento 3 de 5 eventos lo tuvieron.",
+  "Siete eventos de lluvia en total: asociación, no efecto causal del pago."
+ ]
+}

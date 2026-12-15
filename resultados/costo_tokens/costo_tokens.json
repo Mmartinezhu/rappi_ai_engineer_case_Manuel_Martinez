@@ -1,0 +1,201 @@
+{
+ "dias": 30,
+ "periodo": [
+  "2024-03-01",
+  "2024-03-30"
+ ],
+ "variantes": {
+  "v1": {
+   "alertas_en_el_periodo": 1398,
+   "alertas_por_dia_media": 46.6,
+   "alertas_por_dia_maxima": 57,
+   "mensajes_enviados_en_simulacion": 505,
+   "redactar_todas": {
+    "claude-haiku-5-5": {
+     "solicitudes": 1398,
+     "bajo": {
+      "tokens_entrada": 278209,
+      "tokens_salida": 64612,
+      "usd": 0.0601
+     },
+     "alto": {
+      "tokens_entrada": 370867,
+      "tokens_salida": 85996,
+      "usd": 0.0801
+     }
+    },
+    "claude-sonnet-5-5": {
+     "solicitudes": 1398,
+     "bajo": {
+      "tokens_entrada": 278209,
+      "tokens_salida": 64612,
+      "usd": 1.2025
+     },
+     "alto": {
+      "tokens_entrada": 370867,
+      "tokens_salida": 85996,
+      "usd": 1.6017
+     }
+    },
+    "claude-opus-5-5": {
+     "solicitudes": 1398,
+     "bajo": {
+      "tokens_entrada": 278209,
+      "tokens_salida": 64612,
+      "usd": 2.4051
+     },
+     "alto": {
+      "tokens_entrada": 370867,
+      "tokens_salida": 85996,
+      "usd": 3.2034
+     }
+    }
+   },
+   "redactar_solo_nuevas_y_escaladas": {
+    "claude-haiku-5-5": {
+     "solicitudes": 505,
+     "bajo": {
+      "tokens_entrada": 100228,
+      "tokens_salida": 23111,
+      "usd": 0.0216
+     },
+     "alto": {
+      "tokens_entrada": 133596,
+      "tokens_salida": 30745,
+      "usd": 0.0287
+     }
+    },
+    "claude-sonnet-5-5": {
+     "solicitudes": 505,
+     "bajo": {
+      "tokens_entrada": 100228,
+      "tokens_salida": 23111,
+      "usd": 0.4316
+     },
+     "alto": {
+      "tokens_entrada": 133596,
+      "tokens_salida": 30745,
+      "usd": 0.5746
+     }
+    },
+    "claude-opus-5-5": {
+     "solicitudes": 505,
+     "bajo": {
+      "tokens_entrada": 100228,
+      "tokens_salida": 23111,
+      "usd": 0.8631
+     },
+     "alto": {
+      "tokens_entrada": 133596,
+      "tokens_salida": 30745,
+      "usd": 1.1493
+     }
+    }
+   },
+   "caracteres_medios_por_solicitud": {
+    "entrada": 796,
+    "salida": 185
+   }
+  },
+  "v1 más R2": {
+   "alertas_en_el_periodo": 1524,
+   "alertas_por_dia_media": 50.8,
+   "alertas_por_dia_maxima": 87,
+   "mensajes_enviados_en_simulacion": 545,
+   "redactar_todas": {
+    "claude-haiku-5-5": {
+     "solicitudes": 1524,
+     "bajo": {
+      "tokens_entrada": 304864,
+      "tokens_salida": 73917,
+      "usd": 0.0674
+     },
+     "alto": {
+      "tokens_entrada": 406453,
+      "tokens_salida": 98416,
+      "usd": 0.0899
+     }
+    },
+    "claude-sonnet-5-5": {
+     "solicitudes": 1524,
+     "bajo": {
+      "tokens_entrada": 304864,
+      "tokens_salida": 73917,
+      "usd": 1.3489
+     },
+     "alto": {
+      "tokens_entrada": 406453,
+      "tokens_salida": 98416,
+      "usd": 1.7971
+     }
+    },
+    "claude-opus-5-5": {
+     "solicitudes": 1524,
+     "bajo": {
+      "tokens_entrada": 304864,
+      "tokens_salida": 73917,
+      "usd": 2.6978
+     },
+     "alto": {
+      "tokens_entrada": 406453,
+      "tokens_salida": 98416,
+      "usd": 3.5941
+     }
+    }
+   },
+   "redactar_solo_nuevas_y_escaladas": {
+    "claude-haiku-5-5": {
+     "solicitudes": 545,
+     "bajo": {
+      "tokens_entrada": 108652,
+      "tokens_salida": 26218,
+      "usd": 0.024
+     },
+     "alto": {
+      "tokens_entrada": 144844,
+      "tokens_salida": 34898,
+      "usd": 0.0319
+     }
+    },
+    "claude-sonnet-5-5": {
+     "solicitudes": 545,
+     "bajo": {
+      "tokens_entrada": 108652,
+      "tokens_salida": 26218,
+      "usd": 0.4795
+     },
+     "alto": {
+      "tokens_entrada": 144844,
+      "tokens_salida": 34898,
+      "usd": 0.6387
+     }
+    },
+    "claude-opus-5-5": {
+     "solicitudes": 545,
+     "bajo": {
+      "tokens_entrada": 108652,
+      "tokens_salida": 26218,
+      "usd": 0.959
+     },
+     "alto": {
+      "tokens_entrada": 144844,
+      "tokens_salida": 34898,
+      "usd": 1.2773
+     }
+    }
+   },
+   "caracteres_medios_por_solicitud": {
+    "entrada": 800,
+    "salida": 194
+   }
+  }
+ },
+ "supuestos": [
+  "Los tokens se estiman con 3 a 4 caracteres por token porque no hay tokenizador local; el rango es una cota, no una medida.",
+  "La salida se toma con el largo de la plantilla determinista; la del modelo real puede variar unas decenas de caracteres.",
+  "Cada solicitud usa thinking desactivado y max_tokens 300; no hay reintentos, porque un texto rechazado cae a la plantilla.",
+  "Precios en USD por millón de tokens al 2026-11-03, con prompts de hasta 100.000 tokens; verificar el vigente.",
+  "Redactar solo las alertas nuevas y escaladas exige consultar la memoria antes de llamar al modelo; la implementación actual redacta todas antes de suprimir las repetidas.",
+  "No se incluyen impuestos, comisiones ni uso de caché; no se llamó a ninguna API."
+ ]
+}

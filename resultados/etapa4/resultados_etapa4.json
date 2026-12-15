@@ -1,0 +1,3507 @@
+{
+ "fecha": "2024-03-28",
+ "tau": 0.15,
+ "reglas": {
+  "base": "reglas-v1"
+ },
+ "alertas_generadas": 45,
+ "eventos_de_memoria": {
+  "nueva": 15,
+  "repetida": 30
+ },
+ "entrega": {
+  "enviadas_en_simulacion": 15,
+  "fallos_simulados": 15,
+  "estados": {
+   "enviada": 15
+  },
+  "enviadas_fuera_de_plazo": 0,
+  "telegram_real": {
+   "estado": "desactivado",
+   "motivo": "el envío está desactivado por defecto"
+  }
+ },
+ "metricas_operador_simulado": {
+  "episodios": 15,
+  "confirmados": 8,
+  "sin_confirmar": 7,
+  "pct_sin_confirmar": 0.4666666666666667,
+  "mediana_minutos_hasta_confirmar": 7.0
+ },
+ "cierre_sin_telemetria": {
+  "eventos": 45,
+  "alertas": 45,
+  "con_resultado": 0,
+  "pendientes": 45,
+  "aciertos": 0,
+  "falsas_alarmas": 0,
+  "omitidos": 0,
+  "alertas_sin_pronostico_vinculado": 0
+ },
+ "cierre_con_reproduccion_historica": {
+  "eventos": 45,
+  "alertas": 45,
+  "con_resultado": 45,
+  "pendientes": 0,
+  "aciertos": 13,
+  "falsas_alarmas": 32,
+  "omitidos": 43,
+  "alertas_sin_pronostico_vinculado": 0
+ },
+ "niveles_locales": {
+  "Apodaca Centro": {
+   "factor": 1.065,
+   "moderado": 0.1065,
+   "alto": 0.1598,
+   "critico": 0.5325
+  },
+  "Carretera Nacional": {
+   "factor": 0.869,
+   "moderado": 0.0869,
+   "alto": 0.1304,
+   "critico": 0.4346
+  },
+  "Centro": {
+   "factor": 0.913,
+   "moderado": 0.0913,
+   "alto": 0.137,
+   "critico": 0.4565
+  },
+  "Cumbres Poniente": {
+   "factor": 0.866,
+   "moderado": 0.0866,
+   "alto": 0.1299,
+   "critico": 0.4332
+  },
+  "Escobedo": {
+   "factor": 1.062,
+   "moderado": 0.1062,
+   "alto": 0.1593,
+   "critico": 0.531
+  },
+  "Independencia": {
+   "factor": 1.118,
+   "moderado": 0.1118,
+   "alto": 0.1676,
+   "critico": 0.5588
+  },
+  "La Fe": {
+   "factor": 0.7,
+   "moderado": 0.07,
+   "alto": 0.105,
+   "critico": 0.35
+  },
+  "MTY_Apodaca_Huinalá": {
+   "factor": 0.767,
+   "moderado": 0.0767,
+   "alto": 0.115,
+   "critico": 0.3835
+  },
+  "MTY_Guadalupe": {
+   "factor": 1.204,
+   "moderado": 0.1204,
+   "alto": 0.1806,
+   "critico": 0.6019
+  },
+  "Mitras Centro": {
+   "factor": 1.109,
+   "moderado": 0.1109,
+   "alto": 0.1663,
+   "critico": 0.5544
+  },
+  "San Nicolás": {
+   "factor": 1.31,
+   "moderado": 0.131,
+   "alto": 0.1966,
+   "critico": 0.6552
+  },
+  "San Pedro": {
+   "factor": 0.818,
+   "moderado": 0.0818,
+   "alto": 0.1227,
+   "critico": 0.4091
+  },
+  "Santa Catarina": {
+   "factor": 1.21,
+   "moderado": 0.121,
+   "alto": 0.1814,
+   "critico": 0.6048
+  },
+  "Santiago": {
+   "factor": 1.015,
+   "moderado": 0.1015,
+   "alto": 0.1523,
+   "critico": 0.5077
+  }
+ },
+ "mensajes": [
+  {
+   "zona": "Apodaca Centro",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Apodaca Centro: saturación probable a las 12:00. Subir pago de $67,85 a $70,50 MXN antes de las 10:30. Vigilar: Escobedo, MTY_Apodaca_Huinalá, San Nicolás. Antecedente: 23 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 67.85,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.076923076923077,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "MTY_Apodaca_Huinalá",
+      "p": 0.195
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 1,
+   "evento": "nueva",
+   "entrega_id": 1
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Carretera Nacional: saturación probable a las 12:00. Pago objetivo no fijado: revisión humana antes de las 10:30. Vigilar: Santiago. Antecedente: 23 mar, 13 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.1653,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 72.9,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.0,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.8819444444444444,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Santiago",
+      "p": 0.195
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 2,
+   "evento": "nueva",
+   "entrega_id": 2
+  },
+  {
+   "zona": "Centro",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Centro: saturación probable a las 12:00. Subir pago de $68,05 a $71,15 MXN antes de las 10:30. Vigilar: Independencia, Mitras Centro, San Nicolás. Antecedente: 20 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Centro",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 68.05,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9583333333333335,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Independencia",
+      "p": 0.165
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 3,
+   "evento": "nueva",
+   "entrega_id": 3
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Cumbres Poniente: saturación probable a las 12:00. Subir pago de $67,50 a $68,95 MXN antes de las 10:30. Vigilar: Escobedo, Mitras Centro. Antecedente: 23 mar, 14 h, ratio 2,2.",
+   "origen": "plantilla",
+   "palabras": 32,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 67.5,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 68.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0741758241758244,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 4,
+   "evento": "nueva",
+   "entrega_id": 4
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Escobedo: saturación probable a las 12:00. Subir pago de $54,10 a $67,95 MXN antes de las 10:30. Vigilar: Apodaca Centro, Cumbres Poniente, Mitras Centro. Antecedente: 23 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 34,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Escobedo",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 54.1,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 67.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "Cumbres Poniente",
+      "p": 0.195
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 5,
+   "evento": "nueva",
+   "entrega_id": 5
+  },
+  {
+   "zona": "Independencia",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "moderado",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Independencia: saturación probable a las 12:00. Subir pago de $58,65 a $70,95 MXN antes de las 10:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 31,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Independencia",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.1653,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 58.65,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 6,
+   "evento": "nueva",
+   "entrega_id": 6
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en MTY_Apodaca_Huinalá: saturación probable a las 12:00. Subir pago de $70,90 a $71,15 MXN antes de las 10:30. Vigilar: Apodaca Centro, MTY_Guadalupe. Antecedente: 23 mar, 13 h, ratio 2,2.",
+   "origen": "plantilla",
+   "palabras": 31,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.9,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "MTY_Guadalupe",
+      "p": 0.298
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 7,
+   "evento": "nueva",
+   "entrega_id": 7
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en MTY_Guadalupe: saturación probable a las 12:00. Subir pago de $55,80 a $70,50 MXN antes de las 10:30. Vigilar: MTY_Apodaca_Huinalá. Antecedente: 22 mar, 13 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.2976,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 55.8,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9375,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "MTY_Apodaca_Huinalá",
+      "p": 0.195
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 8,
+   "evento": "nueva",
+   "entrega_id": 8
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Mitras Centro: saturación probable a las 12:00. Subir pago de $70,25 a $71,60 MXN antes de las 10:30. Vigilar: Centro, Cumbres Poniente, Escobedo. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.2535,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.25,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.6,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.03125,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Cumbres Poniente",
+      "p": 0.195
+     },
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     },
+     {
+      "zona": "Santa Catarina",
+      "p": 0.239
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 9,
+   "evento": "nueva",
+   "entrega_id": 9
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en San Nicolás: saturación probable a las 12:00. Subir pago de $62,50 a $70,70 MXN antes de las 10:30. Vigilar: Apodaca Centro, Centro, Escobedo. Antecedente: 23 mar, 14 h, ratio 2,3.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 62.5,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.7,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9428104575163399,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 10,
+   "evento": "nueva",
+   "entrega_id": 10
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en San Pedro: saturación probable a las 12:00. Subir pago de $58,30 a $69,50 MXN antes de las 10:30. Vigilar: Centro, Independencia, Mitras Centro. Antecedente: 23 mar, 12 h, ratio 2,1.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "San Pedro",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.18,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 58.3,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 69.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.1666666666666665,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Independencia",
+      "p": 0.165
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "Santa Catarina",
+      "p": 0.239
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 11,
+   "evento": "nueva",
+   "entrega_id": 11
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santa Catarina: saturación probable a las 12:00. Subir pago de $70,30 a $71,40 MXN antes de las 10:30. Vigilar: Mitras Centro, San Pedro. Antecedente: 22 mar, 14 h, ratio 2,1.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.2388,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.3,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.4,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 12,
+   "evento": "nueva",
+   "entrega_id": 12
+  },
+  {
+   "zona": "Santiago",
+   "hora": 12,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santiago: saturación probable a las 12:00. Subir pago de $58,10 a $67,15 MXN antes de las 10:30. Vigilar: Carretera Nacional. Antecedente: 22 mar, 12 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 30,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "hora": 12,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 58.1,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 67.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 10:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Carretera Nacional",
+      "p": 0.165
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T16:00:00+00:00",
+   "episodio_id": 13,
+   "evento": "nueva",
+   "entrega_id": 13
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Apodaca Centro: saturación probable a las 13:00. Subir pago de $56,40 a $70,50 MXN antes de las 11:30. Vigilar: Escobedo, MTY_Apodaca_Huinalá, San Nicolás. Antecedente: 23 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 56.4,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.076923076923077,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "MTY_Apodaca_Huinalá",
+      "p": 0.195
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 1,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Carretera Nacional: saturación probable a las 13:00. Subir pago de $56,95 a $71,00 MXN antes de las 11:30. Vigilar: Santiago. Antecedente: 23 mar, 13 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 30,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.1653,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 56.95,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.0,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.8819444444444444,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Santiago",
+      "p": 0.195
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 2,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Centro",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Centro: saturación probable a las 13:00. Subir pago de $69,40 a $71,15 MXN antes de las 11:30. Vigilar: Independencia, Mitras Centro, San Nicolás. Antecedente: 20 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Centro",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 69.4,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9583333333333335,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Independencia",
+      "p": 0.165
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 3,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Cumbres Poniente: saturación probable a las 13:00. Subir pago de $54,60 a $68,95 MXN antes de las 11:30. Vigilar: Escobedo, Mitras Centro. Antecedente: 23 mar, 14 h, ratio 2,2.",
+   "origen": "plantilla",
+   "palabras": 32,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 54.6,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 68.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0741758241758244,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 4,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Escobedo: saturación probable a las 13:00. Subir pago de $62,80 a $67,95 MXN antes de las 11:30. Vigilar: Apodaca Centro, Cumbres Poniente, Mitras Centro. Antecedente: 23 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 34,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Escobedo",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 62.8,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 67.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "Cumbres Poniente",
+      "p": 0.195
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 5,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Independencia",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "moderado",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Independencia: saturación probable a las 13:00. Subir pago de $70,40 a $70,95 MXN antes de las 11:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 31,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Independencia",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.1653,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.4,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 6,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en MTY_Apodaca_Huinalá: saturación probable a las 13:00. Subir pago de $57,50 a $71,15 MXN antes de las 11:30. Vigilar: Apodaca Centro, MTY_Guadalupe. Antecedente: 23 mar, 13 h, ratio 2,2.",
+   "origen": "plantilla",
+   "palabras": 31,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 57.5,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "MTY_Guadalupe",
+      "p": 0.298
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 7,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en MTY_Guadalupe: saturación probable a las 13:00. Pago objetivo no fijado: revisión humana antes de las 11:30. Vigilar: MTY_Apodaca_Huinalá. Antecedente: 22 mar, 13 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 28,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.2976,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 72.1,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9375,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "MTY_Apodaca_Huinalá",
+      "p": 0.195
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 8,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Mitras Centro: saturación probable a las 13:00. Subir pago de $55,50 a $71,60 MXN antes de las 11:30. Vigilar: Centro, Cumbres Poniente, Escobedo. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.2535,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 55.5,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.6,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.03125,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Cumbres Poniente",
+      "p": 0.195
+     },
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     },
+     {
+      "zona": "Santa Catarina",
+      "p": 0.239
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 9,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en San Nicolás: saturación probable a las 13:00. Pago objetivo no fijado: revisión humana antes de las 11:30. Vigilar: Apodaca Centro, Centro, Escobedo. Antecedente: 23 mar, 14 h, ratio 2,3.",
+   "origen": "plantilla",
+   "palabras": 32,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 72.85,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.7,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9428104575163399,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 10,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en San Pedro: saturación probable a las 13:00. Pago objetivo no fijado: revisión humana antes de las 11:30. Vigilar: Centro, Independencia, Mitras Centro. Antecedente: 23 mar, 12 h, ratio 2,1.",
+   "origen": "plantilla",
+   "palabras": 32,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "San Pedro",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.18,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 72.65,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 69.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.1666666666666665,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Independencia",
+      "p": 0.165
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "Santa Catarina",
+      "p": 0.239
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 11,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santa Catarina: saturación probable a las 13:00. Pago objetivo no fijado: revisión humana antes de las 11:30. Vigilar: Mitras Centro, San Pedro. Antecedente: 22 mar, 14 h, ratio 2,1.",
+   "origen": "plantilla",
+   "palabras": 32,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.2388,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 72.15,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.4,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 12,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Santiago",
+   "hora": 13,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santiago: saturación probable a las 13:00. Pago objetivo no fijado: revisión humana antes de las 11:30. Vigilar: Carretera Nacional. Antecedente: 22 mar, 12 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "hora": 13,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 68.55,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 67.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 11:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Carretera Nacional",
+      "p": 0.165
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T17:00:00+00:00",
+   "episodio_id": 13,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Apodaca Centro: saturación probable a las 14:00. Subir pago de $68,30 a $70,50 MXN antes de las 12:30. Vigilar: Escobedo, MTY_Apodaca_Huinalá, San Nicolás. Antecedente: 23 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 68.3,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.076923076923077,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "MTY_Apodaca_Huinalá",
+      "p": 0.195
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 1,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Carretera Nacional: saturación probable a las 14:00. Subir pago de $70,30 a $71,00 MXN antes de las 12:30. Vigilar: Santiago. Antecedente: 23 mar, 13 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 30,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.1653,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.3,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.0,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.8819444444444444,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Santiago",
+      "p": 0.195
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 2,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Centro",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Centro: saturación probable a las 14:00. Subir pago de $57,90 a $71,15 MXN antes de las 12:30. Vigilar: Independencia, Mitras Centro, San Nicolás. Antecedente: 20 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Centro",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 57.9,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9583333333333335,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Independencia",
+      "p": 0.165
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 3,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Cumbres Poniente: saturación probable a las 14:00. Pago objetivo no fijado: revisión humana antes de las 12:30. Vigilar: Escobedo, Mitras Centro. Antecedente: 23 mar, 14 h, ratio 2,2.",
+   "origen": "plantilla",
+   "palabras": 31,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.8,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 68.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0741758241758244,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 4,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Escobedo: saturación probable a las 14:00. Subir pago de $56,70 a $67,95 MXN antes de las 12:30. Vigilar: Apodaca Centro, Cumbres Poniente, Mitras Centro. Antecedente: 23 mar, 12 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 34,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Escobedo",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 56.7,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 67.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "Cumbres Poniente",
+      "p": 0.195
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 5,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Independencia",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "moderado",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Independencia: saturación probable a las 14:00. Pago objetivo no fijado: revisión humana antes de las 12:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 30,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Independencia",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.1653,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 71.6,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.95,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 6,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en MTY_Apodaca_Huinalá: saturación probable a las 14:00. Pago objetivo no fijado: revisión humana antes de las 12:30. Vigilar: Apodaca Centro, MTY_Guadalupe. Antecedente: 23 mar, 13 h, ratio 2,2.",
+   "origen": "plantilla",
+   "palabras": 30,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 71.9,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "MTY_Guadalupe",
+      "p": 0.298
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "el pago objetivo no supera al pago base",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 7,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en MTY_Guadalupe: saturación probable a las 14:00. Subir pago de $58,00 a $70,50 MXN antes de las 12:30. Vigilar: MTY_Apodaca_Huinalá. Antecedente: 22 mar, 13 h, ratio 1,9.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.2976,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 58.0,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9375,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "MTY_Apodaca_Huinalá",
+      "p": 0.195
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 8,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Mitras Centro: saturación probable a las 14:00. Subir pago de $70,40 a $71,60 MXN antes de las 12:30. Vigilar: Centro, Cumbres Poniente, Escobedo. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.2535,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 70.4,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.6,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.03125,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Cumbres Poniente",
+      "p": 0.195
+     },
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "San Nicolás",
+      "p": 0.224
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     },
+     {
+      "zona": "Santa Catarina",
+      "p": 0.239
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 9,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en San Nicolás: saturación probable a las 14:00. Subir pago de $56,30 a $70,70 MXN antes de las 12:30. Vigilar: Apodaca Centro, Centro, Escobedo. Antecedente: 23 mar, 14 h, ratio 2,3.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.2241,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 56.3,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 70.7,
+    "ref_pago": "zona",
+    "ratio_proyectado": 1.9428104575163399,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Apodaca Centro",
+      "p": 0.195
+     },
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Escobedo",
+      "p": 0.224
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 10,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en San Pedro: saturación probable a las 14:00. Subir pago de $56,30 a $69,50 MXN antes de las 12:30. Vigilar: Centro, Independencia, Mitras Centro. Antecedente: 23 mar, 12 h, ratio 2,1.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "San Pedro",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.18,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 56.3,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 69.5,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.1666666666666665,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Centro",
+      "p": 0.224
+     },
+     {
+      "zona": "Independencia",
+      "p": 0.165
+     },
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "Santa Catarina",
+      "p": 0.239
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 11,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santa Catarina: saturación probable a las 14:00. Subir pago de $67,90 a $71,40 MXN antes de las 12:30. Vigilar: Mitras Centro, San Pedro. Antecedente: 22 mar, 14 h, ratio 2,1.",
+   "origen": "plantilla",
+   "palabras": 33,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.2388,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 67.9,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 71.4,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Mitras Centro",
+      "p": 0.253
+     },
+     {
+      "zona": "San Pedro",
+      "p": 0.18
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 12,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Santiago",
+   "hora": 14,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santiago: saturación probable a las 14:00. Subir pago de $57,80 a $67,15 MXN antes de las 12:30. Vigilar: Carretera Nacional. Antecedente: 22 mar, 12 h, ratio 2,0.",
+   "origen": "plantilla",
+   "palabras": 30,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "hora": 14,
+    "nivel": "alto",
+    "p": 0.1947,
+    "grupo_lluvia": "seco",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 62,
+    "pago_base": 57.8,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": 67.15,
+    "ref_pago": "zona",
+    "ratio_proyectado": 2.0,
+    "hora_accion": "2024-03-28 12:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Carretera Nacional",
+      "p": 0.165
+     }
+    ],
+    "revision_humana": false,
+    "motivos": [
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T18:00:00+00:00",
+   "episodio_id": 13,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 17,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Carretera Nacional: saturación probable a las 17:00. Pago objetivo no fijado: revisión humana antes de las 15:30. Vigilar: Santiago. Antecedente: 5 mar, 17 h, ratio 2,3.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "hora": 17,
+    "nivel": "alto",
+    "p": 0.2637,
+    "grupo_lluvia": "lluvia_moderada_fuerte",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 7,
+    "pago_base": 54.25,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": null,
+    "ref_pago": "sin_sustento",
+    "ratio_proyectado": 2.3333333333333335,
+    "hora_accion": "2024-03-28 15:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Santiago",
+      "p": 0.341
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "sin horas comparables suficientes para fijar un pago objetivo",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T21:00:00+00:00",
+   "episodio_id": 2,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Santiago",
+   "hora": 17,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santiago: saturación probable a las 17:00. Pago objetivo no fijado: revisión humana antes de las 15:30. Vigilar: Carretera Nacional. Antecedente: 5 mar, 18 h, ratio 2,5.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "hora": 17,
+    "nivel": "alto",
+    "p": 0.3407,
+    "grupo_lluvia": "lluvia_moderada_fuerte",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 7,
+    "pago_base": 54.1,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": null,
+    "ref_pago": "sin_sustento",
+    "ratio_proyectado": 2.5,
+    "hora_accion": "2024-03-28 15:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Carretera Nacional",
+      "p": 0.264
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "sin horas comparables suficientes para fijar un pago objetivo",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T21:00:00+00:00",
+   "episodio_id": 13,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 18,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Carretera Nacional: saturación probable a las 18:00. Pago objetivo no fijado: revisión humana antes de las 16:30. Vigilar: Santiago. Antecedente: 5 mar, 17 h, ratio 2,3.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "hora": 18,
+    "nivel": "alto",
+    "p": 0.2637,
+    "grupo_lluvia": "lluvia_moderada_fuerte",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 7,
+    "pago_base": 53.9,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": null,
+    "ref_pago": "sin_sustento",
+    "ratio_proyectado": 2.3333333333333335,
+    "hora_accion": "2024-03-28 16:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Santiago",
+      "p": 0.341
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "sin horas comparables suficientes para fijar un pago objetivo",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T22:00:00+00:00",
+   "episodio_id": 2,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Santiago",
+   "hora": 18,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santiago: saturación probable a las 18:00. Pago objetivo no fijado: revisión humana antes de las 16:30. Vigilar: Carretera Nacional. Antecedente: 5 mar, 18 h, ratio 2,5.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "hora": 18,
+    "nivel": "alto",
+    "p": 0.3407,
+    "grupo_lluvia": "lluvia_moderada_fuerte",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 7,
+    "pago_base": 52.35,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": null,
+    "ref_pago": "sin_sustento",
+    "ratio_proyectado": 2.5,
+    "hora_accion": "2024-03-28 16:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Carretera Nacional",
+      "p": 0.264
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "sin horas comparables suficientes para fijar un pago objetivo",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-28T22:00:00+00:00",
+   "episodio_id": 13,
+   "evento": "repetida",
+   "entrega_id": null
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 22,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Carretera Nacional: saturación probable a las 22:00. Pago objetivo no fijado: revisión humana antes de las 20:30. Vigilar: Santiago. Antecedente: 5 mar, 17 h, ratio 2,3.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "hora": 22,
+    "nivel": "alto",
+    "p": 0.2637,
+    "grupo_lluvia": "lluvia_moderada_fuerte",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 7,
+    "pago_base": 52.6,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": null,
+    "ref_pago": "sin_sustento",
+    "ratio_proyectado": 2.3333333333333335,
+    "hora_accion": "2024-03-28 20:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Santiago",
+      "p": 0.341
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "sin horas comparables suficientes para fijar un pago objetivo",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-29T02:00:00+00:00",
+   "episodio_id": 14,
+   "evento": "nueva",
+   "entrega_id": 14
+  },
+  {
+   "zona": "Santiago",
+   "hora": 22,
+   "nivel_global": "alto",
+   "nivel_local": "alto",
+   "regla": "reglas-v1",
+   "texto": "Alerta alta en Santiago: saturación probable a las 22:00. Pago objetivo no fijado: revisión humana antes de las 20:30. Vigilar: Carretera Nacional. Antecedente: 5 mar, 18 h, ratio 2,5.",
+   "origen": "plantilla",
+   "palabras": 29,
+   "errores_validacion": [],
+   "motivo_respaldo": "modelo no solicitado",
+   "texto_rechazado": null,
+   "errores_modelo": [],
+   "modelo_solicitado": false,
+   "lectura_larga": false,
+   "alerta": {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "hora": 22,
+    "nivel": "alto",
+    "p": 0.3407,
+    "grupo_lluvia": "lluvia_moderada_fuerte",
+    "fuente_lluvia": "libro (clima conocido)",
+    "origen_p": "zona",
+    "n_celda": 7,
+    "pago_base": 55.4,
+    "fuente_pago_base": "referencia_historica",
+    "pago_objetivo": null,
+    "ref_pago": "sin_sustento",
+    "ratio_proyectado": 2.5,
+    "hora_accion": "2024-03-28 20:30",
+    "zonas_cercanas": [
+     {
+      "zona": "Carretera Nacional",
+      "p": 0.264
+     }
+    ],
+    "revision_humana": true,
+    "motivos": [
+     "sin horas comparables suficientes para fijar un pago objetivo",
+     "pago base tomado de una referencia historica, no de una entrada vigente"
+    ],
+    "regla": "reglas-v1"
+   },
+   "ahora_utc": "2024-03-29T02:00:00+00:00",
+   "episodio_id": 15,
+   "evento": "nueva",
+   "entrega_id": 15
+  }
+ ],
+ "cierre_detalle": {
+  "fecha": "2024-03-28",
+  "alertas": [
+   {
+    "zona": "Apodaca Centro",
+    "hora": 12,
+    "episodio_id": 1,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 1.85,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 12,
+    "episodio_id": 2,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.0,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Centro",
+    "hora": 12,
+    "episodio_id": 3,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 1.86,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "hora": 12,
+    "episodio_id": 4,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 1.81,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 12,
+    "episodio_id": 5,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.38,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Independencia",
+    "hora": 12,
+    "episodio_id": 6,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.73,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "hora": 12,
+    "episodio_id": 7,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.1,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 12,
+    "episodio_id": 8,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.23,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 12,
+    "episodio_id": 9,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.14,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 12,
+    "episodio_id": 10,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.0,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "San Pedro",
+    "hora": 12,
+    "episodio_id": 11,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.37,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santa Catarina",
+    "hora": 12,
+    "episodio_id": 12,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.24,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santiago",
+    "hora": 12,
+    "episodio_id": 13,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T16:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.75,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Apodaca Centro",
+    "hora": 13,
+    "episodio_id": 1,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.35,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 13,
+    "episodio_id": 2,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.4,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Centro",
+    "hora": 13,
+    "episodio_id": 3,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 0.86,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "hora": 13,
+    "episodio_id": 4,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.17,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 13,
+    "episodio_id": 5,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.11,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Independencia",
+    "hora": 13,
+    "episodio_id": 6,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 1.86,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "hora": 13,
+    "episodio_id": 7,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.2,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 13,
+    "episodio_id": 8,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.8,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 13,
+    "episodio_id": 9,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.55,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 13,
+    "episodio_id": 10,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.13,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "San Pedro",
+    "hora": 13,
+    "episodio_id": 11,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.62,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santa Catarina",
+    "hora": 13,
+    "episodio_id": 12,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.15,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santiago",
+    "hora": 13,
+    "episodio_id": 13,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T17:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.62,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Apodaca Centro",
+    "hora": 14,
+    "episodio_id": 1,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.65,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 14,
+    "episodio_id": 2,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.0,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Centro",
+    "hora": 14,
+    "episodio_id": 3,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.22,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "hora": 14,
+    "episodio_id": 4,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.67,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 14,
+    "episodio_id": 5,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.29,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Independencia",
+    "hora": 14,
+    "episodio_id": 6,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.57,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "hora": 14,
+    "episodio_id": 7,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 0.92,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 14,
+    "episodio_id": 8,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 1.94,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 14,
+    "episodio_id": 9,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.75,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 14,
+    "episodio_id": 10,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.0,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "San Pedro",
+    "hora": 14,
+    "episodio_id": 11,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.1,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santa Catarina",
+    "hora": 14,
+    "episodio_id": 12,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.77,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santiago",
+    "hora": 14,
+    "episodio_id": 13,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 0.0,
+     "obtenido_utc": "2024-03-28T18:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.5,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 17,
+    "episodio_id": 2,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 4.0,
+     "obtenido_utc": "2024-03-28T21:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.0,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santiago",
+    "hora": 17,
+    "episodio_id": 13,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 4.0,
+     "obtenido_utc": "2024-03-28T21:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.5,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 18,
+    "episodio_id": 2,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 7.0,
+     "obtenido_utc": "2024-03-28T22:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "no_saturada",
+    "ratio_real": 1.5,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santiago",
+    "hora": 18,
+    "episodio_id": 13,
+    "evento": "repetida",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 7.0,
+     "obtenido_utc": "2024-03-28T22:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.5,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 22,
+    "episodio_id": 14,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 4.0,
+     "obtenido_utc": "2024-03-29T02:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.0,
+    "cuenta_en_resumen": true
+   },
+   {
+    "zona": "Santiago",
+    "hora": 22,
+    "episodio_id": 15,
+    "evento": "nueva",
+    "nivel": "alto",
+    "pronostico": {
+     "mm": 4.0,
+     "obtenido_utc": "2024-03-29T02:00:00+00:00",
+     "fuente": "libro (clima conocido)"
+    },
+    "resultado": "saturada",
+    "ratio_real": 2.5,
+    "cuenta_en_resumen": true
+   }
+  ],
+  "omitidos": [
+   {
+    "zona": "La Fe",
+    "hora": 14,
+    "ratio_real": 1.83
+   },
+   {
+    "zona": "Santiago",
+    "hora": 16,
+    "ratio_real": 2.0
+   },
+   {
+    "zona": "Centro",
+    "hora": 19,
+    "ratio_real": 2.89
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 19,
+    "ratio_real": 2.54
+   },
+   {
+    "zona": "Apodaca Centro",
+    "hora": 19,
+    "ratio_real": 3.0
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 19,
+    "ratio_real": 2.56
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 19,
+    "ratio_real": 3.4
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "hora": 19,
+    "ratio_real": 2.8
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 19,
+    "ratio_real": 2.79
+   },
+   {
+    "zona": "Santa Catarina",
+    "hora": 19,
+    "ratio_real": 3.5
+   },
+   {
+    "zona": "San Pedro",
+    "hora": 19,
+    "ratio_real": 2.53
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "hora": 19,
+    "ratio_real": 2.08
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 19,
+    "ratio_real": 2.4
+   },
+   {
+    "zona": "Independencia",
+    "hora": 19,
+    "ratio_real": 2.67
+   },
+   {
+    "zona": "Santiago",
+    "hora": 19,
+    "ratio_real": 5.33
+   },
+   {
+    "zona": "Centro",
+    "hora": 20,
+    "ratio_real": 2.41
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 20,
+    "ratio_real": 2.46
+   },
+   {
+    "zona": "Apodaca Centro",
+    "hora": 20,
+    "ratio_real": 2.27
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 20,
+    "ratio_real": 2.1
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 20,
+    "ratio_real": 3.6
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "hora": 20,
+    "ratio_real": 2.6
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 20,
+    "ratio_real": 2.53
+   },
+   {
+    "zona": "Santa Catarina",
+    "hora": 20,
+    "ratio_real": 3.25
+   },
+   {
+    "zona": "San Pedro",
+    "hora": 20,
+    "ratio_real": 2.88
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "hora": 20,
+    "ratio_real": 2.0
+   },
+   {
+    "zona": "La Fe",
+    "hora": 20,
+    "ratio_real": 2.89
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 20,
+    "ratio_real": 2.57
+   },
+   {
+    "zona": "Independencia",
+    "hora": 20,
+    "ratio_real": 3.0
+   },
+   {
+    "zona": "Santiago",
+    "hora": 20,
+    "ratio_real": 4.67
+   },
+   {
+    "zona": "Centro",
+    "hora": 21,
+    "ratio_real": 2.5
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 21,
+    "ratio_real": 2.12
+   },
+   {
+    "zona": "Apodaca Centro",
+    "hora": 21,
+    "ratio_real": 3.1
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 21,
+    "ratio_real": 2.4
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 21,
+    "ratio_real": 3.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "hora": 21,
+    "ratio_real": 2.8
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 21,
+    "ratio_real": 2.33
+   },
+   {
+    "zona": "Santa Catarina",
+    "hora": 21,
+    "ratio_real": 3.0
+   },
+   {
+    "zona": "San Pedro",
+    "hora": 21,
+    "ratio_real": 2.94
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "hora": 21,
+    "ratio_real": 2.73
+   },
+   {
+    "zona": "La Fe",
+    "hora": 21,
+    "ratio_real": 1.82
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 21,
+    "ratio_real": 2.53
+   },
+   {
+    "zona": "Independencia",
+    "hora": 21,
+    "ratio_real": 2.64
+   },
+   {
+    "zona": "Santiago",
+    "hora": 21,
+    "ratio_real": 4.67
+   }
+  ],
+  "resumen": {
+   "eventos": 45,
+   "alertas": 45,
+   "con_resultado": 45,
+   "pendientes": 0,
+   "aciertos": 13,
+   "falsas_alarmas": 32,
+   "omitidos": 43,
+   "alertas_sin_pronostico_vinculado": 0
+  }
+ },
+ "validacion": {
+  "mensajes": 45,
+  "con_errores": 0,
+  "palabras_max": 34,
+  "origen_plantilla": 45,
+  "origen_modelo": 0,
+  "modelo_solicitado": 0,
+  "proveedor_modelo": null,
+  "lectura_larga": 0
+ }
+}

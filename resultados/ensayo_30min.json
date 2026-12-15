@@ -1,0 +1,63 @@
+{
+ "comandos": [
+  {
+   "bloque": "Motor (4 min)",
+   "descripcion": "Reproducción local del 28 de marzo y ejecución en vivo con R2",
+   "segundos": 13.5,
+   "tope_aceptable_s": 40,
+   "codigo": 0,
+   "cabe": true,
+   "error": null
+  },
+  {
+   "bloque": "Telegram (5 min)",
+   "descripcion": "Agente con R2: redacción, validación, memoria, entrega simulada y cierre",
+   "segundos": 5.9,
+   "tope_aceptable_s": 40,
+   "codigo": 0,
+   "cabe": true,
+   "error": null
+  },
+  {
+   "bloque": "Decisiones y límites (3 min)",
+   "descripcion": "Página de justificación de reglas-v2",
+   "segundos": 0.3,
+   "tope_aceptable_s": 10,
+   "codigo": 0,
+   "cabe": true,
+   "error": null
+  }
+ ],
+ "paginas": [
+  {
+   "archivo": "resultados/pagina.html",
+   "existe": true,
+   "kb": 15.1
+  },
+  {
+   "archivo": "resultados/etapa3/pagina_motor.html",
+   "existe": true,
+   "kb": 23.7
+  },
+  {
+   "archivo": "resultados/etapa4/pagina_agente.html",
+   "existe": true,
+   "kb": 6.1
+  },
+  {
+   "archivo": "resultados/etapa4_v2/pagina_agente.html",
+   "existe": true,
+   "kb": 6.1
+  },
+  {
+   "archivo": "resultados/pagina_v2.html",
+   "existe": true,
+   "kb": 13.2
+  }
+ ],
+ "respuestas": {
+  "palabras": 752,
+  "minutos_de_lectura_en_voz_alta_si_se_leyeran_enteras": 5.8,
+  "bloque_de_preguntas_min": 10
+ }
+}

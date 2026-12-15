@@ -1,0 +1,183 @@
+{
+ "corte": "2024-03-24",
+ "refuerzo_objetivo": 1.22,
+ "refuerzo_minimo_observado": 1.125,
+ "horas_bajas_con_pago_alto": [
+  {
+   "fecha": "2024-03-03",
+   "horas": [
+    8,
+    9,
+    10
+   ],
+   "gasto_sobre_referencia_mxn": 8184,
+   "pedidos": 262,
+   "zonas_horas": 42,
+   "zonas_horas_en_sobreoferta": 29
+  },
+  {
+   "fecha": "2024-03-07",
+   "horas": [
+    15,
+    16
+   ],
+   "gasto_sobre_referencia_mxn": 6352,
+   "pedidos": 212,
+   "zonas_horas": 28,
+   "zonas_horas_en_sobreoferta": 27
+  },
+  {
+   "fecha": "2024-03-14",
+   "horas": [
+    9,
+    10,
+    11
+   ],
+   "gasto_sobre_referencia_mxn": 10820,
+   "pedidos": 352,
+   "zonas_horas": 42,
+   "zonas_horas_en_sobreoferta": 19
+  },
+  {
+   "fecha": "2024-03-22",
+   "horas": [
+    15,
+    16,
+    17
+   ],
+   "gasto_sobre_referencia_mxn": 10231,
+   "pedidos": 326,
+   "zonas_horas": 42,
+   "zonas_horas_en_sobreoferta": 41
+  }
+ ],
+ "gasto_total_en_horas_bajas_mxn": 35587,
+ "zonas_horas_en_sobreoferta_en_horas_bajas": [
+  116,
+  154
+ ],
+ "eventos_de_lluvia": [
+  {
+   "fecha": "2024-03-05",
+   "horas": "12-14",
+   "refuerzo_pago": 0.964,
+   "con_refuerzo": false,
+   "pedidos": 1163,
+   "gasto_sobre_referencia_mxn": -3922,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": 20664,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": 13434,
+   "costo_solo_aumentos_al_objetivo_mxn": 21001,
+   "costo_solo_aumentos_al_minimo_mxn": 14294,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 21
+  },
+  {
+   "fecha": "2024-03-08",
+   "horas": "12-14",
+   "refuerzo_pago": 0.87,
+   "con_refuerzo": false,
+   "pedidos": 1281,
+   "gasto_sobre_referencia_mxn": -11629,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": 30092,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": 22119,
+   "costo_solo_aumentos_al_objetivo_mxn": 30092,
+   "costo_solo_aumentos_al_minimo_mxn": 22119,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 42
+  },
+  {
+   "fecha": "2024-03-12",
+   "horas": "19-21",
+   "refuerzo_pago": 1.402,
+   "con_refuerzo": true,
+   "pedidos": 1291,
+   "gasto_sobre_referencia_mxn": 33929,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": -14881,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": -23106,
+   "costo_solo_aumentos_al_objetivo_mxn": 0,
+   "costo_solo_aumentos_al_minimo_mxn": 0,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 0,
+   "zonas_horas_saturadas_evitadas": 35.2,
+   "costo_por_zona_hora_evitada_mxn": 963
+  },
+  {
+   "fecha": "2024-03-15",
+   "horas": "12-14",
+   "refuerzo_pago": 1.125,
+   "con_refuerzo": true,
+   "pedidos": 1235,
+   "gasto_sobre_referencia_mxn": 9202,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": 8598,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": 912,
+   "costo_solo_aumentos_al_objetivo_mxn": 9372,
+   "costo_solo_aumentos_al_minimo_mxn": 3809,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 3,
+   "zonas_horas_saturadas_evitadas": 32.2,
+   "costo_por_zona_hora_evitada_mxn": 285
+  },
+  {
+   "fecha": "2024-03-20",
+   "horas": "19-21",
+   "refuerzo_pago": 1.22,
+   "con_refuerzo": true,
+   "pedidos": 1197,
+   "gasto_sobre_referencia_mxn": 17076,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": 589,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": -7039,
+   "costo_solo_aumentos_al_objetivo_mxn": 3480,
+   "costo_solo_aumentos_al_minimo_mxn": 81,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 1,
+   "zonas_horas_saturadas_evitadas": 34.2,
+   "costo_por_zona_hora_evitada_mxn": 499
+  },
+  {
+   "fecha": "2024-03-25",
+   "horas": "12-14",
+   "refuerzo_pago": 0.873,
+   "con_refuerzo": false,
+   "pedidos": 1165,
+   "gasto_sobre_referencia_mxn": -10727,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": 27500,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": 20257,
+   "costo_solo_aumentos_al_objetivo_mxn": 27500,
+   "costo_solo_aumentos_al_minimo_mxn": 20257,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 37
+  },
+  {
+   "fecha": "2024-03-28",
+   "horas": "19-21",
+   "refuerzo_pago": 0.842,
+   "con_refuerzo": false,
+   "pedidos": 1217,
+   "gasto_sobre_referencia_mxn": -13286,
+   "costo_de_llevar_a_refuerzo_objetivo_mxn": 31216,
+   "costo_de_llevar_a_refuerzo_minimo_mxn": 23474,
+   "costo_solo_aumentos_al_objetivo_mxn": 31216,
+   "costo_solo_aumentos_al_minimo_mxn": 23474,
+   "zonas_horas": 42,
+   "zonas_horas_saturadas": 41
+  }
+ ],
+ "saturacion_media_sin_refuerzo": 0.839,
+ "reasignacion": {
+  "presupuesto_liberado_mxn": 35587,
+  "costo_de_cubrir_eventos_sin_refuerzo_al_minimo_mxn": 79284,
+  "costo_de_cubrirlos_al_objetivo_mxn": 109472,
+  "costo_solo_aumentos_al_minimo_mxn": 80144,
+  "costo_solo_aumentos_al_objetivo_mxn": 109809,
+  "eventos_sin_refuerzo": 4,
+  "base_del_costo": "pago observado en el evento hasta refuerzo por referencia seca, por los pedidos recibidos (neto)",
+  "alcanza_para_el_minimo": false,
+  "alcanza_para_el_objetivo": false
+ },
+ "limites": [
+  "La exposición se aproxima como pago sobre la referencia seca por pedidos recibidos; no son pagos reales.",
+  "Los costos por zona-hora evitada son asociaciones en 7 eventos, no efectos causales del pago.",
+  "El refuerzo no se cobra solo sobre los pedidos observados: un refuerzo mayor atrae más conectados y puede cambiar los pedidos atendidos.",
+  "La referencia seca viene de las fechas de entrenamiento y los eventos incluyen fechas reservadas ya consultadas."
+ ]
+}

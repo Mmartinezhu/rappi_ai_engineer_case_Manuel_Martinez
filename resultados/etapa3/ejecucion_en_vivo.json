@@ -1,0 +1,17 @@
+{
+ "ahora_local": "2026-12-13T15:09",
+ "hora_base": "2026-12-13T15:00",
+ "lead_min": 90,
+ "horizontes": [
+  1,
+  2,
+  3
+ ],
+ "alertas": [],
+ "incidencias": [
+  {
+   "zona": "(todas)",
+   "incidencia": "el reloj local difiere +5.00 h del servidor de Open-Meteo; se usa la hora del servidor (2026-12-13T15:09 en Monterrey)"
+  }
+ ]
+}

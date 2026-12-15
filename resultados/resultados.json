@@ -1,0 +1,3102 @@
+{
+ "filas_validas": 10080,
+ "filas_descartadas": 0,
+ "critico": {
+  "zonas": [
+   "Apodaca Centro",
+   "Carretera Nacional",
+   "Centro",
+   "Cumbres Poniente",
+   "Escobedo",
+   "Independencia",
+   "La Fe",
+   "MTY_Apodaca_Huinalá",
+   "MTY_Guadalupe",
+   "Mitras Centro",
+   "San Nicolás",
+   "San Pedro",
+   "Santa Catarina",
+   "Santiago"
+  ],
+  "matriz": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.23333333333333334,
+    0.3,
+    0.26666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.13333333333333333,
+    0.1,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.16666666666666666,
+    0.23333333333333334,
+    0.3333333333333333,
+    0.03333333333333333,
+    0.03333333333333333,
+    0.06666666666666667,
+    0.0,
+    0.2,
+    0.13333333333333333,
+    0.2,
+    0.03333333333333333,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.23333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.13333333333333333,
+    0.03333333333333333,
+    0.1,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.26666666666666666,
+    0.23333333333333334,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.26666666666666666,
+    0.23333333333333334,
+    0.3,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.13333333333333333,
+    0.06666666666666667,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.26666666666666666,
+    0.23333333333333334,
+    0.23333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.06666666666666667,
+    0.23333333333333334,
+    0.23333333333333334,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.03333333333333333,
+    0.13333333333333333,
+    0.16666666666666666,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.16666666666666666,
+    0.26666666666666666,
+    0.23333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.03333333333333333,
+    0.1,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3,
+    0.3,
+    0.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.16666666666666666,
+    0.13333333333333333,
+    0.16666666666666666,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.23333333333333334,
+    0.4,
+    0.3,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.1,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3,
+    0.2,
+    0.36666666666666664,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.36666666666666664,
+    0.16666666666666666,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.23333333333333334,
+    0.2,
+    0.26666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.03333333333333333,
+    0.13333333333333333,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.23333333333333334,
+    0.3,
+    0.26666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.13333333333333333,
+    0.13333333333333333,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.26666666666666666,
+    0.23333333333333334,
+    0.3,
+    0.03333333333333333,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.23333333333333334,
+    0.1,
+    0.1,
+    0.03333333333333333,
+    0.0
+   ]
+  ],
+  "por_zona": [
+   {
+    "zona": "Apodaca Centro",
+    "horas_validas": 720,
+    "eventos": 37,
+    "proporcion": 0.05138888888888889,
+    "pedidos_expuestos": 997,
+    "pedidos_totales": 6925
+   },
+   {
+    "zona": "Carretera Nacional",
+    "horas_validas": 720,
+    "eventos": 43,
+    "proporcion": 0.059722222222222225,
+    "pedidos_expuestos": 690,
+    "pedidos_totales": 4220
+   },
+   {
+    "zona": "Centro",
+    "horas_validas": 720,
+    "eventos": 35,
+    "proporcion": 0.04861111111111111,
+    "pedidos_expuestos": 1595,
+    "pedidos_totales": 11596
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "horas_validas": 720,
+    "eventos": 30,
+    "proporcion": 0.041666666666666664,
+    "pedidos_expuestos": 852,
+    "pedidos_totales": 7170
+   },
+   {
+    "zona": "Escobedo",
+    "horas_validas": 720,
+    "eventos": 36,
+    "proporcion": 0.05,
+    "pedidos_expuestos": 792,
+    "pedidos_totales": 5513
+   },
+   {
+    "zona": "Independencia",
+    "horas_validas": 720,
+    "eventos": 38,
+    "proporcion": 0.05277777777777778,
+    "pedidos_expuestos": 955,
+    "pedidos_totales": 6366
+   },
+   {
+    "zona": "La Fe",
+    "horas_validas": 720,
+    "eventos": 26,
+    "proporcion": 0.03611111111111111,
+    "pedidos_expuestos": 570,
+    "pedidos_totales": 5503
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "horas_validas": 720,
+    "eventos": 27,
+    "proporcion": 0.0375,
+    "pedidos_expuestos": 368,
+    "pedidos_totales": 3228
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "horas_validas": 720,
+    "eventos": 44,
+    "proporcion": 0.06111111111111111,
+    "pedidos_expuestos": 1416,
+    "pedidos_totales": 8222
+   },
+   {
+    "zona": "Mitras Centro",
+    "horas_validas": 720,
+    "eventos": 40,
+    "proporcion": 0.05555555555555555,
+    "pedidos_expuestos": 1265,
+    "pedidos_totales": 8207
+   },
+   {
+    "zona": "San Nicolás",
+    "horas_validas": 720,
+    "eventos": 45,
+    "proporcion": 0.0625,
+    "pedidos_expuestos": 1571,
+    "pedidos_totales": 9018
+   },
+   {
+    "zona": "San Pedro",
+    "horas_validas": 720,
+    "eventos": 29,
+    "proporcion": 0.04027777777777778,
+    "pedidos_expuestos": 1160,
+    "pedidos_totales": 9843
+   },
+   {
+    "zona": "Santa Catarina",
+    "horas_validas": 720,
+    "eventos": 38,
+    "proporcion": 0.05277777777777778,
+    "pedidos_expuestos": 896,
+    "pedidos_totales": 6120
+   },
+   {
+    "zona": "Santiago",
+    "horas_validas": 720,
+    "eventos": 45,
+    "proporcion": 0.0625,
+    "pedidos_expuestos": 530,
+    "pedidos_totales": 3227
+   }
+  ],
+  "por_hora": [
+   {
+    "hora": 0,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 1,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 2,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 3,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 4,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 5,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 6,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 7,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 8,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 9,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 10,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 11,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   },
+   {
+    "hora": 12,
+    "horas_validas": 420,
+    "eventos": 103,
+    "proporcion": 0.24523809523809523
+   },
+   {
+    "hora": 13,
+    "horas_validas": 420,
+    "eventos": 109,
+    "proporcion": 0.25952380952380955
+   },
+   {
+    "hora": 14,
+    "horas_validas": 420,
+    "eventos": 117,
+    "proporcion": 0.2785714285714286
+   },
+   {
+    "hora": 15,
+    "horas_validas": 420,
+    "eventos": 2,
+    "proporcion": 0.004761904761904762
+   },
+   {
+    "hora": 16,
+    "horas_validas": 420,
+    "eventos": 3,
+    "proporcion": 0.007142857142857143
+   },
+   {
+    "hora": 17,
+    "horas_validas": 420,
+    "eventos": 4,
+    "proporcion": 0.009523809523809525
+   },
+   {
+    "hora": 18,
+    "horas_validas": 420,
+    "eventos": 2,
+    "proporcion": 0.004761904761904762
+   },
+   {
+    "hora": 19,
+    "horas_validas": 420,
+    "eventos": 52,
+    "proporcion": 0.12380952380952381
+   },
+   {
+    "hora": 20,
+    "horas_validas": 420,
+    "eventos": 51,
+    "proporcion": 0.12142857142857143
+   },
+   {
+    "hora": 21,
+    "horas_validas": 420,
+    "eventos": 68,
+    "proporcion": 0.1619047619047619
+   },
+   {
+    "hora": 22,
+    "horas_validas": 420,
+    "eventos": 2,
+    "proporcion": 0.004761904761904762
+   },
+   {
+    "hora": 23,
+    "horas_validas": 420,
+    "eventos": 0,
+    "proporcion": 0.0
+   }
+  ],
+  "top_celdas": [
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 14,
+    "eventos": 12,
+    "horas_validas": 30,
+    "proporcion": 0.4,
+    "pedidos_expuestos": 402
+   },
+   {
+    "zona": "Mitras Centro",
+    "hora": 13,
+    "eventos": 12,
+    "horas_validas": 30,
+    "proporcion": 0.4,
+    "pedidos_expuestos": 372
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 14,
+    "eventos": 11,
+    "horas_validas": 30,
+    "proporcion": 0.36666666666666664,
+    "pedidos_expuestos": 411
+   },
+   {
+    "zona": "San Nicolás",
+    "hora": 20,
+    "eventos": 11,
+    "horas_validas": 30,
+    "proporcion": 0.36666666666666664,
+    "pedidos_expuestos": 363
+   },
+   {
+    "zona": "Carretera Nacional",
+    "hora": 14,
+    "eventos": 10,
+    "horas_validas": 30,
+    "proporcion": 0.3333333333333333,
+    "pedidos_expuestos": 171
+   },
+   {
+    "zona": "Centro",
+    "hora": 12,
+    "eventos": 10,
+    "horas_validas": 30,
+    "proporcion": 0.3333333333333333,
+    "pedidos_expuestos": 443
+   },
+   {
+    "zona": "Centro",
+    "hora": 13,
+    "eventos": 10,
+    "horas_validas": 30,
+    "proporcion": 0.3333333333333333,
+    "pedidos_expuestos": 465
+   },
+   {
+    "zona": "Apodaca Centro",
+    "hora": 13,
+    "eventos": 9,
+    "horas_validas": 30,
+    "proporcion": 0.3,
+    "pedidos_expuestos": 246
+   },
+   {
+    "zona": "Escobedo",
+    "hora": 14,
+    "eventos": 9,
+    "horas_validas": 30,
+    "proporcion": 0.3,
+    "pedidos_expuestos": 204
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "hora": 12,
+    "eventos": 9,
+    "horas_validas": 30,
+    "proporcion": 0.3,
+    "pedidos_expuestos": 290
+   }
+  ],
+  "total": {
+   "horas_validas": 10080,
+   "eventos": 513,
+   "pedidos_expuestos": 13657,
+   "pedidos_totales": 95158,
+   "eventos_en_seco": 348,
+   "eventos_con_lluvia": 165
+  }
+ },
+ "lluvia": {
+  "filas": [
+   {
+    "categoria": "ligera",
+    "horas_zona": 252,
+    "horas_ciudad": 18,
+    "fechas": 14,
+    "ratio_lluvia": 1.3970136144049188,
+    "ratio_base_seca": 1.0828830536859735,
+    "cambio_ratio": 0.2900872440931561,
+    "cambio_ratio_ic": [
+     0.08983980588226197,
+     0.524741671527647
+    ],
+    "cambio_pedidos": 0.11386051940472708,
+    "cambio_conectados": -0.1366006256517206,
+    "parte_log_por_pedidos": 0.42335201354791147,
+    "sat_lluvia": 0.21825396825396826,
+    "sat_base_seca": 0.04497354497354497,
+    "dif_sat": 0.1732804232804233,
+    "dif_sat_ic": [
+     0.05496323529411765,
+     0.3228499212184873
+    ],
+    "soporte_base_min": 2
+   },
+   {
+    "categoria": "moderada",
+    "horas_zona": 238,
+    "horas_ciudad": 17,
+    "fechas": 7,
+    "ratio_lluvia": 1.559672031582144,
+    "ratio_base_seca": 1.1904773029927809,
+    "cambio_ratio": 0.310123282200536,
+    "cambio_ratio_ic": [
+     0.11127896516057745,
+     0.6435318557520324
+    ],
+    "cambio_pedidos": 0.20951409058795822,
+    "cambio_conectados": -0.07679368268579301,
+    "parte_log_por_pedidos": 0.7041974929032108,
+    "sat_lluvia": 0.2689075630252101,
+    "sat_base_seca": 0.10504201680672269,
+    "dif_sat": 0.1638655462184874,
+    "dif_sat_ic": [
+     -0.03650793650793652,
+     0.3746945488721804
+    ],
+    "soporte_base_min": 2
+   },
+   {
+    "categoria": "fuerte",
+    "horas_zona": 126,
+    "horas_ciudad": 9,
+    "fechas": 5,
+    "ratio_lluvia": 1.4779746835443037,
+    "ratio_base_seca": 1.176490400808353,
+    "cambio_ratio": 0.2562573247761344,
+    "cambio_ratio_ic": [
+     -0.0720630569453874,
+     0.9837506387327544
+    ],
+    "cambio_pedidos": 0.2535070140280562,
+    "cambio_conectados": -0.0021892893230043287,
+    "parte_log_por_pedidos": 0.9903930968868121,
+    "sat_lluvia": 0.36507936507936506,
+    "sat_base_seca": 0.07407407407407407,
+    "dif_sat": 0.29100529100529104,
+    "dif_sat_ic": [
+     -0.019047619047619042,
+     0.708994708994709
+    ],
+    "soporte_base_min": 3
+   },
+   {
+    "categoria": "toda lluvia",
+    "horas_zona": 616,
+    "horas_ciudad": 44,
+    "fechas": 14,
+    "ratio_lluvia": 1.489198144466534,
+    "ratio_base_seca": 1.1524205209669864,
+    "cambio_ratio": 0.29223501089425263,
+    "cambio_ratio_ic": [
+     0.061243764060820084,
+     0.600059646811908
+    ],
+    "cambio_pedidos": 0.19141115136520281,
+    "cambio_conectados": -0.07802285085843463,
+    "parte_log_por_pedidos": 0.6831384381889707,
+    "sat_lluvia": 0.26785714285714285,
+    "sat_base_seca": 0.07413419913419914,
+    "dif_sat": 0.19372294372294374,
+    "dif_sat_ic": [
+     0.024396365129123753,
+     0.3390359072884862
+    ],
+    "soporte_base_min": 2
+   }
+  ],
+  "horas_sin_base_seca": 0,
+  "horas_con_control_posterior": 462,
+  "horas_pareadas": 616
+ },
+ "territorial": {
+  "zonas": [
+   {
+    "zona": "Apodaca Centro",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 10,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.22727272727272727,
+    "sat_base_seca": 0.06818181818181818,
+    "dif": 0.1590909090909091,
+    "ic": [
+     -0.007416020671834628,
+     0.3232397504456328
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Carretera Nacional",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 19,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.4318181818181818,
+    "sat_base_seca": 0.08333333333333333,
+    "dif": 0.3484848484848485,
+    "ic": [
+     0.1111111111111111,
+     0.5432098765432098
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Centro",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 11,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.25,
+    "sat_base_seca": 0.0606060606060606,
+    "dif": 0.18939393939393942,
+    "ic": [
+     0.024669312169312174,
+     0.33333333333333337
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 10,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.22727272727272727,
+    "sat_base_seca": 0.0606060606060606,
+    "dif": 0.16666666666666669,
+    "ic": [
+     0.011859668109668117,
+     0.3269261006289308
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Escobedo",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 12,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.2727272727272727,
+    "sat_base_seca": 0.056818181818181816,
+    "dif": 0.2159090909090909,
+    "ic": [
+     0.056352124183006544,
+     0.3783344594594595
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Independencia",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 11,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.25,
+    "sat_base_seca": 0.0606060606060606,
+    "dif": 0.18939393939393942,
+    "ic": [
+     0.021705856255545688,
+     0.3611111111111111
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "La Fe",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 9,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.20454545454545456,
+    "sat_base_seca": 0.0606060606060606,
+    "dif": 0.14393939393939395,
+    "ic": [
+     -0.007946428571428563,
+     0.2907801418439716
+    ],
+    "bajo_soporte": true
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 9,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.20454545454545456,
+    "sat_base_seca": 0.06628787878787878,
+    "dif": 0.13825757575757577,
+    "ic": [
+     -0.028735632183908042,
+     0.2766252955082741
+    ],
+    "bajo_soporte": true
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 12,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.2727272727272727,
+    "sat_base_seca": 0.09848484848484848,
+    "dif": 0.17424242424242425,
+    "ic": [
+     -0.01016295025728988,
+     0.3571726190476189
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Mitras Centro",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 12,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.2727272727272727,
+    "sat_base_seca": 0.06818181818181818,
+    "dif": 0.20454545454545456,
+    "ic": [
+     0.04253102836879434,
+     0.3703878406708595
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "San Nicolás",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 9,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.20454545454545456,
+    "sat_base_seca": 0.09090909090909091,
+    "dif": 0.11363636363636363,
+    "ic": [
+     -0.046296296296296294,
+     0.2558288610614191
+    ],
+    "bajo_soporte": true
+   },
+   {
+    "zona": "San Pedro",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 10,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.22727272727272727,
+    "sat_base_seca": 0.08333333333333333,
+    "dif": 0.14393939393939395,
+    "ic": [
+     -0.028614718614718603,
+     0.3153271692745377
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Santa Catarina",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 11,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.25,
+    "sat_base_seca": 0.09848484848484848,
+    "dif": 0.15151515151515152,
+    "ic": [
+     -0.02564102564102564,
+     0.30910173160173154
+    ],
+    "bajo_soporte": false
+   },
+   {
+    "zona": "Santiago",
+    "horas_lluvia": 44,
+    "eventos_lluvia": 20,
+    "fechas_lluvia": 14,
+    "sat_lluvia": 0.45454545454545453,
+    "sat_base_seca": 0.08143939393939394,
+    "dif": 0.3731060606060606,
+    "ic": [
+     0.08770885547201338,
+     0.6231266996891996
+    ],
+    "bajo_soporte": false
+   }
+  ],
+  "por_dia": [
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.16666666666666666
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "Apodaca Centro",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.33333333333333337
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.6666666666666666
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 4,
+    "dif": 0.7333333333333333
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.2
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 2,
+    "dif": 0.33333333333333337
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 1,
+    "dif": 0.16666666666666669
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Carretera Nacional",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 5,
+    "dif": 0.6666666666666667
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.13333333333333333
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 1,
+    "dif": 0.3333333333333333
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.42857142857142855
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.3333333333333333
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 1,
+    "dif": 0.3333333333333333
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.08333333333333333
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 1,
+    "dif": 0.0
+   },
+   {
+    "zona": "Cumbres Poniente",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.42857142857142855
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 0.75
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.06666666666666668
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.75
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 1,
+    "dif": 0.25
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.08333333333333333
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "Escobedo",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.38095238095238093
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.16666666666666666
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Independencia",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.33333333333333337
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.3333333333333333
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.13333333333333333
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.13333333333333333
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 2,
+    "dif": 0.4166666666666667
+   },
+   {
+    "zona": "La Fe",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 2,
+    "dif": 0.2857142857142857
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.25
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.3333333333333333
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.2
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 2,
+    "dif": 0.4166666666666667
+   },
+   {
+    "zona": "MTY_Apodaca_Huinalá",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.42857142857142855
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.13333333333333336
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.2
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.2
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.08333333333333333
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.42857142857142855
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 1.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 1,
+    "dif": 0.6666666666666667
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.13333333333333336
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.13333333333333333
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.38095238095238093
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.3333333333333333
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.13333333333333333
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.25
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 2,
+    "dif": 0.33333333333333337
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.33333333333333337
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.13333333333333336
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.2
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.08333333333333333
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.38095238095238093
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.3333333333333333
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.2
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.06666666666666667
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": -0.2
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 1,
+    "dif": 0.3333333333333333
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.16666666666666666
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5833333333333334
+   },
+   {
+    "zona": "Santa Catarina",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 3,
+    "dif": 0.38095238095238093
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-01",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": -0.25
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-02",
+    "horas_lluvia": 2,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-04",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-05",
+    "horas_lluvia": 5,
+    "eventos": 5,
+    "dif": 1.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-07",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-08",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.6666666666666666
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-09",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-12",
+    "horas_lluvia": 5,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-15",
+    "horas_lluvia": 5,
+    "eventos": 1,
+    "dif": 0.13333333333333336
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-16",
+    "horas_lluvia": 3,
+    "eventos": 1,
+    "dif": 0.3333333333333333
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-18",
+    "horas_lluvia": 1,
+    "eventos": 0,
+    "dif": 0.0
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-20",
+    "horas_lluvia": 4,
+    "eventos": 0,
+    "dif": -0.25
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-25",
+    "horas_lluvia": 4,
+    "eventos": 3,
+    "dif": 0.5
+   },
+   {
+    "zona": "Santiago",
+    "fecha": "2024-03-28",
+    "horas_lluvia": 7,
+    "eventos": 7,
+    "dif": 0.9047619047619048
+   }
+  ],
+  "agrupado_bajo_soporte": {
+   "zonas": [
+    "La Fe",
+    "MTY_Apodaca_Huinalá",
+    "San Nicolás"
+   ],
+   "horas_lluvia": 132,
+   "eventos_lluvia": 27,
+   "dif": 0.13194444444444445,
+   "ic": [
+    -0.022660103946441145,
+    0.26682657163742685
+   ]
+  },
+  "global": {
+   "dif": 0.19372294372294374,
+   "ic": [
+    0.024396365129123753,
+    0.3390359072884862
+   ],
+   "horas": 616
+  },
+  "min_eventos": 10
+ },
+ "calibracion": {
+  "referencia": "mediana de EARNINGS en horas secas, misma zona, hora y tipo de día (entre semana o fin de semana)",
+  "niveles_referencia": {
+   "zona_hora_tipo_dia": 672
+  },
+  "factor_pago_alto": 1.15,
+  "horas_pago_alto": 596,
+  "horas_pago_normal": 9484,
+  "sobreoferta_en_pago_alto": 0.19798657718120805,
+  "sobreoferta_en_pago_normal": 0.22553774778574442,
+  "eventos_conjuntos": 118,
+  "gasto_aprox_total": 64359.5,
+  "gasto_exceso_total": 23153.85,
+  "por_fecha": [
+   {
+    "fecha": "2024-03-01",
+    "dia": 4,
+    "conjuntos": 0,
+    "pago_alto": 11,
+    "sobreoferta": 66,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 10.25
+   },
+   {
+    "fecha": "2024-03-02",
+    "dia": 5,
+    "conjuntos": 0,
+    "pago_alto": 15,
+    "sobreoferta": 73,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-03",
+    "dia": 6,
+    "conjuntos": 29,
+    "pago_alto": 54,
+    "sobreoferta": 97,
+    "gasto_aprox": 10920.0,
+    "gasto_exceso": 3943.2000000000003,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-04",
+    "dia": 0,
+    "conjuntos": 0,
+    "pago_alto": 10,
+    "sobreoferta": 74,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-05",
+    "dia": 1,
+    "conjuntos": 0,
+    "pago_alto": 9,
+    "sobreoferta": 69,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-06",
+    "dia": 2,
+    "conjuntos": 0,
+    "pago_alto": 14,
+    "sobreoferta": 68,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-07",
+    "dia": 3,
+    "conjuntos": 27,
+    "pago_alto": 38,
+    "sobreoferta": 99,
+    "gasto_aprox": 17161.3,
+    "gasto_exceso": 6045.199999999998,
+    "ref_mismo_dia_semana": 6.333333333333333
+   },
+   {
+    "fecha": "2024-03-08",
+    "dia": 4,
+    "conjuntos": 0,
+    "pago_alto": 3,
+    "sobreoferta": 73,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 10.25
+   },
+   {
+    "fecha": "2024-03-09",
+    "dia": 5,
+    "conjuntos": 0,
+    "pago_alto": 9,
+    "sobreoferta": 71,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-10",
+    "dia": 6,
+    "conjuntos": 0,
+    "pago_alto": 6,
+    "sobreoferta": 74,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 9.666666666666666
+   },
+   {
+    "fecha": "2024-03-11",
+    "dia": 0,
+    "conjuntos": 0,
+    "pago_alto": 11,
+    "sobreoferta": 71,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-12",
+    "dia": 1,
+    "conjuntos": 0,
+    "pago_alto": 64,
+    "sobreoferta": 72,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-13",
+    "dia": 2,
+    "conjuntos": 0,
+    "pago_alto": 13,
+    "sobreoferta": 71,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-14",
+    "dia": 3,
+    "conjuntos": 19,
+    "pago_alto": 50,
+    "sobreoferta": 94,
+    "gasto_aprox": 9186.1,
+    "gasto_exceso": 3311.85,
+    "ref_mismo_dia_semana": 9.0
+   },
+   {
+    "fecha": "2024-03-15",
+    "dia": 4,
+    "conjuntos": 0,
+    "pago_alto": 50,
+    "sobreoferta": 72,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 10.25
+   },
+   {
+    "fecha": "2024-03-16",
+    "dia": 5,
+    "conjuntos": 0,
+    "pago_alto": 9,
+    "sobreoferta": 74,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-17",
+    "dia": 6,
+    "conjuntos": 0,
+    "pago_alto": 7,
+    "sobreoferta": 72,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 9.666666666666666
+   },
+   {
+    "fecha": "2024-03-18",
+    "dia": 0,
+    "conjuntos": 1,
+    "pago_alto": 11,
+    "sobreoferta": 68,
+    "gasto_aprox": 59.9,
+    "gasto_exceso": 8.299999999999997,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-19",
+    "dia": 1,
+    "conjuntos": 0,
+    "pago_alto": 15,
+    "sobreoferta": 72,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-20",
+    "dia": 2,
+    "conjuntos": 0,
+    "pago_alto": 53,
+    "sobreoferta": 71,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-21",
+    "dia": 3,
+    "conjuntos": 0,
+    "pago_alto": 12,
+    "sobreoferta": 68,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 15.333333333333334
+   },
+   {
+    "fecha": "2024-03-22",
+    "dia": 4,
+    "conjuntos": 41,
+    "pago_alto": 53,
+    "sobreoferta": 117,
+    "gasto_aprox": 26972.5,
+    "gasto_exceso": 9837.200000000003,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-23",
+    "dia": 5,
+    "conjuntos": 0,
+    "pago_alto": 10,
+    "sobreoferta": 73,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-24",
+    "dia": 6,
+    "conjuntos": 0,
+    "pago_alto": 11,
+    "sobreoferta": 69,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 9.666666666666666
+   },
+   {
+    "fecha": "2024-03-25",
+    "dia": 0,
+    "conjuntos": 0,
+    "pago_alto": 2,
+    "sobreoferta": 72,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-26",
+    "dia": 1,
+    "conjuntos": 1,
+    "pago_alto": 13,
+    "sobreoferta": 73,
+    "gasto_aprox": 59.7,
+    "gasto_exceso": 8.100000000000001,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-27",
+    "dia": 2,
+    "conjuntos": 0,
+    "pago_alto": 10,
+    "sobreoferta": 72,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-28",
+    "dia": 3,
+    "conjuntos": 0,
+    "pago_alto": 8,
+    "sobreoferta": 67,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 15.333333333333334
+   },
+   {
+    "fecha": "2024-03-29",
+    "dia": 4,
+    "conjuntos": 0,
+    "pago_alto": 13,
+    "sobreoferta": 68,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 10.25
+   },
+   {
+    "fecha": "2024-03-30",
+    "dia": 5,
+    "conjuntos": 0,
+    "pago_alto": 12,
+    "sobreoferta": 77,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   }
+  ],
+  "top_fechas": [
+   {
+    "fecha": "2024-03-22",
+    "dia": 4,
+    "conjuntos": 41,
+    "pago_alto": 53,
+    "sobreoferta": 117,
+    "gasto_aprox": 26972.5,
+    "gasto_exceso": 9837.200000000003,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-07",
+    "dia": 3,
+    "conjuntos": 27,
+    "pago_alto": 38,
+    "sobreoferta": 99,
+    "gasto_aprox": 17161.3,
+    "gasto_exceso": 6045.199999999998,
+    "ref_mismo_dia_semana": 6.333333333333333
+   },
+   {
+    "fecha": "2024-03-03",
+    "dia": 6,
+    "conjuntos": 29,
+    "pago_alto": 54,
+    "sobreoferta": 97,
+    "gasto_aprox": 10920.0,
+    "gasto_exceso": 3943.2000000000003,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-14",
+    "dia": 3,
+    "conjuntos": 19,
+    "pago_alto": 50,
+    "sobreoferta": 94,
+    "gasto_aprox": 9186.1,
+    "gasto_exceso": 3311.85,
+    "ref_mismo_dia_semana": 9.0
+   },
+   {
+    "fecha": "2024-03-18",
+    "dia": 0,
+    "conjuntos": 1,
+    "pago_alto": 11,
+    "sobreoferta": 68,
+    "gasto_aprox": 59.9,
+    "gasto_exceso": 8.299999999999997,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-26",
+    "dia": 1,
+    "conjuntos": 1,
+    "pago_alto": 13,
+    "sobreoferta": 73,
+    "gasto_aprox": 59.7,
+    "gasto_exceso": 8.100000000000001,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-01",
+    "dia": 4,
+    "conjuntos": 0,
+    "pago_alto": 11,
+    "sobreoferta": 66,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 10.25
+   },
+   {
+    "fecha": "2024-03-02",
+    "dia": 5,
+    "conjuntos": 0,
+    "pago_alto": 15,
+    "sobreoferta": 73,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.0
+   },
+   {
+    "fecha": "2024-03-04",
+    "dia": 0,
+    "conjuntos": 0,
+    "pago_alto": 10,
+    "sobreoferta": 74,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   },
+   {
+    "fecha": "2024-03-05",
+    "dia": 1,
+    "conjuntos": 0,
+    "pago_alto": 9,
+    "sobreoferta": 69,
+    "gasto_aprox": 0.0,
+    "gasto_exceso": 0.0,
+    "ref_mismo_dia_semana": 0.3333333333333333
+   }
+  ],
+  "sensibilidad": [
+   {
+    "factor": 1.1,
+    "horas_pago_alto": 1078,
+    "conjuntos": 205,
+    "sobreoferta_en_pago_alto": 0.1901669758812616
+   },
+   {
+    "factor": 1.15,
+    "horas_pago_alto": 596,
+    "conjuntos": 118,
+    "sobreoferta_en_pago_alto": 0.19798657718120805
+   },
+   {
+    "factor": 1.25,
+    "horas_pago_alto": 394,
+    "conjuntos": 116,
+    "sobreoferta_en_pago_alto": 0.29441624365482233
+   }
+  ],
+  "ejemplos": [
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-14",
+    "hora": 11,
+    "pago": 86.0,
+    "referencia": 54.75,
+    "pedidos": 17,
+    "conectados": 36
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-22",
+    "hora": 16,
+    "pago": 87.8,
+    "referencia": 54.6,
+    "pedidos": 14,
+    "conectados": 32
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-22",
+    "hora": 17,
+    "pago": 87.7,
+    "referencia": 53.65,
+    "pedidos": 12,
+    "conectados": 31
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-07",
+    "hora": 16,
+    "pago": 86.2,
+    "referencia": 55.4,
+    "pedidos": 13,
+    "conectados": 27
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-22",
+    "hora": 15,
+    "pago": 86.2,
+    "referencia": 55.6,
+    "pedidos": 13,
+    "conectados": 29
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-07",
+    "hora": 15,
+    "pago": 86.1,
+    "referencia": 55.6,
+    "pedidos": 13,
+    "conectados": 30
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-22",
+    "hora": 17,
+    "pago": 87.7,
+    "referencia": 55.4,
+    "pedidos": 12,
+    "conectados": 33
+   },
+   {
+    "zona": "Mitras Centro",
+    "fecha": "2024-03-14",
+    "hora": 11,
+    "pago": 86.4,
+    "referencia": 55.0,
+    "pedidos": 11,
+    "conectados": 25
+   },
+   {
+    "zona": "Centro",
+    "fecha": "2024-03-07",
+    "hora": 16,
+    "pago": 83.2,
+    "referencia": 54.6,
+    "pedidos": 12,
+    "conectados": 33
+   },
+   {
+    "zona": "San Pedro",
+    "fecha": "2024-03-22",
+    "hora": 15,
+    "pago": 86.0,
+    "referencia": 54.8,
+    "pedidos": 11,
+    "conectados": 25
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-22",
+    "hora": 17,
+    "pago": 87.9,
+    "referencia": 54.15,
+    "pedidos": 10,
+    "conectados": 23
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-22",
+    "hora": 15,
+    "pago": 87.4,
+    "referencia": 57.15,
+    "pedidos": 11,
+    "conectados": 23
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-22",
+    "hora": 17,
+    "pago": 85.5,
+    "referencia": 55.7,
+    "pedidos": 11,
+    "conectados": 26
+   },
+   {
+    "zona": "MTY_Guadalupe",
+    "fecha": "2024-03-22",
+    "hora": 16,
+    "pago": 87.1,
+    "referencia": 52.4,
+    "pedidos": 9,
+    "conectados": 23
+   },
+   {
+    "zona": "San Nicolás",
+    "fecha": "2024-03-22",
+    "hora": 16,
+    "pago": 85.0,
+    "referencia": 56.8,
+    "pedidos": 11,
+    "conectados": 24
+   }
+  ]
+ },
+ "pago": {
+  "agregado": {
+   "coef_por_10_mxn": -0.02721215202417147,
+   "ic": [
+    -0.031948819761056554,
+    -0.022313939872355366
+   ]
+  },
+  "condicionado": {
+   "coef_por_10_mxn": -0.1174965236762381,
+   "ic": [
+    -0.154480079944851,
+    -0.08539025473587096
+   ]
+  },
+  "ajustes": {
+   "sin_controles": -0.02721215202417147,
+   "solo_lluvia": -0.04457024725981083,
+   "solo_zona_hora": -0.10417757577526165,
+   "los_tres": -0.1174965236762381
+  },
+  "interaccion": {
+   "coef_seco_por_10": -0.1070390758250578,
+   "coef_extra_lluvia_por_10": -0.0659389928372203,
+   "ic_extra": [
+    -0.1471036879647983,
+    0.02488022236099893
+   ]
+  },
+  "respuesta_a_saturacion_previa": {
+   "pares": 10066,
+   "dif_mxn_sin_controles": 2.9728908935048852,
+   "dif_mxn_condicionada": -2.4776859067359753,
+   "ic_condicionada": [
+    -4.880493444190761,
+    0.7019219690745641
+   ]
+  },
+  "quintiles": {
+   "cortes_mxn": [
+    51.7,
+    54.2,
+    56.8,
+    59.4
+   ],
+   "todos": [
+    0.06365914786967418,
+    0.0872210953346856,
+    0.05828516377649326,
+    0.03490136570561457,
+    0.011650485436893204
+   ],
+   "seco": [
+    0.06365914786967418,
+    0.06920600858369098,
+    0.035897435897435895,
+    0.011950027159152634,
+    0.0
+   ],
+   "lluvia": [
+    null,
+    0.39814814814814814,
+    0.40476190476190477,
+    0.34558823529411764,
+    0.0975609756097561
+   ],
+   "n_seco": [
+    1995,
+    1864,
+    1950,
+    1841,
+    1814
+   ],
+   "n_lluvia": [
+    0,
+    108,
+    126,
+    136,
+    246
+   ]
+  },
+  "solapamiento": {
+   "coeficiente": 0.7203757780680857,
+   "mediana_seco": 55.4,
+   "mediana_lluvia": 58.05,
+   "lluvia_dentro_p5_p95_seco": 0.801948051948052
+  },
+  "nota": "Asociaciones del histórico; no se atribuye causalidad porque el pago pudo fijarse en respuesta a la demanda o a la saturación previa."
+ }
+}

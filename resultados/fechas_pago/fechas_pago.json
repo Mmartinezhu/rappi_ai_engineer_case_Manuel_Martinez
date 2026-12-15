@@ -1,0 +1,224 @@
+{
+ "ventanas": {
+  "principal": {
+   "dias_de_pago": [
+    "2024-03-01",
+    "2024-03-02",
+    "2024-03-15",
+    "2024-03-16",
+    "2024-03-29",
+    "2024-03-30"
+   ],
+   "indice_en_pago": 0.998,
+   "indice_resto": 1.001,
+   "diferencia_pct": -0.36,
+   "desviacion_entre_dias_ordinarios": 0.012,
+   "dias_ordinarios_con_indice_mayor_o_igual": 14,
+   "dias_ordinarios": 24,
+   "proporcion_de_grupos_al_azar_con_media_mayor_o_igual": 0.718
+  },
+  "adelantada": {
+   "dias_de_pago": [
+    "2024-03-01",
+    "2024-03-02",
+    "2024-03-15",
+    "2024-03-16",
+    "2024-03-27",
+    "2024-03-28"
+   ],
+   "indice_en_pago": 1.005,
+   "indice_resto": 0.999,
+   "diferencia_pct": 0.52,
+   "desviacion_entre_dias_ordinarios": 0.011,
+   "dias_ordinarios_con_indice_mayor_o_igual": 6,
+   "dias_ordinarios": 24,
+   "proporcion_de_grupos_al_azar_con_media_mayor_o_igual": 0.195
+  },
+  "solo_dia_de_pago": {
+   "dias_de_pago": [
+    "2024-03-01",
+    "2024-03-15",
+    "2024-03-29"
+   ],
+   "indice_en_pago": 1.012,
+   "indice_resto": 0.999,
+   "diferencia_pct": 1.32,
+   "desviacion_entre_dias_ordinarios": 0.013,
+   "dias_ordinarios_con_indice_mayor_o_igual": 3,
+   "dias_ordinarios": 27,
+   "proporcion_de_grupos_al_azar_con_media_mayor_o_igual": 0.058
+  }
+ },
+ "indice_por_dia_de_la_semana": {
+  "lun": 1.001,
+  "mar": 0.999,
+  "mié": 1.007,
+  "jue": 1.006,
+  "vie": 1.005,
+  "sáb": 0.986,
+  "dom": 0.999
+ },
+ "indice_por_dia": [
+  {
+   "fecha": "2024-03-01",
+   "dia": "vie",
+   "indice": 1.021
+  },
+  {
+   "fecha": "2024-03-02",
+   "dia": "sáb",
+   "indice": 0.977
+  },
+  {
+   "fecha": "2024-03-03",
+   "dia": "dom",
+   "indice": 0.99
+  },
+  {
+   "fecha": "2024-03-04",
+   "dia": "lun",
+   "indice": 0.992
+  },
+  {
+   "fecha": "2024-03-05",
+   "dia": "mar",
+   "indice": 0.993
+  },
+  {
+   "fecha": "2024-03-06",
+   "dia": "mié",
+   "indice": 1.032
+  },
+  {
+   "fecha": "2024-03-07",
+   "dia": "jue",
+   "indice": 0.997
+  },
+  {
+   "fecha": "2024-03-08",
+   "dia": "vie",
+   "indice": 1.011
+  },
+  {
+   "fecha": "2024-03-09",
+   "dia": "sáb",
+   "indice": 0.994
+  },
+  {
+   "fecha": "2024-03-10",
+   "dia": "dom",
+   "indice": 0.999
+  },
+  {
+   "fecha": "2024-03-11",
+   "dia": "lun",
+   "indice": 1.01
+  },
+  {
+   "fecha": "2024-03-12",
+   "dia": "mar",
+   "indice": 1.005
+  },
+  {
+   "fecha": "2024-03-13",
+   "dia": "mié",
+   "indice": 1.0
+  },
+  {
+   "fecha": "2024-03-14",
+   "dia": "jue",
+   "indice": 0.996
+  },
+  {
+   "fecha": "2024-03-15",
+   "dia": "vie",
+   "indice": 1.013
+  },
+  {
+   "fecha": "2024-03-16",
+   "dia": "sáb",
+   "indice": 0.988
+  },
+  {
+   "fecha": "2024-03-17",
+   "dia": "dom",
+   "indice": 0.995
+  },
+  {
+   "fecha": "2024-03-18",
+   "dia": "lun",
+   "indice": 1.004
+  },
+  {
+   "fecha": "2024-03-19",
+   "dia": "mar",
+   "indice": 0.993
+  },
+  {
+   "fecha": "2024-03-20",
+   "dia": "mié",
+   "indice": 1.0
+  },
+  {
+   "fecha": "2024-03-21",
+   "dia": "jue",
+   "indice": 1.002
+  },
+  {
+   "fecha": "2024-03-22",
+   "dia": "vie",
+   "indice": 0.979
+  },
+  {
+   "fecha": "2024-03-23",
+   "dia": "sáb",
+   "indice": 0.988
+  },
+  {
+   "fecha": "2024-03-24",
+   "dia": "dom",
+   "indice": 1.013
+  },
+  {
+   "fecha": "2024-03-25",
+   "dia": "lun",
+   "indice": 0.999
+  },
+  {
+   "fecha": "2024-03-26",
+   "dia": "mar",
+   "indice": 1.005
+  },
+  {
+   "fecha": "2024-03-27",
+   "dia": "mié",
+   "indice": 0.998
+  },
+  {
+   "fecha": "2024-03-28",
+   "dia": "jue",
+   "indice": 1.03
+  },
+  {
+   "fecha": "2024-03-29",
+   "dia": "vie",
+   "indice": 1.003
+  },
+  {
+   "fecha": "2024-03-30",
+   "dia": "sáb",
+   "indice": 0.983
+  }
+ ],
+ "demanda_total": {
+  "pedidos_dia_con_lluvia_media": 3239,
+  "pedidos_dia_sin_lluvia_media": 3113
+ },
+ "metodo": "Índice = pedidos por zona y hora secas entre la media de esa zona y hora en todas las horas secas del periodo; solo se usan horas sin lluvia.",
+ "limites": [
+  "El periodo tiene 30 días y solo tres ventanas de pago, una de ellas en Semana Santa.",
+  "El día exacto de pago depende de cada empresa; las ventanas se fijaron por la costumbre general y no se ajustaron a los datos.",
+  "Una diferencia pequeña frente a la dispersión entre días ordinarios no distingue un efecto del ruido.",
+  "El índice mide demanda en horas secas, de modo que no recoge el efecto combinado de la lluvia y el pago."
+ ]
+}

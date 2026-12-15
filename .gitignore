@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.xlsx
+.env
+out/
+*.sqlite
+
+# Guía de la presentación generada localmente
+presentacion/

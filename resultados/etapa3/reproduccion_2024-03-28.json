@@ -1,0 +1,2038 @@
+{
+ "fecha": "2024-03-28",
+ "aciertos": 13,
+ "falsas_alarmas": 32,
+ "omitidos": 43,
+ "eventos": [
+  {
+   "zona": "Apodaca Centro",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 67.85,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.076923076923077,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "MTY_Apodaca_Huinalá",
+     "p": 0.195
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 1.85,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Carretera Nacional",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.1653,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 72.9,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.0,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.8819444444444444,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Santiago",
+     "p": 0.195
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.0,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Centro",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 68.05,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9583333333333335,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Independencia",
+     "p": 0.165
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 1.86,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 67.5,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 68.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0741758241758244,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 1.81,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Escobedo",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 54.1,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 67.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "Cumbres Poniente",
+     "p": 0.195
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.38,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Independencia",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.1653,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 58.65,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.73,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.9,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "MTY_Guadalupe",
+     "p": 0.298
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.1,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.2976,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 55.8,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9375,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "MTY_Apodaca_Huinalá",
+     "p": 0.195
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.23,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Mitras Centro",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.2535,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.25,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.6,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.03125,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Cumbres Poniente",
+     "p": 0.195
+    },
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    },
+    {
+     "zona": "Santa Catarina",
+     "p": 0.239
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.14,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "San Nicolás",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 62.5,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.7,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9428104575163399,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "San Pedro",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.18,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 58.3,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 69.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.1666666666666665,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Independencia",
+     "p": 0.165
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "Santa Catarina",
+     "p": 0.239
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.37,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santa Catarina",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.2388,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.3,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.4,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.24,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santiago",
+   "fecha": "2024-03-28",
+   "hora": 12,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 58.1,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 67.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 10:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Carretera Nacional",
+     "p": 0.165
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.75,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Apodaca Centro",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 56.4,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.076923076923077,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "MTY_Apodaca_Huinalá",
+     "p": 0.195
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.35,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Carretera Nacional",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.1653,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 56.95,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.0,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.8819444444444444,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Santiago",
+     "p": 0.195
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.4,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Centro",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 69.4,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9583333333333335,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Independencia",
+     "p": 0.165
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 0.86,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 54.6,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 68.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0741758241758244,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.17,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Escobedo",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 62.8,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 67.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "Cumbres Poniente",
+     "p": 0.195
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.11,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Independencia",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.1653,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.4,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 1.86,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 57.5,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "MTY_Guadalupe",
+     "p": 0.298
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.2,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.2976,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 72.1,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9375,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "MTY_Apodaca_Huinalá",
+     "p": 0.195
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.8,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Mitras Centro",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.2535,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 55.5,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.6,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.03125,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Cumbres Poniente",
+     "p": 0.195
+    },
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    },
+    {
+     "zona": "Santa Catarina",
+     "p": 0.239
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.55,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "San Nicolás",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 72.85,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.7,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9428104575163399,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.13,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "San Pedro",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.18,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 72.65,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 69.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.1666666666666665,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Independencia",
+     "p": 0.165
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "Santa Catarina",
+     "p": 0.239
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.62,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santa Catarina",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.2388,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 72.15,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.4,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.15,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santiago",
+   "fecha": "2024-03-28",
+   "hora": 13,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 68.55,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 67.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 11:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Carretera Nacional",
+     "p": 0.165
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.62,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Apodaca Centro",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 68.3,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.076923076923077,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "MTY_Apodaca_Huinalá",
+     "p": 0.195
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.65,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Carretera Nacional",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.1653,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.3,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.0,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.8819444444444444,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Santiago",
+     "p": 0.195
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Centro",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 57.9,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9583333333333335,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Independencia",
+     "p": 0.165
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.22,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.8,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 68.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0741758241758244,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.67,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Escobedo",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 56.7,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 67.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "Cumbres Poniente",
+     "p": 0.195
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.29,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Independencia",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.1653,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 71.6,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.95,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.57,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "La Fe",
+   "hora": 14,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 1.83,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 71.9,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "MTY_Guadalupe",
+     "p": 0.298
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "el pago objetivo no supera al pago base",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 0.92,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.2976,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 58.0,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9375,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "MTY_Apodaca_Huinalá",
+     "p": 0.195
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 1.94,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Mitras Centro",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.2535,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 70.4,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.6,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.03125,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Cumbres Poniente",
+     "p": 0.195
+    },
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "San Nicolás",
+     "p": 0.224
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    },
+    {
+     "zona": "Santa Catarina",
+     "p": 0.239
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.75,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "San Nicolás",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.2241,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 56.3,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 70.7,
+   "ref_pago": "zona",
+   "ratio_proyectado": 1.9428104575163399,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Apodaca Centro",
+     "p": 0.195
+    },
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Escobedo",
+     "p": 0.224
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "San Pedro",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.18,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 56.3,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 69.5,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.1666666666666665,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Centro",
+     "p": 0.224
+    },
+    {
+     "zona": "Independencia",
+     "p": 0.165
+    },
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "Santa Catarina",
+     "p": 0.239
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.1,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santa Catarina",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.2388,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 67.9,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 71.4,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Mitras Centro",
+     "p": 0.253
+    },
+    {
+     "zona": "San Pedro",
+     "p": 0.18
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.77,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santiago",
+   "fecha": "2024-03-28",
+   "hora": 14,
+   "nivel": "alto",
+   "p": 0.1947,
+   "grupo_lluvia": "seco",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 62,
+   "pago_base": 57.8,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": 67.15,
+   "ref_pago": "zona",
+   "ratio_proyectado": 2.0,
+   "hora_accion": "2024-03-28 12:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Carretera Nacional",
+     "p": 0.165
+    }
+   ],
+   "revision_humana": false,
+   "motivos": [
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.5,
+   "lluvia_mm": 0.0
+  },
+  {
+   "zona": "Santiago",
+   "hora": 16,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 1.8
+  },
+  {
+   "zona": "Carretera Nacional",
+   "fecha": "2024-03-28",
+   "hora": 17,
+   "nivel": "alto",
+   "p": 0.2637,
+   "grupo_lluvia": "lluvia_moderada_fuerte",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 7,
+   "pago_base": 54.25,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": null,
+   "ref_pago": "sin_sustento",
+   "ratio_proyectado": 2.3333333333333335,
+   "hora_accion": "2024-03-28 15:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Santiago",
+     "p": 0.341
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "sin horas comparables suficientes para fijar un pago objetivo",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 4.0
+  },
+  {
+   "zona": "Santiago",
+   "fecha": "2024-03-28",
+   "hora": 17,
+   "nivel": "alto",
+   "p": 0.3407,
+   "grupo_lluvia": "lluvia_moderada_fuerte",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 7,
+   "pago_base": 54.1,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": null,
+   "ref_pago": "sin_sustento",
+   "ratio_proyectado": 2.5,
+   "hora_accion": "2024-03-28 15:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Carretera Nacional",
+     "p": 0.264
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "sin horas comparables suficientes para fijar un pago objetivo",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.5,
+   "lluvia_mm": 4.0
+  },
+  {
+   "zona": "Carretera Nacional",
+   "fecha": "2024-03-28",
+   "hora": 18,
+   "nivel": "alto",
+   "p": 0.2637,
+   "grupo_lluvia": "lluvia_moderada_fuerte",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 7,
+   "pago_base": 53.9,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": null,
+   "ref_pago": "sin_sustento",
+   "ratio_proyectado": 2.3333333333333335,
+   "hora_accion": "2024-03-28 16:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Santiago",
+     "p": 0.341
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "sin horas comparables suficientes para fijar un pago objetivo",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": false,
+   "ratio_real": 1.5,
+   "lluvia_mm": 7.0
+  },
+  {
+   "zona": "Santiago",
+   "fecha": "2024-03-28",
+   "hora": 18,
+   "nivel": "alto",
+   "p": 0.3407,
+   "grupo_lluvia": "lluvia_moderada_fuerte",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 7,
+   "pago_base": 52.35,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": null,
+   "ref_pago": "sin_sustento",
+   "ratio_proyectado": 2.5,
+   "hora_accion": "2024-03-28 16:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Carretera Nacional",
+     "p": 0.264
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "sin horas comparables suficientes para fijar un pago objetivo",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.5,
+   "lluvia_mm": 7.0
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.0,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.4,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Centro",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.89,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.08,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.56,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Independencia",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.67,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.8,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.4,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.54,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.79,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.53,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.5,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Santiago",
+   "hora": 19,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 5.33,
+   "lluvia_mm": 9.6
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.27,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.6,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Centro",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.41,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.1,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Independencia",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.0,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "La Fe",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.89,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.6,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.57,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.46,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.53,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.88,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.25,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Santiago",
+   "hora": 20,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 4.67,
+   "lluvia_mm": 10.3
+  },
+  {
+   "zona": "Apodaca Centro",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.1,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Carretera Nacional",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.0,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Centro",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.5,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Cumbres Poniente",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.73,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Escobedo",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.4,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Independencia",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.64,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "La Fe",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 1.82,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "MTY_Apodaca_Huinalá",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.8,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "MTY_Guadalupe",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.53,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Mitras Centro",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.12,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "San Nicolás",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.33,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "San Pedro",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 2.94,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Santa Catarina",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 3.0,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Santiago",
+   "hora": 21,
+   "nivel": null,
+   "saturada_realmente": true,
+   "ratio_real": 4.67,
+   "lluvia_mm": 7.2
+  },
+  {
+   "zona": "Carretera Nacional",
+   "fecha": "2024-03-28",
+   "hora": 22,
+   "nivel": "alto",
+   "p": 0.2637,
+   "grupo_lluvia": "lluvia_moderada_fuerte",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 7,
+   "pago_base": 52.6,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": null,
+   "ref_pago": "sin_sustento",
+   "ratio_proyectado": 2.3333333333333335,
+   "hora_accion": "2024-03-28 20:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Santiago",
+     "p": 0.341
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "sin horas comparables suficientes para fijar un pago objetivo",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.0,
+   "lluvia_mm": 4.0
+  },
+  {
+   "zona": "Santiago",
+   "fecha": "2024-03-28",
+   "hora": 22,
+   "nivel": "alto",
+   "p": 0.3407,
+   "grupo_lluvia": "lluvia_moderada_fuerte",
+   "fuente_lluvia": "libro (clima conocido)",
+   "origen_p": "zona",
+   "n_celda": 7,
+   "pago_base": 55.4,
+   "fuente_pago_base": "referencia_historica",
+   "pago_objetivo": null,
+   "ref_pago": "sin_sustento",
+   "ratio_proyectado": 2.5,
+   "hora_accion": "2024-03-28 20:30",
+   "zonas_cercanas": [
+    {
+     "zona": "Carretera Nacional",
+     "p": 0.264
+    }
+   ],
+   "revision_humana": true,
+   "motivos": [
+    "sin horas comparables suficientes para fijar un pago objetivo",
+    "pago base tomado de una referencia historica, no de una entrada vigente"
+   ],
+   "regla": "reglas-v1",
+   "saturada_realmente": true,
+   "ratio_real": 2.5,
+   "lluvia_mm": 4.0
+  }
+ ]
+}

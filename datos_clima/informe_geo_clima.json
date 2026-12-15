@@ -1,0 +1,1342 @@
+{
+ "puntos": {
+  "Centro": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Centro"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 919,
+   "lon": -100.31850352394085,
+   "lat": 25.682325621091106,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.3185,
+    25.6823
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 18.880010591386494
+  },
+  "Mitras Centro": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Mitras Centro"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 1371,
+   "lon": -100.3617767288766,
+   "lat": 25.72395356009542,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.3618,
+    25.724
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 57.36069389787183
+  },
+  "Apodaca Centro": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Apodaca Centro"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 901,
+   "lon": -100.20540024658418,
+   "lat": 25.78788512618488,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.2054,
+    25.7879
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 70.11545797107746
+  },
+  "Escobedo": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Escobedo"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 1372,
+   "lon": -100.30855613408012,
+   "lat": 25.807568421912308,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.3086,
+    25.8076
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 94.13338719986785
+  },
+  "Carretera Nacional": {
+   "pertenencia_verificable": false,
+   "punto_cubierto_por": [
+    "Carretera Nacional"
+   ],
+   "wkt": {
+    "truncada": true,
+    "caracteres": 32767,
+    "limite_celda": true,
+    "vertices_conservados": 1437,
+    "motivo": "ParseException: Expected number but encountered end of stream"
+   },
+   "zone_id": 944,
+   "lon": -100.232,
+   "lat": 25.5487,
+   "metodo": "centro_info_por_geometria_no_confiable",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.232,
+    25.5487
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 52.171361304882616
+  },
+  "MTY_Apodaca_Huinalá": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "MTY_Apodaca_Huinalá"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 1369,
+   "lon": -100.13665579396557,
+   "lat": 25.716582465246006,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.1367,
+    25.7166
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 129.93778839924855
+  },
+  "San Nicolás": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "San Nicolás"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 928,
+   "lon": -100.28480800523933,
+   "lat": 25.741110631058145,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.2848,
+    25.7411
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 49.82764463825988
+  },
+  "Santa Catarina": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Santa Catarina"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 922,
+   "lon": -100.46152774681967,
+   "lat": 25.688402007894588,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.4615,
+    25.6884
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 58.51066468841321
+  },
+  "San Pedro": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "San Pedro"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 939,
+   "lon": -100.37287868616441,
+   "lat": 25.64607425123293,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.3729,
+    25.6461
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 54.15588336901595
+  },
+  "Cumbres Poniente": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Cumbres Poniente"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 908,
+   "lon": -100.42609625342664,
+   "lat": 25.779952038597838,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.4261,
+    25.78
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 90.19454031340747
+  },
+  "La Fe": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "La Fe"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 1373,
+   "lon": -100.2540357364279,
+   "lat": 25.71047056440882,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.254,
+    25.7105
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 39.25940866836608
+  },
+  "MTY_Guadalupe": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "MTY_Guadalupe"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 909,
+   "lon": -100.16436354221511,
+   "lat": 25.646576752921845,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.1644,
+    25.6466
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 138.61311591592678
+  },
+  "Independencia": {
+   "pertenencia_verificable": true,
+   "punto_cubierto_por": [
+    "Independencia"
+   ],
+   "wkt": {
+    "truncada": false
+   },
+   "zone_id": 1370,
+   "lon": -100.31896027814253,
+   "lat": 25.658259507860173,
+   "metodo": "centroide",
+   "geometria_valida": true,
+   "motivo_invalidez": null,
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.319,
+    25.6583
+   ],
+   "centro_info_dentro": true,
+   "area_km2": 4.588054324904635
+  },
+  "Santiago": {
+   "pertenencia_verificable": false,
+   "punto_cubierto_por": [],
+   "wkt": {
+    "truncada": true,
+    "caracteres": 32767,
+    "limite_celda": true,
+    "vertices_conservados": 1435,
+    "motivo": "ParseException: Expected number but encountered end of stream"
+   },
+   "zone_id": 942,
+   "lon": -100.1522,
+   "lat": 25.4246,
+   "metodo": "centro_info_por_geometria_no_confiable",
+   "geometria_valida": false,
+   "motivo_invalidez": "Self-intersection[-100.163050535182 25.3656891533201]",
+   "centroide_dentro": true,
+   "centro_info": [
+    -100.1522,
+    25.4246
+   ],
+   "centro_info_dentro": false,
+   "area_km2": 26.335688888498563
+  }
+ },
+ "relaciones": {
+  "solapamientos": [
+   {
+    "zonas": [
+     "Centro",
+     "Mitras Centro"
+    ],
+    "area_km2": 0.00026796101727084723
+   },
+   {
+    "zonas": [
+     "Centro",
+     "San Nicolás"
+    ],
+    "area_km2": 0.007505980445433732
+   },
+   {
+    "zonas": [
+     "Centro",
+     "La Fe"
+    ],
+    "area_km2": 0.00632358123317905
+   },
+   {
+    "zonas": [
+     "Centro",
+     "Independencia"
+    ],
+    "area_km2": 0.00011333084709877455
+   },
+   {
+    "zonas": [
+     "Mitras Centro",
+     "San Nicolás"
+    ],
+    "area_km2": 0.0004594400436804606
+   },
+   {
+    "zonas": [
+     "Mitras Centro",
+     "Santa Catarina"
+    ],
+    "area_km2": 0.02554847753199308
+   },
+   {
+    "zonas": [
+     "Mitras Centro",
+     "San Pedro"
+    ],
+    "area_km2": 0.009969597006423553
+   },
+   {
+    "zonas": [
+     "Mitras Centro",
+     "Cumbres Poniente"
+    ],
+    "area_km2": 0.0006160849189830836
+   },
+   {
+    "zonas": [
+     "Apodaca Centro",
+     "MTY_Apodaca_Huinalá"
+    ],
+    "area_km2": 0.003994176858573938
+   },
+   {
+    "zonas": [
+     "Apodaca Centro",
+     "San Nicolás"
+    ],
+    "area_km2": 0.00011065208981720067
+   },
+   {
+    "zonas": [
+     "Escobedo",
+     "San Nicolás"
+    ],
+    "area_km2": 0.000360282617181893
+   },
+   {
+    "zonas": [
+     "MTY_Apodaca_Huinalá",
+     "La Fe"
+    ],
+    "area_km2": 0.0008030517972399697
+   },
+   {
+    "zonas": [
+     "MTY_Apodaca_Huinalá",
+     "MTY_Guadalupe"
+    ],
+    "area_km2": 0.024743738702342984
+   },
+   {
+    "zonas": [
+     "San Nicolás",
+     "La Fe"
+    ],
+    "area_km2": 0.03778982342356561
+   },
+   {
+    "zonas": [
+     "Santa Catarina",
+     "San Pedro"
+    ],
+    "area_km2": 0.01991461249630233
+   },
+   {
+    "zonas": [
+     "San Pedro",
+     "Independencia"
+    ],
+    "area_km2": 0.0026552488527408756
+   },
+   {
+    "zonas": [
+     "La Fe",
+     "MTY_Guadalupe"
+    ],
+    "area_km2": 0.01202379656329284
+   }
+  ],
+  "limites_compartidos": [
+   {
+    "zonas": [
+     "Centro",
+     "San Pedro"
+    ],
+    "longitud_km": 1.2015436541933613
+   },
+   {
+    "zonas": [
+     "Mitras Centro",
+     "Escobedo"
+    ],
+    "longitud_km": 0.6088945364480791
+   },
+   {
+    "zonas": [
+     "Apodaca Centro",
+     "Escobedo"
+    ],
+    "longitud_km": 7.5274365111994435
+   },
+   {
+    "zonas": [
+     "Apodaca Centro",
+     "La Fe"
+    ],
+    "longitud_km": 2.645211667145319
+   },
+   {
+    "zonas": [
+     "Escobedo",
+     "Cumbres Poniente"
+    ],
+    "longitud_km": 2.2717695633185575
+   },
+   {
+    "zonas": [
+     "Carretera Nacional",
+     "Santiago"
+    ],
+    "longitud_km": 0.04978268648951177
+   }
+  ]
+ },
+ "lluvia_libro_horas_con_valores_distintos_entre_zonas": 0,
+ "zonas": {
+  "Centro": {
+   "punto_pedido": [
+    -100.31850352394085,
+    25.682325621091106
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.28293,
+     25.694199
+    ],
+    "desplazamiento_km": 3.801294033212435,
+    "celda_dentro_de_su_zona": false,
+    "celda_cae_en": [
+     "La Fe"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.03798984079098342,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 52.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 65,
+     "coinciden_lluvia": 3,
+     "sensibilidad": 0.06818181818181818,
+     "precision": 0.046153846153846156
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.31243,
+     25.692347
+    ],
+    "desplazamiento_km": 1.2696948982569585,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": 0.008031870101703599,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 18.1,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 21,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.047619047619047616
+    }
+   }
+  },
+  "Mitras Centro": {
+   "punto_pedido": [
+    -100.3617767288766,
+    25.72395356009542
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.39215,
+     25.764498
+    ],
+    "desplazamiento_km": 5.438721837882151,
+    "celda_dentro_de_su_zona": false,
+    "celda_cae_en": [
+     "Cumbres Poniente"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": 0.003219896672540471,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 26.2,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 74,
+     "coinciden_lluvia": 5,
+     "sensibilidad": 0.11363636363636363,
+     "precision": 0.06756756756756757
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.37178,
+     25.717056
+    ],
+    "desplazamiento_km": 1.2619316388585564,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Mitras Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.0019078869013768505,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 36.5,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 24,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.041666666666666664
+    }
+   }
+  },
+  "Apodaca Centro": {
+   "punto_pedido": [
+    -100.20540024658418,
+    25.78788512618488
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.196075,
+     25.764498
+    ],
+    "desplazamiento_km": 2.76308848390801,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Apodaca Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.033060587561874764,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 47.9,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 61,
+     "coinciden_lluvia": 3,
+     "sensibilidad": 0.06818181818181818,
+     "precision": 0.04918032786885246
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.19898,
+     25.80085
+    ],
+    "desplazamiento_km": 1.5784322090358816,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Apodaca Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.01969209019381732,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 40.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 25,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.04
+    }
+   }
+  },
+  "Escobedo": {
+   "punto_pedido": [
+    -100.30855613408012,
+    25.807568421912308
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.30536,
+     25.834797
+    ],
+    "desplazamiento_km": 3.0445382266160825,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Escobedo"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.01940627956359483,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 33.3,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 81,
+     "coinciden_lluvia": 5,
+     "sensibilidad": 0.11363636363636363,
+     "precision": 0.06172839506172839
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.31602,
+     25.797695
+    ],
+    "desplazamiento_km": 1.3280200915847344,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Escobedo"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.026454814712464556,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 24.0,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 23,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.043478260869565216
+    }
+   }
+  },
+  "Carretera Nacional": {
+   "punto_pedido": [
+    -100.232,
+    25.5487
+   ],
+   "metodo_punto": "centro_info_por_geometria_no_confiable",
+   "archivo": {
+    "celda_malla": [
+     -100.16287,
+     25.553602
+    ],
+    "desplazamiento_km": 6.956527598186531,
+    "celda_dentro_de_su_zona": null,
+    "celda_cae_en": null,
+    "pertenencia_de_celda": "indeterminada (geometría truncada)",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.0069845174999624195,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 65.3,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 65,
+     "coinciden_lluvia": 4,
+     "sensibilidad": 0.09090909090909091,
+     "precision": 0.06153846153846154
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.21959,
+     25.536781
+    ],
+    "desplazamiento_km": 1.8184305499176447,
+    "celda_dentro_de_su_zona": null,
+    "celda_cae_en": null,
+    "pertenencia_de_celda": "indeterminada (geometría truncada)",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.01238845182095025,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 45.7,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 14,
+     "coinciden_lluvia": 0,
+     "sensibilidad": 0.0,
+     "precision": 0.0
+    }
+   }
+  },
+  "MTY_Apodaca_Huinalá": {
+   "punto_pedido": [
+    -100.13665579396557,
+    25.716582465246006
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.08707,
+     25.694199
+    ],
+    "desplazamiento_km": 5.5566356777692425,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "MTY_Apodaca_Huinalá"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.006692623349112591,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 49.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 56,
+     "coinciden_lluvia": 4,
+     "sensibilidad": 0.09090909090909091,
+     "precision": 0.07142857142857142
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.13794,
+     25.723352
+    ],
+    "desplazamiento_km": 0.7636535397743563,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "MTY_Apodaca_Huinalá"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.025069852035913484,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 23.9,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 25,
+     "coinciden_lluvia": 0,
+     "sensibilidad": 0.0,
+     "precision": 0.0
+    }
+   }
+  },
+  "San Nicolás": {
+   "punto_pedido": [
+    -100.28480800523933,
+    25.741110631058145
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.29413,
+     25.764498
+    ],
+    "desplazamiento_km": 2.763066009002645,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "San Nicolás"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.015784545519507732,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 40.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 74,
+     "coinciden_lluvia": 5,
+     "sensibilidad": 0.11363636363636363,
+     "precision": 0.06756756756756757
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.28498,
+     25.745811
+    ],
+    "desplazamiento_km": 0.5229417213569609,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "San Nicolás"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.016041781995691815,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 30.3,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 22,
+     "coinciden_lluvia": 2,
+     "sensibilidad": 0.045454545454545456,
+     "precision": 0.09090909090909091
+    }
+   }
+  },
+  "Santa Catarina": {
+   "punto_pedido": [
+    -100.46152774681967,
+    25.688402007894588
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.38086,
+     25.694199
+    ],
+    "desplazamiento_km": 8.108783337621583,
+    "celda_dentro_de_su_zona": false,
+    "celda_cae_en": [
+     "Mitras Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.03527519170662049,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 34.3,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 51,
+     "coinciden_lluvia": 2,
+     "sensibilidad": 0.045454545454545456,
+     "precision": 0.0392156862745098
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.45852,
+     25.688221
+    ],
+    "desplazamiento_km": 0.3020630789838353,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Santa Catarina"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.017535653934631818,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 3.8000000000000003,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 7,
+     "coinciden_lluvia": 0,
+     "sensibilidad": 0.0,
+     "precision": 0.0
+    }
+   }
+  },
+  "San Pedro": {
+   "punto_pedido": [
+    -100.37287868616441,
+    25.64607425123293
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.38086,
+     25.694199
+    ],
+    "desplazamiento_km": 5.410687995881199,
+    "celda_dentro_de_su_zona": false,
+    "celda_cae_en": [
+     "Mitras Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.03527519170662049,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 34.3,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 51,
+     "coinciden_lluvia": 2,
+     "sensibilidad": 0.045454545454545456,
+     "precision": 0.0392156862745098
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.36904,
+     25.638071
+    ],
+    "desplazamiento_km": 0.9695548656567973,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "San Pedro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.0044896808657585545,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 11.1,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 20,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.05
+    }
+   }
+  },
+  "Cumbres Poniente": {
+   "punto_pedido": [
+    -100.42609625342664,
+    25.779952038597838
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.39215,
+     25.764498
+    ],
+    "desplazamiento_km": 3.8088627983121586,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Cumbres Poniente"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": 0.003219896672540471,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 26.2,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 74,
+     "coinciden_lluvia": 5,
+     "sensibilidad": 0.11363636363636363,
+     "precision": 0.06756756756756757
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.4321,
+     25.768064
+    ],
+    "desplazamiento_km": 1.4521727776221574,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "Cumbres Poniente"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.01440084217044286,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 22.7,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 21,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.047619047619047616
+    }
+   }
+  },
+  "La Fe": {
+   "punto_pedido": [
+    -100.2540357364279,
+    25.71047056440882
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.28293,
+     25.694199
+    ],
+    "desplazamiento_km": 3.413903130794829,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "La Fe"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.03798984079098342,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 52.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 65,
+     "coinciden_lluvia": 3,
+     "sensibilidad": 0.06818181818181818,
+     "precision": 0.046153846153846156
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.25487,
+     25.720282
+    ],
+    "desplazamiento_km": 1.0941800935365693,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "La Fe"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.01578876508111483,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 37.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 19,
+     "coinciden_lluvia": 0,
+     "sensibilidad": 0.0,
+     "precision": 0.0
+    }
+   }
+  },
+  "MTY_Guadalupe": {
+   "punto_pedido": [
+    -100.16436354221511,
+    25.646576752921845
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.17392,
+     25.6239
+    ],
+    "desplazamiento_km": 2.6974075656909178,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "MTY_Guadalupe"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.016130518462501676,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 79.9,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 73,
+     "coinciden_lluvia": 4,
+     "sensibilidad": 0.09090909090909091,
+     "precision": 0.0547945205479452
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.16463,
+     25.643606
+    ],
+    "desplazamiento_km": 0.3314112160647022,
+    "celda_dentro_de_su_zona": true,
+    "celda_cae_en": [
+     "MTY_Guadalupe"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.012468666997257606,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 124.69999999999999,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 28,
+     "coinciden_lluvia": 3,
+     "sensibilidad": 0.06818181818181818,
+     "precision": 0.10714285714285714
+    }
+   }
+  },
+  "Independencia": {
+   "punto_pedido": [
+    -100.31896027814253,
+    25.658259507860173
+   ],
+   "metodo_punto": "centroide",
+   "archivo": {
+    "celda_malla": [
+     -100.28293,
+     25.694199
+    ],
+    "desplazamiento_km": 5.385921219897557,
+    "celda_dentro_de_su_zona": false,
+    "celda_cae_en": [
+     "La Fe"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.03798984079098342,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 52.8,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 65,
+     "coinciden_lluvia": 3,
+     "sensibilidad": 0.06818181818181818,
+     "precision": 0.046153846153846156
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.31154,
+     25.666021
+    ],
+    "desplazamiento_km": 1.1392749294569953,
+    "celda_dentro_de_su_zona": false,
+    "celda_cae_en": [
+     "Centro"
+    ],
+    "pertenencia_de_celda": "verificable",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.023915265913867164,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 24.900000000000002,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 22,
+     "coinciden_lluvia": 0,
+     "sensibilidad": 0.0,
+     "precision": 0.0
+    }
+   }
+  },
+  "Santiago": {
+   "punto_pedido": [
+    -100.1522,
+    25.4246
+   ],
+   "metodo_punto": "centro_info_por_geometria_no_confiable",
+   "archivo": {
+    "celda_malla": [
+     -100.14084,
+     25.413004
+    ],
+    "desplazamiento_km": 1.7216961377583855,
+    "celda_dentro_de_su_zona": null,
+    "celda_cae_en": null,
+    "pertenencia_de_celda": "indeterminada (geometría truncada)",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.026689136405434768,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 67.4,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 56,
+     "coinciden_lluvia": 3,
+     "sensibilidad": 0.06818181818181818,
+     "precision": 0.05357142857142857
+    }
+   },
+   "pronostico_historico": {
+    "celda_malla": [
+     -100.15789,
+     25.433056
+    ],
+    "desplazamiento_km": 1.1002733747119495,
+    "celda_dentro_de_su_zona": null,
+    "celda_cae_en": null,
+    "pertenencia_de_celda": "indeterminada (geometría truncada)",
+    "parcial": false,
+    "notas": [],
+    "comparacion_con_libro": {
+     "horas_comparadas": 720,
+     "correlacion_horaria": -0.025720445222359622,
+     "mm_libro": 177.6,
+     "mm_open_meteo": 23.3,
+     "horas_lluvia_libro": 44,
+     "horas_lluvia_om": 26,
+     "coinciden_lluvia": 1,
+     "sensibilidad": 0.022727272727272728,
+     "precision": 0.038461538461538464
+    }
+   }
+  }
+ },
+ "zonas_que_comparten_celda_archivo": [
+  [
+   "Centro",
+   "La Fe",
+   "Independencia"
+  ],
+  [
+   "Mitras Centro",
+   "Cumbres Poniente"
+  ],
+  [
+   "Santa Catarina",
+   "San Pedro"
+  ]
+ ],
+ "zonas_que_comparten_celda_pronostico_historico": [],
+ "barrido_desfases": {
+  "archivo": {
+   "mejor": {
+    "correlacion": 0.3948398287121679,
+    "desfase_h": 78,
+    "zona": "Escobedo",
+    "horas_solapadas": 642,
+    "horas_lluvia_libro": 37,
+    "coinciden": 14
+   },
+   "desfases_probados": 193,
+   "correlacion_desfase_cero": [
+    -0.03798984079098342,
+    0.003219896672540471
+   ]
+  },
+  "pronostico_historico": {
+   "mejor": {
+    "correlacion": 0.43070828070116185,
+    "desfase_h": 69,
+    "zona": "Carretera Nacional",
+    "horas_solapadas": 651,
+    "horas_lluvia_libro": 37,
+    "coinciden": 5
+   },
+   "desfases_probados": 193,
+   "correlacion_desfase_cero": [
+    -0.026454814712464556,
+    0.008031870101703599
+   ]
+  }
+ },
+ "dias_con_lluvia_libro": [
+  "2024-03-01",
+  "2024-03-02",
+  "2024-03-04",
+  "2024-03-05",
+  "2024-03-07",
+  "2024-03-08",
+  "2024-03-09",
+  "2024-03-12",
+  "2024-03-15",
+  "2024-03-16",
+  "2024-03-18",
+  "2024-03-20",
+  "2024-03-25",
+  "2024-03-28"
+ ]
+}
