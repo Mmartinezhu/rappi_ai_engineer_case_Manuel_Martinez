@@ -116,6 +116,39 @@ def test_replay_counts_the_merged_alerts_against_the_realised_saturation(tabla):
     assert mas["reglas"]["adicional"] == "reglas-v2"
 
 
+# ---------------------------------------------------------------- nivel por zona
+CORTES = {"A": {"moderado": 0.2, "alto": 0.35, "critico": 0.7}, "B": {"moderado": 0.05, "alto": 0.1, "critico": 0.25}}
+
+
+def test_the_same_risk_gets_a_different_level_in_each_zone():
+    alerta = {**v1("alto"), "p": 0.3}
+    a, b = W.ajustar_nivel(alerta, CORTES), W.ajustar_nivel({**alerta, "zona": "B"}, CORTES)
+    assert (a["nivel"], b["nivel"]) == ("moderado", "critico") and a["nivel_general"] == b["nivel_general"] == "alto"
+    assert alerta["nivel"] == "alto" and W.ajustar_nivel(None, CORTES) is None
+    assert W.ajustar_nivel({**alerta, "nivel": "sin_estimacion"}, CORTES)["nivel"] == "sin_estimacion"
+
+
+def test_the_merged_alert_keeps_the_highest_of_the_zone_level_and_the_rain_level(tabla):
+    extra = W.crear_extra(tabla, CORTES)
+    assert extra("A", FECHA, 12, 0.0, "libro", 90, [], v1("alto"))["nivel"] == "moderado"          # seco: solo el nivel de la zona
+    assert extra("A", FECHA, 12, 1.0, "libro", 90, [], v1("alto"))["nivel"] == "alto"              # lluvia ligera en hora pico
+    assert extra("B", FECHA, 12, 1.0, "libro", 90, [], {**v1("alto"), "zona": "B"})["nivel"] == "critico"
+
+
+@pytest.mark.parametrize("falla", [False, True])
+def test_live_alerts_carry_the_zone_level_with_and_without_forecast(tabla, monkeypatch, falla):
+    from balance_mty import openmeteo as OM
+    m = M.fit(train_set())
+    monkeypatch.setattr(W.N, "cortes", lambda model, z, tau: {"moderado": 0.0, "alto": 1.1, "critico": 1.2})
+
+    def down(*a, **k):
+        raise OM.RedError("sin red")
+    f = down if falla else serie(["2026-12-13T11:00", "2026-12-13T12:00"], [0.0, 0.0])
+    r = W.run_live_v2(m, 0.0, 0.0, POINTS, {}, dt.datetime(2026, 12, 13, 11, 20), tabla, fetcher=f, horizons=(1,),
+                      now_utc=dt.datetime(2026, 12, 13, 17, 21, tzinfo=dt.timezone.utc))
+    assert r["alertas"] and all(a["nivel"] == "moderado" and a["nivel_general"] != "moderado" for a in r["alertas"])
+
+
 # ---------------------------------------------------------------- agente y etapa 4 con R2
 from balance_mty import agente as A                                                    # noqa: E402
 from balance_mty import etapa4 as E4                                                   # noqa: E402

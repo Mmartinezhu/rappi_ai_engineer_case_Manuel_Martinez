@@ -76,7 +76,8 @@ def ejecutar(recs, train, model, tau, near, dia: dt.date, out: Path, generador=N
         usar_modelo = generador is not None and len(textos) < max_modelo       # tope de mensajes redactados con el modelo
         red = A.redactar(h, generador=generador if usar_modelo else None)
         c = N.cortes(model, a["zona"], tau)
-        textos.append({"zona": a["zona"], "hora": a["hora"], "nivel_global": a["nivel"], "nivel_local": N.nivel_local(a["p"], c), "regla": a.get("regla"),
+        textos.append({"zona": a["zona"], "hora": a["hora"], "nivel_global": a.get("nivel_general", a["nivel"]),
+                       "nivel_local": a["nivel"] if extra is not None else N.nivel_local(a["p"], c), "regla": a.get("regla"),
                        "texto": red["texto"], "origen": red["origen"], "palabras": red["palabras"],
                        "errores_validacion": A.validar(red["texto"], h), "motivo_respaldo": red["motivo_respaldo"], "texto_rechazado": red.get("texto_rechazado"),
                        "errores_modelo": red["errores_validacion"], "modelo_solicitado": bool(usar_modelo),
@@ -203,7 +204,8 @@ def main(argv=None) -> int:
     if a.r2:
         antecedente_r2 = W.crear_antecedente_r2(train)
         tabla = R2.tabla(train, taus)
-        extra, reglas = W.crear_extra(tabla), {"base": M.VERSION, "adicional": R2.VERSION, "huella_tabla_v2": tabla["huella"]}
+        extra = W.crear_extra(tabla, W.cortes_por_zona(model, tau, {r.zone for r in train}))
+        reglas = {"base": M.VERSION, "adicional": R2.VERSION, "huella_tabla_v2": tabla["huella"]}
     zones = geo.load_zones(a.xlsx)
     near = near_zones(zones, geo.zone_points(zones))
     generador = None

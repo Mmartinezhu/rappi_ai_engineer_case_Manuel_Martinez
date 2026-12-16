@@ -148,7 +148,7 @@ Decisión: A. Ambos parámetros deben ajustarse con el costo real de una falsa a
 
 ## D15. Niveles por zona
 
-Los cuatro niveles se escalan con la saturación habitual de cada zona en seco.
+Los cuatro niveles del riesgo histórico se escalan con la saturación habitual de cada zona en seco, en vivo y en la reproducción. La regla de lluvia en hora pico fija su nivel por milímetros y, si coinciden, se usa el mayor.
 
 | Opción | Pros | Contras |
 | --- | --- | --- |

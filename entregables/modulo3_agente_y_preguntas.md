@@ -41,7 +41,7 @@ Se reutiliza todo el código y el flujo: auditoría, clima, motor, redacción, m
 | Bonus | Estado |
 | --- | --- |
 | Memoria con ventana configurable | Implementada en `memoria.py`, ventana de 3 horas por defecto, con pruebas de reinicio, escalada y reintentos |
-| Nivel diferenciado por zona | Implementado: los cortes de nivel se escalan con la sensibilidad de cada zona (decisión D15) |
+| Nivel diferenciado por zona | Implementado en el bot: los cortes del riesgo histórico se escalan con la saturación habitual en seco de cada zona; La Fe pasa a crítica desde 35 % y San Nicolás desde 66 %. El nivel por lluvia en hora pico depende de los milímetros (decisión D15) |
 | Resumen diario | Implementado en el bot: a las 23:00 de Monterrey envía a Telegram un mensaje consolidado con las alertas del día por nivel, las zonas con mayor ratio proyectado y el resultado real frente al proyectado. Sin telemetría del día el resultado real queda pendiente y el cierre se guarda en JSON para conciliarlo; la conciliación está demostrada con la reproducción histórica del 28 de marzo |
 
 ## Limitaciones

@@ -39,6 +39,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 1.85,
    "lluvia_mm": 0.0
@@ -71,6 +72,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.0,
    "lluvia_mm": 0.0
@@ -114,6 +116,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 1.86,
    "lluvia_mm": 0.0
@@ -149,6 +152,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 1.81,
    "lluvia_mm": 0.0
@@ -192,6 +196,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.38,
    "lluvia_mm": 0.0
@@ -200,7 +205,7 @@
    "zona": "Independencia",
    "fecha": "2024-03-28",
    "hora": 12,
-   "nivel": "alto",
+   "nivel": "moderado",
    "p": 0.1653,
    "grupo_lluvia": "seco",
    "fuente_lluvia": "libro (clima conocido)",
@@ -227,6 +232,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.73,
    "lluvia_mm": 0.0
@@ -262,6 +268,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.1,
    "lluvia_mm": 0.0
@@ -293,6 +300,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.23,
    "lluvia_mm": 0.0
@@ -344,6 +352,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.14,
    "lluvia_mm": 0.0
@@ -387,6 +396,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.0,
    "lluvia_mm": 0.0
@@ -430,6 +440,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.37,
    "lluvia_mm": 0.0
@@ -465,6 +476,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.24,
    "lluvia_mm": 0.0
@@ -496,6 +508,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.75,
    "lluvia_mm": 0.0
@@ -535,6 +548,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.35,
    "lluvia_mm": 0.0
@@ -566,6 +580,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.4,
    "lluvia_mm": 0.0
@@ -609,6 +624,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 0.86,
    "lluvia_mm": 0.0
@@ -644,6 +660,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.17,
    "lluvia_mm": 0.0
@@ -687,6 +704,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.11,
    "lluvia_mm": 0.0
@@ -695,7 +713,7 @@
    "zona": "Independencia",
    "fecha": "2024-03-28",
    "hora": 13,
-   "nivel": "alto",
+   "nivel": "moderado",
    "p": 0.1653,
    "grupo_lluvia": "seco",
    "fuente_lluvia": "libro (clima conocido)",
@@ -722,6 +740,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 1.86,
    "lluvia_mm": 0.0
@@ -757,6 +776,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.2,
    "lluvia_mm": 0.0
@@ -789,6 +809,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.8,
    "lluvia_mm": 0.0
@@ -840,6 +861,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.55,
    "lluvia_mm": 0.0
@@ -884,6 +906,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.13,
    "lluvia_mm": 0.0
@@ -928,6 +951,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.62,
    "lluvia_mm": 0.0
@@ -964,6 +988,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.15,
    "lluvia_mm": 0.0
@@ -996,6 +1021,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.62,
    "lluvia_mm": 0.0
@@ -1035,6 +1061,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.65,
    "lluvia_mm": 0.0
@@ -1066,6 +1093,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.0,
    "lluvia_mm": 0.0
@@ -1109,6 +1137,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.22,
    "lluvia_mm": 0.0
@@ -1145,6 +1174,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.67,
    "lluvia_mm": 0.0
@@ -1188,6 +1218,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.29,
    "lluvia_mm": 0.0
@@ -1196,7 +1227,7 @@
    "zona": "Independencia",
    "fecha": "2024-03-28",
    "hora": 14,
-   "nivel": "alto",
+   "nivel": "moderado",
    "p": 0.1653,
    "grupo_lluvia": "seco",
    "fuente_lluvia": "libro (clima conocido)",
@@ -1224,6 +1255,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.57,
    "lluvia_mm": 0.0
@@ -1268,6 +1300,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 0.92,
    "lluvia_mm": 0.0
@@ -1299,6 +1332,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 1.94,
    "lluvia_mm": 0.0
@@ -1350,6 +1384,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.75,
    "lluvia_mm": 0.0
@@ -1393,6 +1428,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.0,
    "lluvia_mm": 0.0
@@ -1436,6 +1472,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.1,
    "lluvia_mm": 0.0
@@ -1471,6 +1508,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.77,
    "lluvia_mm": 0.0
@@ -1502,6 +1540,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.5,
    "lluvia_mm": 0.0
@@ -1542,6 +1581,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.0,
    "lluvia_mm": 4.0
@@ -1574,6 +1614,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.5,
    "lluvia_mm": 4.0
@@ -1606,6 +1647,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": false,
    "ratio_real": 1.5,
    "lluvia_mm": 7.0
@@ -1638,6 +1680,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.5,
    "lluvia_mm": 7.0
@@ -3650,6 +3693,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.0,
    "lluvia_mm": 4.0
@@ -3682,6 +3726,7 @@
     "pago base tomado de una referencia historica, no de una entrada vigente"
    ],
    "regla": "reglas-v1",
+   "nivel_general": "alto",
    "saturada_realmente": true,
    "ratio_real": 2.5,
    "lluvia_mm": 4.0

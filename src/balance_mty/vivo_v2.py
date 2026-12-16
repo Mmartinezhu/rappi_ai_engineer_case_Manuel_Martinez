@@ -15,6 +15,7 @@ from pathlib import Path
 from . import evaluar as E
 from . import geo
 from . import motor as M
+from . import niveles as N
 from . import patron as P
 from . import reglas_v2 as R
 from . import vivo as V
@@ -28,8 +29,21 @@ def _rank(nivel) -> int:
     return M.LEVELS.index(nivel) if nivel in M.LEVELS else -1
 
 
-def crear_extra(tabla: dict):
-    """Devuelve la función `extra` que aplica R2 con una tabla reglas-v2. No usa red ni estado."""
+def cortes_por_zona(model, tau: float, zonas) -> dict:
+    """Cortes de nivel de cada zona, escalados con su saturación habitual en seco (decisión D15)."""
+    return {z: N.cortes(model, z, tau) for z in zonas}
+
+
+def ajustar_nivel(alerta: dict | None, cortes: dict | None) -> dict | None:
+    """Sustituye el nivel general por el de la zona. Solo cambia la etiqueta: la emisión sigue con el umbral global."""
+    if not alerta or not cortes or alerta["zona"] not in cortes or alerta["nivel"] not in M.LEVELS:
+        return alerta
+    return {**alerta, "nivel_general": alerta["nivel"], "nivel": N.nivel_local(alerta["p"], cortes[alerta["zona"]])}
+
+
+def crear_extra(tabla: dict, cortes: dict | None = None):
+    """Devuelve la función `extra` que aplica R2 con una tabla reglas-v2. No usa red ni estado.
+    Con `cortes`, la alerta por riesgo histórico lleva el nivel de su zona; el nivel de R2 depende solo de la lluvia."""
     horas = set(tabla["horas_pico"])
     umbral = tabla["parametros"]["umbral_lluvia_mm"]
     minimo = tabla["parametros"]["refuerzo_vigente_minimo"]
@@ -39,6 +53,7 @@ def crear_extra(tabla: dict):
     p_r2 = round(sum(sin) / len(sin) / 100, 3) if sin else None
 
     def extra(zona, fecha, hora, mm, fuente, lead_min, cercanas, alerta, pago_vigente=None):
+        alerta = ajustar_nivel(alerta, cortes)
         if hora not in horas or mm is None or mm < umbral:
             return alerta
         fila = filas.get((zona, hora))
@@ -110,18 +125,22 @@ def zonas_cercanas_con_r2(alertas: list[dict], near: dict) -> None:
 def run_live_v2(model, tau, tau_sin_lluvia, points, near, now_local, tabla, pagos_vigentes: dict | None = None, **kw) -> dict:
     """pagos_vigentes: {(zona, hora): MXN por pedido} con el pago que está en vigor; si una zona y hora ya tienen un refuerzo de al menos 1,05 veces
     su referencia seca, R2 se retira, y si no, ese pago es el monto inicial. Sin este diccionario R2 usa la referencia histórica como base."""
-    extra = crear_extra(tabla)
+    extra = crear_extra(tabla, cortes_por_zona(model, tau, points))
     if pagos_vigentes:
         base = extra
         extra = lambda zona, fecha, hora, *r: base(zona, fecha, hora, *r, pago_vigente=pagos_vigentes.get((zona, hora)))        # noqa: E731
     res = V.run_live(model, tau, tau_sin_lluvia, points, near, now_local, extra=extra, **kw)
+    # sin pronóstico no se llama a `extra`: la alerta por horario se ajusta aquí, con los cortes de su propio umbral
+    cortes_horario = cortes_por_zona(model, tau_sin_lluvia, points)
+    res["alertas"] = [ajustar_nivel(a, cortes_horario) if a.get("origen_p") == "sin_canal_meteorologico" else a for a in res["alertas"]]
     zonas_cercanas_con_r2(res["alertas"], near)
     res["reglas"] = {"base": M.VERSION, "adicional": R.VERSION, "huella_tabla_v2": tabla["huella"]}
     return res
 
 
 def replay_v2(recs, model, tau, day, near, tabla, lead_min: int = V.DEFAULT_LEAD_MIN) -> dict:
-    rep = V.replay(recs, model, tau, day, near, lead_min=lead_min, extra=crear_extra(tabla))
+    rep = V.replay(recs, model, tau, day, near, lead_min=lead_min,
+                   extra=crear_extra(tabla, cortes_por_zona(model, tau, {r.zone for r in recs})))
     zonas_cercanas_con_r2([e for e in rep["eventos"] if e.get("nivel")], near)
     rep["reglas"] = {"base": M.VERSION, "adicional": R.VERSION, "huella_tabla_v2": tabla["huella"]}
     return rep

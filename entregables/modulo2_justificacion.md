@@ -18,7 +18,7 @@ Se alerta con 0,5 mm/h o más pronosticados en hora pico (12 a 14 y 19 a 21 h) s
 | De 2,5 a 7,6 mm | 60 | 88 % | 2,38 |
 | Más de 7,6 mm | 42 | 98 % | 2,83 |
 
-El umbral en mm es el mismo para todas las zonas porque las 14 comparten las mismas 44 horas de lluvia y no hay variación para estimar uno propio. Lo que cambia por zona es el nivel de riesgo, escalado con la sensibilidad medida en P3. Una segunda regla cubre la saturación en seco (68 % del total): probabilidad por zona, bloque horario y lluvia, con umbral 0,10 elegido por validación cruzada.
+El umbral en mm es el mismo para todas las zonas porque las 14 comparten las mismas 44 horas de lluvia y no hay variación para estimar uno propio. Lo que cambia por zona es el nivel del riesgo histórico, con cortes escalados por la saturación habitual en seco de cada zona. Una segunda regla cubre la saturación en seco (68 % del total): probabilidad por zona, bloque horario y lluvia, con umbral 0,10 elegido por validación cruzada.
 
 ## Anticipación
 

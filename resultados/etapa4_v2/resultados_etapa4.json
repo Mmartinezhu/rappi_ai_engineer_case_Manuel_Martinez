@@ -187,7 +187,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 1,
@@ -236,7 +237,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 2,
@@ -296,7 +298,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 3,
@@ -348,7 +351,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 4,
@@ -408,7 +412,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 5,
@@ -421,7 +426,7 @@
    "nivel_global": "alto",
    "nivel_local": "moderado",
    "regla": "reglas-v1",
-   "texto": "Alerta alta en Independencia: saturación probable a las 12:00. Subir pago de $58,65 a $70,95 MXN antes de las 10:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "texto": "Alerta media en Independencia: saturación probable a las 12:00. Subir pago de $58,65 a $70,95 MXN antes de las 10:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
    "origen": "plantilla",
    "palabras": 31,
    "errores_validacion": [],
@@ -434,7 +439,7 @@
     "zona": "Independencia",
     "fecha": "2024-03-28",
     "hora": 12,
-    "nivel": "alto",
+    "nivel": "moderado",
     "p": 0.1653,
     "grupo_lluvia": "seco",
     "fuente_lluvia": "libro (clima conocido)",
@@ -460,7 +465,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 6,
@@ -512,7 +518,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 7,
@@ -560,7 +567,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 8,
@@ -628,7 +636,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 9,
@@ -688,7 +697,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 10,
@@ -748,7 +758,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 11,
@@ -800,7 +811,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 12,
@@ -848,7 +860,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T16:00:00+00:00",
    "episodio_id": 13,
@@ -904,7 +917,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 1,
@@ -952,7 +966,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 2,
@@ -1012,7 +1027,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 3,
@@ -1064,7 +1080,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 4,
@@ -1124,7 +1141,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 5,
@@ -1137,7 +1155,7 @@
    "nivel_global": "alto",
    "nivel_local": "moderado",
    "regla": "reglas-v1",
-   "texto": "Alerta alta en Independencia: saturación probable a las 13:00. Subir pago de $70,40 a $70,95 MXN antes de las 11:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "texto": "Alerta media en Independencia: saturación probable a las 13:00. Subir pago de $70,40 a $70,95 MXN antes de las 11:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
    "origen": "plantilla",
    "palabras": 31,
    "errores_validacion": [],
@@ -1150,7 +1168,7 @@
     "zona": "Independencia",
     "fecha": "2024-03-28",
     "hora": 13,
-    "nivel": "alto",
+    "nivel": "moderado",
     "p": 0.1653,
     "grupo_lluvia": "seco",
     "fuente_lluvia": "libro (clima conocido)",
@@ -1176,7 +1194,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 6,
@@ -1228,7 +1247,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 7,
@@ -1277,7 +1297,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 8,
@@ -1345,7 +1366,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 9,
@@ -1406,7 +1428,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 10,
@@ -1467,7 +1490,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 11,
@@ -1520,7 +1544,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 12,
@@ -1569,7 +1594,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T17:00:00+00:00",
    "episodio_id": 13,
@@ -1625,7 +1651,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 1,
@@ -1673,7 +1700,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 2,
@@ -1733,7 +1761,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 3,
@@ -1786,7 +1815,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 4,
@@ -1846,7 +1876,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 5,
@@ -1859,7 +1890,7 @@
    "nivel_global": "alto",
    "nivel_local": "moderado",
    "regla": "reglas-v1",
-   "texto": "Alerta alta en Independencia: saturación probable a las 14:00. Pago objetivo no fijado: revisión humana antes de las 12:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
+   "texto": "Alerta media en Independencia: saturación probable a las 14:00. Pago objetivo no fijado: revisión humana antes de las 12:30. Vigilar: Centro, San Pedro. Antecedente: 21 mar, 13 h, ratio 2,0.",
    "origen": "plantilla",
    "palabras": 30,
    "errores_validacion": [],
@@ -1872,7 +1903,7 @@
     "zona": "Independencia",
     "fecha": "2024-03-28",
     "hora": 14,
-    "nivel": "alto",
+    "nivel": "moderado",
     "p": 0.1653,
     "grupo_lluvia": "seco",
     "fuente_lluvia": "libro (clima conocido)",
@@ -1899,7 +1930,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 6,
@@ -1952,7 +1984,8 @@
      "el pago objetivo no supera al pago base",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 7,
@@ -2000,7 +2033,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 8,
@@ -2068,7 +2102,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 9,
@@ -2128,7 +2163,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 10,
@@ -2188,7 +2224,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 11,
@@ -2240,7 +2277,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 12,
@@ -2288,7 +2326,8 @@
     "motivos": [
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T18:00:00+00:00",
    "episodio_id": 13,
@@ -2337,7 +2376,8 @@
      "sin horas comparables suficientes para fijar un pago objetivo",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T21:00:00+00:00",
    "episodio_id": 2,
@@ -2386,7 +2426,8 @@
      "sin horas comparables suficientes para fijar un pago objetivo",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T21:00:00+00:00",
    "episodio_id": 13,
@@ -2435,7 +2476,8 @@
      "sin horas comparables suficientes para fijar un pago objetivo",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T22:00:00+00:00",
    "episodio_id": 2,
@@ -2484,7 +2526,8 @@
      "sin horas comparables suficientes para fijar un pago objetivo",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-28T22:00:00+00:00",
    "episodio_id": 13,
@@ -5269,7 +5312,8 @@
      "sin horas comparables suficientes para fijar un pago objetivo",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-29T02:00:00+00:00",
    "episodio_id": 2,
@@ -5318,7 +5362,8 @@
      "sin horas comparables suficientes para fijar un pago objetivo",
      "pago base tomado de una referencia historica, no de una entrada vigente"
     ],
-    "regla": "reglas-v1"
+    "regla": "reglas-v1",
+    "nivel_general": "alto"
    },
    "ahora_utc": "2024-03-29T02:00:00+00:00",
    "episodio_id": 13,
@@ -5409,7 +5454,7 @@
     "hora": 12,
     "episodio_id": 6,
     "evento": "nueva",
-    "nivel": "alto",
+    "nivel": "moderado",
     "pronostico": {
      "mm": 0.0,
      "obtenido_utc": "2024-03-28T16:00:00+00:00",
@@ -5604,7 +5649,7 @@
     "hora": 13,
     "episodio_id": 6,
     "evento": "repetida",
-    "nivel": "alto",
+    "nivel": "moderado",
     "pronostico": {
      "mm": 0.0,
      "obtenido_utc": "2024-03-28T17:00:00+00:00",
@@ -5799,7 +5844,7 @@
     "hora": 14,
     "episodio_id": 6,
     "evento": "repetida",
-    "nivel": "alto",
+    "nivel": "moderado",
     "pronostico": {
      "mm": 0.0,
      "obtenido_utc": "2024-03-28T18:00:00+00:00",

@@ -105,7 +105,7 @@ El motor fija zona, nivel, montos, plazo y zonas secundarias. El modelo recibe s
 
 > Alerta crítica en Apodaca Centro: saturación probable a las 19:00. Pago sugerido de $68,95 a $84,12 MXN, sujeto a revisión humana antes de las 17:30. Vigilar: Escobedo, La Fe, MTY_Apodaca_Huinalá. Antecedente: 8 mar, 14 h, ratio 2,5.
 
-Los niveles son baja, media, alta y crítica, con cortes escalados por la sensibilidad de cada zona. La memoria en SQLite agrupa por zona y episodio con una ventana configurable de 3 horas: solo se envía la apertura y cada escalada. La entrega es de al menos una vez: un reintento tras un resultado incierto lleva la marca de posible reenvío y la misma referencia. Cada ciclo queda en `out/bot/registro.jsonl` para auditar qué se alertó, cuándo y por qué.
+Los niveles son baja, media, alta y crítica, con cortes escalados por la saturación habitual en seco de cada zona, también en vivo. En la regla de lluvia en hora pico el nivel depende de los milímetros pronosticados, y si coinciden las dos reglas se usa el mayor. La memoria en SQLite agrupa por zona y episodio con una ventana configurable de 3 horas: solo se envía la apertura y cada escalada. La entrega es de al menos una vez: un reintento tras un resultado incierto lleva la marca de posible reenvío y la misma referencia. Cada ciclo queda en `out/bot/registro.jsonl` para auditar qué se alertó, cuándo y por qué.
 
 ## Costos por uso
 
